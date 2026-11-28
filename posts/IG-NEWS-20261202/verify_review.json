@@ -1,0 +1,30 @@
+{
+ "reviewer": "independent-verifier",
+ "result": "pass",
+ "issues": [],
+ "notes": [
+  "前回hold（表紙の条件不足、新規金利の月ごとの振れの注記なし）は解消を確認。01.jpg：ラベル「日銀 国内銀行の平均 2026年9月」、見出し「新規の貸出金利 1年で約1.5倍」。03.jpg・04.jpg：注記に「新規は（大口の貸出で）月ごとに振れることがあります」を追加。02・05〜10.jpgのハッシュは前回確認時と同一。render_report warnings 0",
+  "数字・日付・計算は一次資料と一致（時系列統計 ir04_m_1.html、公表一覧 index.htm、yaku2609.pdf表紙の公表日時、解説 exyaku.htm）。yaku2609.pdf は表のテキスト抽出が崩れたため数値は時系列統計で確認",
+  "2026年10月分は前年の例では12月2日公表見込み（8:50）。予定 2026-12-02 07:30 には9月分が最新だが、リールに転用する際は最新公表を再確認すること"
+ ],
+ "sources_opened": [
+  "https://www.boj.or.jp/statistics/dl/loan/yaku/index.htm",
+  "https://www.boj.or.jp/en/statistics/dl/loan/yaku/yaku2609.pdf",
+  "https://www.stat-search.boj.or.jp/ssi/mtshtml/ir04_m_1.html",
+  "https://www.boj.or.jp/statistics/outline/exp/exyaku.htm"
+ ],
+ "content_hash": "7fb1d07721392d7ae7719a0c784a694ae412de71ee98ef5b96f80c33704f63bc",
+ "media_viewed": {
+  "01.jpg": "df75672971bf23b63debb0185d1b70e77b6a085387f8aba620c9588ea6828988",
+  "02.jpg": "7540aff43334200bb08a97d72b23e46c6f67b1001e233c21ff61552926c0228a",
+  "03.jpg": "88ea19d2a103db07681c6eeee3d78eb27f76bdd53865353d1b464992fbf8d79d",
+  "04.jpg": "fa40edf89a080515b4e4bf42a7918d435f0736d6c97a3ef1d592b38eb1c6fc2a",
+  "05.jpg": "bc3caee9087ea678a7e427a852557dbde53eee0ab6b53240f90c44e5ad00c14e",
+  "06.jpg": "c131903c14cb29156f6025f8d4b37b3590b8cd16bc31c9065e449e517a372163",
+  "07.jpg": "49dd6ba4e3610ba26295e151feaa7605a1f71c7d06d76737f54933ca89e1df14",
+  "08.jpg": "a45b91b23b07c0dc2946541220d78ff64f6074426904a045ef7ec24fde0bc4ec",
+  "09.jpg": "28e7505895d7363ee3546d6e42cbefd7136bf0e953cc9950502b284f5f605c21",
+  "10.jpg": "bc79dc841afaf40299b22edaab3841723d2c6c58b493781184d44dcaf8c88b61"
+ },
+ "reviewed_at": "2026-11-29"
+}
