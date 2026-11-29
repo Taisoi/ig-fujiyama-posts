@@ -1,0 +1,28 @@
+{
+ "reviewer": "independent-verifier",
+ "result": "pass",
+ "issues": [],
+ "notes": [
+  "再検証（2回目）：前回の指摘2点（キャプション1行目・1シーン目のナレーション）が直り、どちらも同じ文の中で架空例の条件を示している",
+  "読み上げ1行目は聞き取り結果が「かくうれの」（意図は「かくうれいの」）。伸ばす音が抜けただけで「架空例」と聞き取れる範囲と判断した。公開前に耳で確かめることを勧める（meta.json の memo に記載あり）",
+  "キャプションのメルマガ特典（PDF『銀行が見ている決算書のポイント』）はリポジトリ内では確認できなかった。投稿の主題の事実ではないので判定には含めていない"
+ ],
+ "sources_opened": [
+  "PRODUCTION.md（2-A, 2-B, 2-D, 3, 8）",
+  "posts/IG-ACC-20261130/post.json",
+  "posts/IG-ACC-20261130/factcheck.json",
+  "posts/IG-ACC-20261130/meta.json",
+  "posts/IG-REEL-20261201/reel.json",
+  "posts/IG-REEL-20261201/story.json",
+  "posts/IG-REEL-20261201/meta.json",
+  "posts/IG-REEL-20261201/factcheck.json",
+  "posts/IG-REEL-20261201/reel_report.json"
+ ],
+ "content_hash": "51587ee81312ef267cd44c4b863e14fc018afd1c91ef3e9ddbe2ed40037589d3",
+ "media_viewed": {
+  "reel_cover.jpg": "238562977734e1e0a416c1c46ef24167b63d6f5088659aaaf08942f2d3acc0bb",
+  "story_1.jpg": "a4206ed4863409feb10b4798af2da83df74dadb72cd143f7179f46d800cd6df0",
+  "story_2.jpg": "afbeeb2b1a9e8ecfb46ac54a63fdcc435f213d65aad8af30e0844d5d758981c5",
+  "reel.mp4": "50.4秒。2秒・20秒・35秒・45秒のコマとreel_contact.png（全8シーン）を確認。sha256 02f1bf2722c5a8ada76300652dd0826e7d3cea75b57362359efc764959f76508"
+ }
+}
