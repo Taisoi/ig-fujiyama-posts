@@ -32,6 +32,9 @@ STAGES_DONE = ("成立", "公布", "施行", "確定")          # これ以外�
 DRAFT_MARKERS = ("案", "成立したら", "成立した場合", "成立すれば", "審議中", "予定")
 CAPTION_DRAFT_MARKERS = ("審議中", "成立した場合", "成立したら", "成立すれば", "未成立", "検討中")
 RELATIVE_DATES = ("今月", "先月", "来月", "今年", "昨年", "去年", "来年", "今週", "先週", "来週", "今年度", "来年度", "昨日", "明日")
+TAX_DETAIL = ("納期の特例", "中間申告", "中間納付", "予定申告", "予定納税", "仮決算", "預かった消費税", "預かり消費税",
+              "預かった財布", "申告書", "届出書", "損金", "節税", "源泉徴収票")
+TAX_ARTICLE_RE = re.compile(r"第\d+条")
 ALARM = ("を逃す", "を逃し", "逃してる", "知らないと損", "大損", "損してる", "今すぐやらないと")
 NUM_RE = re.compile(r"[▲\-]?\d[\d,]*(?:\.\d+)?(?:万円|億円|円|%|％)")
 DATE_RE = re.compile(r"\d{4}年\d{1,2}月\d{1,2}日")
@@ -210,6 +213,14 @@ def verify(d):
                         if miss or "架空" not in window:
                             errs.append(f"キャプションの「{hit[0]}」の前後に「架空」と条件（{'・'.join(conds)}）がありません")
                             break
+
+    # 2-D 税の扱い（2026-11-26 藤山さん指示）：公開面に税の細部を書かない
+    for face, t in surf.items():
+        for w in TAX_DETAIL:
+            if w in t:
+                errs.append(f"{face}に税の細部の語「{w}」があります（PRODUCTION.md「2-D 税の扱い」：財務・資金繰りの視点で作り直す）")
+        if TAX_ARTICLE_RE.search(t):
+            errs.append(f"{face}に条文番号があります（PRODUCTION.md「2-D 税の扱い」）")
 
     for face in ("件名", "表紙", "キャプション"):
         for w in ALARM:
