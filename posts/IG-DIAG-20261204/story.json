@@ -1,0 +1,33 @@
+{
+ "id": "IG-DIAG-20261204",
+ "series": "diagnosis",
+ "frames": [
+  {
+   "type": "ask",
+   "label": "最新の投稿【架空事例】",
+   "pose": "n44",
+   "title": "黒字なのに<br>お金は<span class=\"em\">どこ</span>へ？",
+   "sub": "印刷会社F社の<span class=\"em\">決算書診断</span>"
+  },
+  {
+   "type": "points",
+   "pose": "p15",
+   "heading": "要点は<br><span class=\"em\">3つ</span>",
+   "items": [
+    "売掛金の回収が遅れた",
+    "在庫が積み上がった",
+    "外注費の割合が上がった"
+   ]
+  },
+  {
+   "type": "cta",
+   "pose": "n41",
+   "heading": "チェックリストは<br><span class=\"em\">最新の投稿</span>で",
+   "lines": [
+    "保存して月末に見返す",
+    "無料メルマガ「経営ノート通信」"
+   ],
+   "button": "プロフィールの<br>リンクから"
+  }
+ ]
+}
