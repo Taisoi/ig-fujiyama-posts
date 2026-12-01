@@ -1,0 +1,40 @@
+{
+ "reviewer": "independent-verifier",
+ "result": "pass",
+ "issues": [],
+ "notes": [
+  "数字の照合：1,200万円・300万円・900万円・600万円・2か月分・1.5か月分が、元のカルーセル IG-ACC-20261130（post.json・caption・factcheck.json）、reel_cover.jpg、動画のコマ（5秒・20秒・46秒）、reel.json の字幕・say、voice.json の読み上げ文、meta.json の caption、factcheck.json で一致。Python再計算：1200-300=900、1200/600=2、900/600=1.5",
+  "2-A：金額が出る面（1シーン目・4シーン目）は同じ面に「架空例：月の固定費600万円」の表示あり。キャプションにも架空例と条件（ほかの入金・支払いは除いて計算）を明記。不安をあおる表現なし。年月日の表記なし（「12月と1月」「年末まで」は元のカルーセルと同じ扱い）",
+  "2-D：税は「時期と金額を顧問の税理士に聞いて資金繰り表に入れる」のみ。税額・税率・方式・申告書名・預り金表現なし",
+  "文体：アスタリスク・強い・なんです・たぶん・△・単独の客・漢字の藤山はなし",
+  "最後のシーン・キャプションは「続きはプロフィールから」「プロフィールのリンクから（経営ノート通信）」で、未公開の図解・チェックリストの投稿は参照していない。キャプションの最後から2行目はリール定型（詳しい図解とチェックリストは…）から意図的に変えてある（meta.memo②）",
+  "読み上げ文は字幕と意味が一致（1行目「かくうの、れいの会社では」＝「架空の例の会社では」）。音声そのものの聞き取り確認はこの環境に音声認識がないため未実施。作り直した声の read_check の結果が meta.json の memo に記録されていない",
+  "参考：queue/index.json に同内容の IG-REEL-20261201（date 2026-12-01、最後のシーンが『チェックリストの続きはプロフィールから』の旧版）が残っている。12/2版との二重投稿にならないかは制作側で確認を"
+ ],
+ "sources_opened": [
+  "posts/IG-REEL-20261202/reel_cover.jpg",
+  "posts/IG-REEL-20261202/story_1.jpg",
+  "posts/IG-REEL-20261202/story_2.jpg",
+  "posts/IG-REEL-20261202/reel_contact.png",
+  "reel.mp4 frame -ss 5",
+  "reel.mp4 frame -ss 20",
+  "reel.mp4 frame -ss 46",
+  "posts/IG-REEL-20261202/reel.json",
+  "posts/IG-REEL-20261202/story.json",
+  "posts/IG-REEL-20261202/meta.json",
+  "posts/IG-REEL-20261202/factcheck.json",
+  "posts/IG-REEL-20261202/voice/voice.json",
+  "posts/IG-ACC-20261130/post.json",
+  "posts/IG-ACC-20261130/meta.json",
+  "posts/IG-ACC-20261130/factcheck.json",
+  "queue/index.json",
+  "PRODUCTION.md"
+ ],
+ "content_hash": "370e3e97ab479b311e7b3fd21c776b1fdc5aba09356335942e573d96b8fb8d14",
+ "media_viewed": {
+  "story_1.jpg": "a4206ed4863409feb10b4798af2da83df74dadb72cd143f7179f46d800cd6df0",
+  "story_2.jpg": "d1f21b76a30a8d02dade16d36bcba7d53f1385e718f3abd417a64a4e7f5a15f1",
+  "reel.mp4": "707dce916ba72200b39f460b8e48cf64385f2f00c76acd4af6384d89636a6e31",
+  "reel_cover.jpg": "238562977734e1e0a416c1c46ef24167b63d6f5088659aaaf08942f2d3acc0bb"
+ }
+}
