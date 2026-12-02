@@ -1,0 +1,21 @@
+{
+ "id": "IG-REEL-20261205",
+ "series": "diagnosis",
+ "frames": [
+  {
+   "type": "reel",
+   "heading": "架空事例・印刷会社F社<br>手元資金<span class=\"em\">▲2,100万円</span>",
+   "sub": "フジヤマが音声で解説します"
+  },
+  {
+   "type": "cta",
+   "pose": "n15",
+   "heading": "赤字に<span class=\"em\">4か月</span><br>気づかなかったら？",
+   "lines": [
+    "Threadsで反響の大きかった架空の事例",
+    "続きはThreadsで"
+   ],
+   "button": "プロフィールの<br>Threadsアイコンから"
+  }
+ ]
+}
