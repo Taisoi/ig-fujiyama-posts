@@ -1,0 +1,37 @@
+{
+ "reviewer": "independent-verifier",
+ "result": "pass",
+ "issues": [],
+ "sources_opened": [
+  "https://www.mhlw.go.jp/toukei/itiran/roudou/chingin/jittai/26/dl/08.pdf",
+  "https://www.mhlw.go.jp/toukei/itiran/roudou/chingin/jittai/26/dl/01.pdf",
+  "https://www.mhlw.go.jp/toukei/itiran/roudou/chingin/jittai/26/dl/02.pdf",
+  "https://www.mhlw.go.jp/toukei/itiran/roudou/chingin/jittai/26/dl/04.pdf",
+  "https://www.mhlw.go.jp/toukei/itiran/roudou/chingin/jittai/26/index.html",
+  "https://www.mhlw.go.jp/toukei/list/12-23.html",
+  "https://www.mhlw.go.jp/toukei/list/12-23b.html"
+ ],
+ "content_hash": "79bbeb2fe7765807ac05870da0462fbce51e1fb8dda0f3de3cb8f7f9f106540e",
+ "media_viewed": {
+  "story_1.jpg": "e3358e07eb5c3293135f511adc840ab982bd5995f9b561865092535bf5c59926",
+  "story_2.jpg": "cccc84e8ca5a94e6aa9ed17cd19abf0cfab5063b6cb28650e27e284f7da01e13",
+  "reel.mp4": "8245401d60aa9ba138ec066d91694903553fbec270a47451f9fb1fa62583493e",
+  "reel_cover.jpg": "a9e68fe21bee6cdaedcfde74d82ec1b4aa63eee6fc0fa9c82e0d207611391ec1"
+ },
+ "checked_at": "2026-12-04",
+ "frames_viewed": ["reel_cover.jpg", "reel_contact.png", "story_1.jpg", "story_2.jpg", "story_contact.png", "reel.mp4 3s", "reel.mp4 5s", "reel.mp4 12s", "reel.mp4 15s", "reel.mp4 22s", "reel.mp4 25s", "reel.mp4 32s", "reel.mp4 35s", "reel.mp4 41s", "reel.mp4 45s", "reel.mp4 48s"],
+ "notes": [
+  "08.pdf（報道発表用資料）：令和8年10月21日公表、常用労働者100人以上の民営企業（有効回答1,862社）、引き上げた・引き上げる92.0%（前年91.5%）、1人平均改定額13,926円（予定を含む）",
+  "01.pdf 第1表：企業規模計 92.0%（令和7年91.5%）",
+  "02.pdf 第2表：100～299人 11,279円（令和7年10,264円）、改定率3.9%（3.6%）。9～12月予定を含む",
+  "04.pdf 第7表：最も重視した要素 企業の業績46.0%（令和7年41.7%）",
+  "掲載ページ index.html：訂正・正誤のお知らせなし",
+  "架空例の再計算（Python）：11,279×10＝112,790円（約11.3万円）、×12＝1,353,480円（約135万円）。表示と一致。字幕・キャプションに架空例・社員10人・全員同額・賞与と社会保険料の会社負担は別、と条件を明記",
+  "元の投稿IG-NEWS-20261125のスライド・キャプションと照合し、新しい事実の追加なし（全体平均・改定率は外しただけ）",
+  "2-D：税の語・税額計算なし。3：▲以外のマイナス表記・「強い」「なんです」「*」・相対日付（今月・来年等）なし。「前年」は調査の前年比較で元の投稿と同じ",
+  "キャプション最後の2行：「保存して月末に見返してください」／「賃上げ額、年額で出している？ ／ まだ？ コメントで『済』か『まだ』だけ教えてください」（二択）。元の投稿がフィード未公開のため「図解とチェックリストはプロフィールの投稿で」を省いた扱いで、事実に反しない",
+  "ストーリーズ1枚目のリール告知文は「フジヤマが音声で解説します」",
+  "読み上げ文（voice.json）は字幕の数字と一致（いちまんせんにひゃくななじゅうきゅうえん、きゅうじゅうにてんゼロパーセント等）",
+  "参考（保留理由にはしない）：ストーリーズ1枚目の見出し「賃上げ月＋11,279円」は規模の条件を書いていないが、同じ面のリール表紙の画像に「100〜299人の会社」が読める大きさで出ている"
+ ]
+}
