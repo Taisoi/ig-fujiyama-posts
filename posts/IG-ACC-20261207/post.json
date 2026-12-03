@@ -1,0 +1,136 @@
+{
+ "id": "IG-ACC-20261207",
+ "series": "accounting",
+ "title": "試算表が2か月遅れ 赤字の手当ても遅れる 月次の数字の早さ",
+ "slides": [
+  {
+   "type": "cover",
+   "label": "月次の数字の早さ",
+   "pose": "pose_A",
+   "title": [
+    {
+     "html": "試算表が<span class=\"em\">2か月</span>遅れ<br>赤字の手当ても遅れる",
+     "size": 92,
+     "mt": 0
+    }
+   ]
+  },
+  {
+   "type": "bubble",
+   "pose": "n30",
+   "bubble": "試算表？<br>税理士さんから<br><span class=\"em\">そのうち</span>届くよ。",
+   "body": "……届くのは<br>何日後ですか？",
+   "next": "まず結論から →"
+  },
+  {
+   "type": "card",
+   "pose": "n36",
+   "small": "結論",
+   "heading": "月の数字は<br>翌月<span class=\"em\">10日</span>までに",
+   "rows": [
+    [
+     "締める日",
+     "毎月の末日"
+    ],
+    [
+     "数字を見る日",
+     "翌月10日まで（目安）"
+    ]
+   ],
+   "card_size": 38,
+   "body": "遅い数字は<br>手を打てない<br>ただの記録。"
+  },
+  {
+   "type": "table",
+   "pose": "p34",
+   "small": "架空例・月200万円の赤字が続いた場合",
+   "heading": "気づく前の赤字<br>差は<span class=\"em\">400万円</span>",
+   "heading_size": 64,
+   "rows": [
+    [
+     "翌月に気づく",
+     "▲200万円"
+    ],
+    [
+     "2か月遅れて気づく",
+     "▲600万円"
+    ]
+   ],
+   "total": [
+    "差",
+    "400万円"
+   ],
+   "src": "※架空例・単純化した計算"
+  },
+  {
+   "type": "card",
+   "pose": "n21",
+   "small": "なぜ遅れる？",
+   "heading": "遅れる理由は<br><span class=\"em\">3つ</span>",
+   "card_html": "① 請求書や領収書が<br>　 月末にまとめて届く<br>② 通帳の入力が後回し<br>③ 締める日と出す日が<br>　 決まっていない",
+   "card_size": 36,
+   "body": "会社の側で<br>止まっている<br>ことが多い。"
+  },
+  {
+   "type": "card",
+   "pose": "n41",
+   "small": "早める3つの手",
+   "heading": "出す日を<br><span class=\"em\">先に決める</span>",
+   "card_html": "① 試算表を出す日を<br>　 顧問と決める<br>② 資料は届いたら<br>　 その都度送る<br>③ 入力する日を決める",
+   "card_size": 36,
+   "body": "日付が決まると<br>人は動ける。"
+  },
+  {
+   "type": "card",
+   "pose": "n05",
+   "small": "完璧より速報",
+   "heading": "先に見るのは<br><span class=\"em\">3つの数字</span>",
+   "rows": [
+    [
+     "売上",
+     "前の月と比べる"
+    ],
+    [
+     "粗利",
+     "率が下がっていないか"
+    ],
+    [
+     "手元資金",
+     "月末の残高"
+    ]
+   ],
+   "card_size": 36,
+   "body": "細かい修正は<br>あとからでいい。"
+  },
+  {
+   "type": "list",
+   "pose": "p21",
+   "small": "まとめ",
+   "marker": "✓",
+   "heading": "次の締めから<br><span class=\"em\">この3つ</span>",
+   "items": [
+    "試算表を出す日を決める",
+    "資料はその都度送る",
+    "売上・粗利・残高を先に見る"
+   ]
+  },
+  {
+   "type": "bubble",
+   "pose": "p06",
+   "bubble": "数字は<br><span class=\"em\">鮮度</span>が命。<br>古い数字では<br>手が打てない。",
+   "body": "月末から<br>10日で見よう。",
+   "next": "最後にチェックリスト →"
+  },
+  {
+   "type": "final",
+   "pose": "n16",
+   "heading_size": 64,
+   "heading": "月初の<br><span class=\"em\">チェックリスト</span>",
+   "sub": "保存して月末に見返してください",
+   "card_size": 34,
+   "card_html": "□ 試算表を出す日を決めた<br>□ 請求書は届いたら送った<br>□ 通帳の入力日を決めた<br>□ 売上・粗利・残高を見た<br>□ 赤字の月は翌月に手を打った",
+   "button": "保存して<br>月末に見返す",
+   "note": "※架空例を含みます"
+  }
+ ]
+}

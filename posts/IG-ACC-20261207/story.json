@@ -1,0 +1,33 @@
+{
+ "id": "IG-ACC-20261207",
+ "series": "accounting",
+ "frames": [
+  {
+   "type": "ask",
+   "label": "12月7日の投稿",
+   "pose": "p31",
+   "title": "前の月の利益、<br>いま<span class=\"em\">言える</span>？",
+   "sub": "試算表の<span class=\"em\">早さ</span>で決まる"
+  },
+  {
+   "type": "points",
+   "pose": "p03",
+   "heading": "早めるのは<br><span class=\"em\">3つ</span>",
+   "items": [
+    "試算表を出す日を決める",
+    "資料はその都度送る",
+    "売上・粗利・残高を先に見る"
+   ]
+  },
+  {
+   "type": "cta",
+   "pose": "n43",
+   "heading": "チェックリストは<br><span class=\"em\">12月7日の投稿</span>で",
+   "lines": [
+    "保存して月末に見返す",
+    "無料メルマガ「経営ノート通信」"
+   ],
+   "button": "プロフィールの<br>リンクから"
+  }
+ ]
+}
