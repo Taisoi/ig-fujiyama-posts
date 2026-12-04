@@ -1,0 +1,21 @@
+{
+ "id": "IG-REEL-20261207",
+ "series": "listed",
+ "frames": [
+  {
+   "type": "reel",
+   "heading": "投資CFのマイナス<br>中身は<span class=\"em\">定期預金</span>？",
+   "sub": "フジヤマが音声で解説します"
+  },
+  {
+   "type": "cta",
+   "pose": "n41",
+   "heading": "自社の投資CF、<br><span class=\"em\">中身</span>まで見た？",
+   "lines": [
+    "図解はプロフィールの投稿で",
+    "無料メルマガ「経営ノート通信」"
+   ],
+   "button": "プロフィールの<br>リンクから"
+  }
+ ]
+}
