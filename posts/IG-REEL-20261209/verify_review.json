@@ -1,0 +1,29 @@
+{
+ "reviewer": "independent-verifier",
+ "result": "pass",
+ "issues": [],
+ "sources_opened": [
+  "https://www.mof.go.jp/pri/reference/ssc/results/r8.7-9.pdf",
+  "https://www.mof.go.jp/pri/reference/ssc/results/data.htm",
+  "https://www.mof.go.jp/pri/reference/ssc/index.htm",
+  "https://www.mof.go.jp/pri/reference/ssc/results/kihou.htm"
+ ],
+ "content_hash": "3f5d285e953a62dade55ede3e412c25aff7279ec9efaf2c15747aa5c44025645",
+ "media_viewed": {
+  "story_1.jpg": "b07c82acfc0d9dde75738e066ee5301ca8b4815079adb3edad44dc98f6efdc16",
+  "story_2.jpg": "6a168148fac2ab3151a7cc6a13db5a5ab2f08b51aedc40ac920ea965cb2be870",
+  "reel.mp4": "6758371e94f26ff49b82910d66faafc782474afd087d423cdfa4e871d49dea84",
+  "reel_cover.jpg": "f2802e705144b7e379f913f6e48b097dfb709bdc0514e9fc9aa79dfa689dd5e8"
+ },
+ "checked_at": "2026-12-07",
+ "frames_viewed": ["reel.mp4@3s", "reel.mp4@10s", "reel.mp4@13s", "reel.mp4@18s", "reel.mp4@27s", "reel.mp4@36s", "reel.mp4@39s", "reel.mp4@45s", "reel_cover.jpg", "reel_contact.png", "story_1.jpg", "story_2.jpg", "story_contact.png"],
+ "notes": [
+  "r8.7-9.pdf をWebSearch→WebFetchで開いて照合：公表日 令和8年12月1日(p.1)、金融業・保険業を除く(p.1・p.3注)。第3表 経常利益 前年同期比 全産業12.0・製造業46.1・非製造業▲7.5・建設業7.9・卸売業、小売業27.8・不動産業▲18.6・サービス業▲33.1・資本金1千万円～1億円13.4(p.5)。第4表 売上高経常利益率 全産業7.3→7.7・資本金1千万円～1億円3.7→3.9(p.6)。表紙・各シーン字幕・say・読み上げ文・キャプション・件名・ストーリーズの数字はすべて一致",
+  "Pythonで資料の実数から再計算：全産業 308362/275385-1=11.975%、製造業 146139/100019-1=46.111%、非製造業 162222/175367-1=▲7.496%、建設業 7.933%、卸売業・小売業 27.777%、不動産業 ▲18.596%、サービス業 ▲33.096%、資本金1千万～1億円 56032/49422-1=13.375%、経常利益率 308362/4012532=7.685%（前年275385/3790431=7.265%）、56032/1421641=3.941%（前年49422/1335458=3.701%）。いずれも公表値の四捨五入と一致",
+  "訂正の有無：data.htm・kihou.htm（令和8年7～9月 new、訂正注記なし）・index.htm（令和8年12月1日の公表のみ、訂正・再公表のお知らせなし）。正誤情報ページ https://www.mof.go.jp/pri/reference/ssc/seigojouhou/index.htm はWebFetchの許可待ち（PROVENANCE_REQUIRED）で開けなかったため、上記3ページで代用。なおWebFetchのPDFとindex.htmは2026-12-05/06取得の保存コピーが返った",
+  "元の投稿 IG-NEWS-20261209（post.json・meta.json・factcheck.json）と照合：リールの数字・期間・公表日・対象はすべて元の投稿にあるもので、新しい事実の追加はない（リールは売上高＋5.9%・＋6.5%を省いただけ）",
+  "2-D：税への言及なし。3：「強い」「なんです」「たぶん」「△」「−」「*」「藤山」なし、マイナスは▲、日付は年月日表記、件名・表紙・キャプションに対象期間（2026年7〜9月期）と前年同期比・金融業保険業除く全産業の条件あり",
+  "2-A5：表紙・字幕・キャプション・件名・ストーリーズで数字・日付・条件の食い違いなし。10秒付近はシーン切替のクロスフェード中のコマで文字が重なるが、各シーン本体のコマ（3/13/18/27/36/39/45秒）はすべて判読可能",
+  "参考（保留理由ではない）：(1) キャプションの最後から2行目は「8」のリール用定型（詳しい図解とチェックリストはプロフィールの投稿で…）ではなく「保存して月末に見返してください」。元のカルーセルがフィード未公開のため事実に合わせた変更で、memoに理由あり。ただし最終シーンの「続きはプロフィールから」の「続き」が指す先は実質メルマガ導線であり、表現として藤山さんの確認があるとよい (2) story_1.jpg の見出し「非製造業は▲7.5%」は単独では指標名がないが、同じ面の動画サムネイルに「経常利益 前年…」「全体＋12.0%でも」が見えるため誤解のおそれは小さい (3) voice.json の声ID gemini:voice_8qwzvjtocunq は PRODUCTION.md「8」記載の voice_e4gsoao11e59 と異なるが、既存リール32本すべて同じIDで、手順書側の記載が古い可能性（本投稿固有の問題ではない） (4) 元の投稿の date が同じ2026-12-09（07:30）で、「8」の1「リールの日より前」の扱いはmemoに説明あり"
+ ]
+}
