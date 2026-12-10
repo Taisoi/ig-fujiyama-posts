@@ -1,0 +1,31 @@
+{
+ "reviewer": "independent-verifier",
+ "result": "pass",
+ "issues": [],
+ "sources_opened": [
+  "https://www.nenkin.go.jp/service/kounen/hokenryo/hoshu/20150515-01.html",
+  "https://www.kyoukaikenpo.or.jp/about/business/insurance_rate/rate_prefectures/r08/index.html",
+  "https://www.kyoukaikenpo.or.jp/about/business/insurance_rate/003/index.html",
+  "https://www.kyoukaikenpo.or.jp/assets/R8_13tokyo.pdf",
+  "https://www.kyoukaikenpo.or.jp/shibu/tokyo/assets/R0803_1.pdf"
+ ],
+ "content_hash": "428a9850103876675e627659087da9b041a5b31af08dbf98543ef333c718c022",
+ "media_viewed": {
+  "story_1.jpg": "18326346ee8a85b008946dbb0625989b002240443133e1dc358f09f494c7478f",
+  "story_2.jpg": "5a608ca6819fbd03ca116f331808c86b3afc3840f9f5de03ffca88f8974ad52b",
+  "reel.mp4": "de5d90bac50a1de17239b095bb2a90b6f8ea68912f595a6e56d0a8bda60a6afb",
+  "reel_cover.jpg": "d25f02e780ad1196040c9f0a201a0fb1ae2d0a61a66959c01c16a717f67756e6"
+ },
+ "checked_at": "2026-12-11",
+ "notes": [
+  "日本年金機構「厚生年金保険の保険料」（更新日2026年12月7日）を開き、保険料率18.3%、賞与は標準賞与額（1千円未満切捨て・1回150万円上限）×料率を事業主と被保険者で折半、を確認",
+  "協会けんぽ「令和8年度都道府県単位保険料率」と東京都の保険料額表（令和8年3月分から）を開き、東京都の健康保険9.85%、介護1.62%（40〜64歳）、子ども・子育て支援金0.23%（令和8年4月分から）、厚生年金18.300%が現行どおりであることを確認",
+  "東京支部のお知らせPDF（R0803_1.pdf）は要約で新旧の列が逆に読まれた（9.91%と表示）が、表の配置による読み取りの誤りで、r08の一覧ページ（9.91%から9.85%へ引き下げ）と保険料額表で9.85%を確認",
+  "厚生労働省・こども家庭庁の支援金Q&A（mhlw.go.jp PDF）はWebFetchが許可待ちで開けなかった。賞与への支援金の適用は元の投稿IG-ACC-20261109の検証で確認済みの範囲。0.23%の率自体は協会けんぽの資料で確認",
+  "Pythonで検算：18.3/2+9.85/2+0.23/2=14.19、500×0.1419=70.95（約71万円）、500+70.95=570.95（約571万円）。元の投稿IG-ACC-20261109と数字・条件が一致し、新しい事実は足されていない",
+  "動画の長さ41.99秒（35〜50秒内）。reel_cover・reel_contact・story_1・story_2・途中のコマ（3/9/14/19/24/29/34/40秒）を目視、文字の欠け・はみ出し・重なり・誤字なし",
+  "架空例（東京都・40歳未満）の表示が500万円・71万円・571万円と同じ面にある。14.19%の面は「協会けんぽ東京都・40歳未満」と条件を表示。相対日付なし",
+  "2-Dの税の細部の語なし（税は扱っていない）。「藤山」「強い」「なんです」「*」「△」「−」「たぶん」なし",
+  "キャプション最後から2行目・最後の二択の行とも規定どおり。story_1の「フジヤマが音声で解説します」も規定どおり"
+ ]
+}
