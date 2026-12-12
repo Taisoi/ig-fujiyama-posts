@@ -1,0 +1,28 @@
+{
+ "reviewer": "independent-verifier",
+ "result": "pass",
+ "issues": [],
+ "sources_opened": [
+  "posts/IG-ACC-20261214/post.json",
+  "posts/IG-ACC-20261214/meta.json",
+  "posts/IG-ACC-20261214/factcheck.json"
+ ],
+ "content_hash": "e9cc6ed0124d845c7d747d037f25de54ea309f70f2820d3866e0f9d78261fec6",
+ "media_viewed": {
+  "story_1.jpg": "e26979fecea4674010f5169b5f34cf31b2ec246c1bb845ce95b026e56a460d6b",
+  "story_2.jpg": "ffae8b99ab967265129d1c2ad584b2360647a06d789eca0e2352a07cd396b4df",
+  "reel.mp4": "6ff076035118491342c7eb54bff2bd1dfc9b510a05beb85b5f27a4d1c02ac030",
+  "reel_cover.jpg": "93220c52616caf667a23bd62b2515360c968ce3b1025915bbd51176c47a32fd6"
+ },
+ "checked_at": "2026-12-12",
+ "notes": [
+  "外部の事実を使わない架空例のみ（factcheck.json no_external_facts）。一次資料なし。元のカルーセル IG-ACC-20261214 の post.json・meta.json・factcheck.json と照合",
+  "計算をPythonで再計算：3000×0.02=60、5000−3000=2000、5000÷1000=5、2000÷1000=2。字幕・say・表紙・ストーリーズ・キャプション・factcheck.json の display と元のカルーセルの数字が一致。新しい数字・事実の追加なし",
+  "架空例の表示：表紙（1シーン目）は small「架空例（借入3,000万円を一度に返す）」と字幕「架空例：…月の固定費1,000万円で割った単純計算」が同じ面。3シーン目は small に「架空例（借入3,000万円・金利年2.0%）」と字幕に単純計算の条件、4シーン目は「架空例（月の固定費1,000万円）」と「ほかの入金・支払いは除く」。story_1 見出しに「架空例」。キャプションに「数字はすべて架空例」と注記",
+  "動画のコマ（3・8・14・20・25・31・37秒）、reel_contact.png、reel_cover.jpg、story_1.jpg、story_2.jpg、story_contact.png を目視：文字の欠け・はみ出し・人物との重なりなし",
+  "2-D：税の語なし。3の禁止語（強い・*・△・−・なんです・藤山・たぶん）なし。相対日付なし",
+  "キャプション最後から2行目はリールの固定文「詳しい図解とチェックリストはプロフィールの投稿で。保存して月末に見返してください」、最後の行は『済』か『まだ』の二択。メルマガ誘導はこの2行より前",
+  "軽微：2シーン目「金利が上がった」は思い込みの台詞で数値・時期なし（元のカルーセル02枚目と同じ）",
+  "軽微：voice.json の読み（かな）は数字・内容とも字幕と一致"
+ ]
+}
