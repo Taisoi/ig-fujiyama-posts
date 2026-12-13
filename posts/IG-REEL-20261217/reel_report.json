@@ -1,0 +1,17 @@
+{
+ "scenes": 8,
+ "seconds": 35.8,
+ "voice": true,
+ "bytes": 2620232,
+ "poses": [
+  "p28",
+  "n39",
+  "n14",
+  "n38",
+  "n26",
+  "n35",
+  "pose_B",
+  "n29"
+ ],
+ "warnings": []
+}
