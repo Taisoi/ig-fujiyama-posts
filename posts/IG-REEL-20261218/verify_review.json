@@ -1,0 +1,13 @@
+{
+ "reviewer": "independent-verifier",
+ "result": "pass",
+ "issues": [],
+ "sources_opened": [],
+ "content_hash": "6f52a054e9a4b19907c1d8a735c2fc733851d1e2ca6ef8be52a043761c53a31b",
+ "media_viewed": {
+  "story_1.jpg": "10d977cf94a910d8a9a774892f52a799b8644efdd05d7806d102c61a10652dff",
+  "story_2.jpg": "399b03c01a82baf52ef145e587e11de9319a93775966809df726dbdda1a93807",
+  "reel.mp4": "5d863309f1b24c0d54610e091460ac3381076c94cc619b0ae7eb191935ce9a20",
+  "reel_cover.jpg": "27d7626c52b517a6558b6c3712e1bdac0af3b9326861e19e6435698e67367cbf"
+ }
+}
