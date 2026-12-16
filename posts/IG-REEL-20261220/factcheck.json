@@ -1,0 +1,117 @@
+{
+ "no_external_facts": true,
+ "sources": [],
+ "claims": [],
+ "numbers": [
+  {
+   "label": "年商",
+   "expr": "50000",
+   "value": 50000,
+   "tolerance": 0.06,
+   "kind": "架空例",
+   "conditions": [
+    "A社"
+   ],
+   "display": [
+    "5億円"
+   ]
+  },
+  {
+   "label": "営業利益",
+   "expr": "2000",
+   "value": 2000,
+   "tolerance": 0.06,
+   "kind": "架空例",
+   "conditions": [
+    "A社"
+   ],
+   "display": [
+    "2,000万円"
+   ]
+  },
+  {
+   "label": "売掛金",
+   "expr": "9000",
+   "value": 9000,
+   "tolerance": 0.06,
+   "kind": "架空例",
+   "conditions": [
+    "A社"
+   ],
+   "display": [
+    "9,000万円"
+   ]
+  },
+  {
+   "label": "在庫",
+   "expr": "7000",
+   "value": 7000,
+   "tolerance": 0.06,
+   "kind": "架空例",
+   "conditions": [
+    "A社"
+   ],
+   "display": [
+    "7,000万円"
+   ]
+  },
+  {
+   "label": "買掛金",
+   "expr": "5000",
+   "value": 5000,
+   "tolerance": 0.06,
+   "kind": "架空例",
+   "conditions": [
+    "A社"
+   ],
+   "display": [
+    "5,000万円"
+   ]
+  },
+  {
+   "label": "売掛金＋在庫−買掛金",
+   "expr": "9000+7000-5000",
+   "value": 11000,
+   "tolerance": 0.06,
+   "kind": "架空例",
+   "conditions": [
+    "A社"
+   ],
+   "display": [
+    "1億1,000万円",
+    "1,000万円"
+   ],
+   "note": "「1億1,000万円」の下4桁部分が数字の検出で「1,000万円」として拾われるため併記"
+  },
+  {
+   "label": "月の売上",
+   "expr": "50000/12",
+   "value": 4166.67,
+   "tolerance": 0.06,
+   "kind": "架空例",
+   "conditions": [
+    "A社"
+   ],
+   "display": [
+    "4,167万円",
+    "約4,167万円"
+   ]
+  },
+  {
+   "label": "月商倍率",
+   "expr": "(9000+7000-5000)/(50000/12)",
+   "value": 2.64,
+   "tolerance": 0.06,
+   "kind": "架空例",
+   "conditions": [
+    "A社"
+   ],
+   "display": [
+    "2.6か月分",
+    "約2.6か月分"
+   ]
+  }
+ ],
+ "verified_values": [],
+ "verified_dates": []
+}
