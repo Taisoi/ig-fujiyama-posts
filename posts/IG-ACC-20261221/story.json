@@ -1,0 +1,33 @@
+{
+ "id": "IG-ACC-20261221",
+ "series": "accounting",
+ "frames": [
+  {
+   "type": "ask",
+   "label": "12月21日の投稿【架空例】",
+   "pose": "p44",
+   "title": "値上げ前のまとめ買い<br>お金は<span class=\"em\">どこへ</span>？",
+   "sub": "利益は<span class=\"em\">減らない</span>のに…"
+  },
+  {
+   "type": "points",
+   "pose": "n36",
+   "heading": "買う前に<br><span class=\"em\">3つ</span>確かめる",
+   "items": [
+    "買った後の手元資金を出す",
+    "浮く額と出るお金を並べる",
+    "足りない月は先に銀行へ"
+   ]
+  },
+  {
+   "type": "cta",
+   "pose": "n29",
+   "heading": "チェックリストは<br><span class=\"em\">12月21日の投稿</span>で",
+   "lines": [
+    "保存して月末に見返す",
+    "無料メルマガ「経営ノート通信」"
+   ],
+   "button": "プロフィールの<br>リンクから"
+  }
+ ]
+}
