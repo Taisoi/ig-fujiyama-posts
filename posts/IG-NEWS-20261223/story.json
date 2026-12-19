@@ -1,0 +1,33 @@
+{
+ "id": "IG-NEWS-20261223",
+ "series": "news",
+ "frames": [
+  {
+   "type": "ask",
+   "label": "12月23日の投稿",
+   "pose": "p45",
+   "title": "借入金利<br>上がった会社は<span class=\"em\">増えた</span>？",
+   "sub": "日銀の短観に<span class=\"em\">答え</span>があります"
+  },
+  {
+   "type": "points",
+   "pose": "pose_D",
+   "heading": "金利が上がる前に<br><span class=\"em\">3つ</span>",
+   "items": [
+    "借入ごとの金利を一覧にする",
+    "上がった時の利息を出す",
+    "次の金利見直し日を確かめる"
+   ]
+  },
+  {
+   "type": "cta",
+   "pose": "p48",
+   "heading": "チェックリストは<br><span class=\"em\">12月23日の投稿</span>で",
+   "lines": [
+    "保存して月末に見返す",
+    "無料メルマガ「経営ノート通信」"
+   ],
+   "button": "プロフィールの<br>リンクから"
+  }
+ ]
+}
