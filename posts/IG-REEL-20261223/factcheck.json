@@ -1,0 +1,127 @@
+{
+ "no_external_facts": true,
+ "sources": [],
+ "claims": [],
+ "numbers": [
+  {
+   "label": "年商",
+   "expr": "12000",
+   "value": 12000,
+   "tolerance": 0.06,
+   "kind": "架空例",
+   "conditions": [
+    "B社"
+   ],
+   "display": [
+    "1.2億円"
+   ]
+  },
+  {
+   "label": "税引後の利益",
+   "expr": "300",
+   "value": 300,
+   "tolerance": 0.06,
+   "kind": "架空例",
+   "conditions": [
+    "B社"
+   ],
+   "display": [
+    "300万円"
+   ]
+  },
+  {
+   "label": "減価償却費",
+   "expr": "400",
+   "value": 400,
+   "tolerance": 0.06,
+   "kind": "架空例",
+   "conditions": [
+    "B社"
+   ],
+   "display": [
+    "400万円"
+   ]
+  },
+  {
+   "label": "返済に使えるお金",
+   "expr": "300+400",
+   "value": 700,
+   "tolerance": 0.06,
+   "kind": "架空例",
+   "conditions": [
+    "B社"
+   ],
+   "display": [
+    "700万円"
+   ]
+  },
+  {
+   "label": "月の元金返済",
+   "expr": "80",
+   "value": 80,
+   "tolerance": 0.06,
+   "kind": "架空例",
+   "conditions": [
+    "B社"
+   ],
+   "display": [
+    "80万円"
+   ]
+  },
+  {
+   "label": "年間の元金返済",
+   "expr": "80*12",
+   "value": 960,
+   "tolerance": 0.06,
+   "kind": "架空例",
+   "conditions": [
+    "B社"
+   ],
+   "display": [
+    "960万円"
+   ]
+  },
+  {
+   "label": "差し引き（毎年出ていくお金）",
+   "expr": "700-960",
+   "value": -260,
+   "tolerance": 0.06,
+   "kind": "架空例",
+   "conditions": [
+    "B社"
+   ],
+   "display": [
+    "▲260万円",
+    "260万円"
+   ]
+  },
+  {
+   "label": "月あたり（途中の値）",
+   "expr": "260/12",
+   "value": 21.67,
+   "tolerance": 0.01,
+   "kind": "架空例",
+   "conditions": [
+    "B社"
+   ],
+   "display": [
+    "21.7万円"
+   ]
+  },
+  {
+   "label": "利益を増やす目安（月）",
+   "expr": "round(260/12)",
+   "value": 22,
+   "tolerance": 0.01,
+   "kind": "架空例",
+   "conditions": [
+    "B社"
+   ],
+   "display": [
+    "22万円"
+   ]
+  }
+ ],
+ "verified_values": [],
+ "verified_dates": []
+}

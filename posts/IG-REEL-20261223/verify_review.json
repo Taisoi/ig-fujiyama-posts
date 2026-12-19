@@ -1,0 +1,47 @@
+{
+ "reviewer": "independent-verifier",
+ "reviewed_at": "2026-12-20",
+ "result": "pass",
+ "issues": [],
+ "suggestions": [
+  "1シーン目・ストーリーズ1枚目の「あと月約22万円、利益を増やせば止まる」は税引後の利益を月約22万円（年264万円）増やす前提の話で、減価償却費と元金返済が今のままという条件つき。元の投稿の処方箋③と同じ内容で新しい事実ではないが、次回以降はキャプションに「税引後の利益で」と一言あると誤解が減る",
+  "キャプション最後から2行目は、規定文の「チェックリスト」を「処方箋」に置き換えている（元の投稿の最終ページがチェックリスト形式でないため。memoに理由の記載あり）。内容としては正確なので問題とはしない",
+  "7・8シーン目とストーリーズ2枚目には「架空」の表示がないが、金額は出ていない面のため2-A-4には当たらない"
+ ],
+ "sources_opened": [
+  "posts/IG-DIAG-20261022/post.json",
+  "posts/IG-DIAG-20261022/meta.json",
+  "posts/IG-DIAG-20261022/story.json",
+  "posts/IG-REEL-20261223/reel.json",
+  "posts/IG-REEL-20261223/story.json",
+  "posts/IG-REEL-20261223/meta.json",
+  "posts/IG-REEL-20261223/factcheck.json",
+  "posts/IG-REEL-20261223/voice/voice.json",
+  "posts/IG-REEL-20261223/reel_report.json",
+  "posts/IG-REEL-20261223/story_report.json",
+  "posts/IG-REEL-20261223/reel_cover.jpg",
+  "posts/IG-REEL-20261223/reel_contact.png",
+  "posts/IG-REEL-20261223/story_1.jpg",
+  "posts/IG-REEL-20261223/story_2.jpg",
+  "reel.mp4 のコマ（2・8・15・22・28・33・39・46秒）",
+  "PRODUCTION.md 2-A・2-B・2-D・3・8"
+ ],
+ "checks": {
+  "seconds": "48.69秒（ffprobe）／reel_report 48.7秒。50秒以内",
+  "calc": "300+400=700、80×12=960、700−960=▲260、260÷12=21.67→21.7→約22（Pythonで再計算一致）",
+  "numbers_in_public_faces": "1.2億円・3店舗・300万円・400万円・700万円・80万円・960万円・▲260万円・12か月・21.7万円・22万円。すべて元の投稿の数字かその計算途中の値。factcheck.json numbers と一致",
+  "no_external_facts": "架空事例で外部の制度・税の事実を使っていないため true で正しい",
+  "rules": "「強い」「△」「〜なんです」「*」・相対日付・税の細部の語なし。マイナスの値は▲（「−」は引き算の記号としてのみ使用）。ハッシュタグ5個でシリーズタグが先頭",
+  "caption_last_two_lines": "最後から2行目に保存の呼びかけ、最後は「済／まだ」の二択",
+  "first_scene": "数字（月約22万円）と結論から開始、【架空事例】の小見出しあり",
+  "profile_cta": "最後のシーンで「続きはプロフィールから」を1回（画面と読み上げ）",
+  "voice_vs_say": "8行とも読み上げ文（かな）と字幕sayの内容が一致。6行目の切り取った一文は字幕にも無い"
+ },
+ "content_hash": "d45ff3d03646dd0fb92ff22e25d796ece9a3b47d5219895bc5624fda8d15eda0",
+ "media_viewed": {
+  "reel_cover.jpg": "3c9de71d3f4e60bc034b2db710f59ac6d0fde1fa5931078938fe1c29ed7047a6",
+  "story_1.jpg": "f128a765916aab296a891e1a86abdd1e18700e77999f348e93a3f348ce0471fc",
+  "story_2.jpg": "16f24b4a1962ac56d3cee1be1850637159a29e1d78085e2d4ab9f09f50c56c65",
+  "reel.mp4": "6ac7dc23bb1469eda635d9fdbbc0afe3a667411383d705cbe7742c4004392461"
+ }
+}
