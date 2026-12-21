@@ -1,0 +1,24 @@
+{
+ "reviewer": "independent-verifier",
+ "result": "pass",
+ "issues": [],
+ "sources_opened": [
+  "https://www2.jpx.co.jp/disc/65660/140120261113579922.pdf"
+ ],
+ "content_hash": "add17562a695141d4128f08a56022afbe7e488e1aedbf7e15089b9d16b08130f",
+ "media_viewed": {
+  "01.jpg": "a06e8857fe5a15b59172b328b32dc5db18f525cbb02ecbc369db39d68567c819",
+  "02.jpg": "8d411c4c565aab11bc556d3b18e98cbd87104bc42732ba88ab7845e5de76c6e7",
+  "03.jpg": "e473eb9b1a702060683efcce915778bbf1719cc5160cd457e0d2fb881b63fc03",
+  "04.jpg": "08fdeecdd40823f0af3ff721eec4ef0069d3d8d26f2a0bcd23f373900ffca552",
+  "05.jpg": "b53eca2b01dab2bb59e2e02c475f29c08618f2644e6f3e06de0ae3590c07f557",
+  "06.jpg": "acd6e77ca1c90b5488e52427514fbc63442f7f8876936939bbcc12fd6492c600",
+  "07.jpg": "e1d619fd157d589c3ca599a3659ab33bc6e0dbea5035d65e3965cbd59b7c32ea",
+  "08.jpg": "ecdfbe61d4da867f4c382ed7f418b28ae4bcb2df15a4f8ba165c43494cfdf86e",
+  "09.jpg": "636eb8fb841c8cefc3350f78f36abb4d44f42724266361716a74ed6a232a7a6a",
+  "10.jpg": "4cab0df7bc7d42e073fd082c4ecb3a44c55e545e07cb7b9133bfff551efb4fc3",
+  "story_1.jpg": "d8cf4fba15f8898fbd46c00d37ca4ccb660b1dd78ca00f674c6d8b25654106ad",
+  "story_2.jpg": "578c6ca55ac5d3abdaa638d418326205da67d4cd89bb91b7e67d26d55e874ab5",
+  "story_3.jpg": "86b92f146a76b76e25bb17e8f76b5d1f6c554be599698749262ee211d06c9e03"
+ }
+}
