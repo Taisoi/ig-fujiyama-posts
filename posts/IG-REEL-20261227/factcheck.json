@@ -1,0 +1,212 @@
+{
+ "no_external_facts": true,
+ "sources": [],
+ "claims": [],
+ "numbers": [
+  {
+   "label": "前期の年商",
+   "expr": "30000",
+   "value": 30000,
+   "tolerance": 0.06,
+   "kind": "架空例",
+   "conditions": [
+    "C社"
+   ],
+   "display": [
+    "3億円"
+   ]
+  },
+  {
+   "label": "当期の年商",
+   "expr": "33000",
+   "value": 33000,
+   "tolerance": 0.06,
+   "kind": "架空例",
+   "conditions": [
+    "C社"
+   ],
+   "display": [
+    "3.3億円",
+    "3億3,000万円"
+   ]
+  },
+  {
+   "label": "前期の営業利益",
+   "expr": "7500-6600",
+   "value": 900,
+   "tolerance": 0.06,
+   "kind": "架空例",
+   "conditions": [
+    "C社"
+   ],
+   "display": [
+    "900万円",
+    "900万"
+   ]
+  },
+  {
+   "label": "当期の営業利益",
+   "expr": "7260-6900",
+   "value": 360,
+   "tolerance": 0.06,
+   "kind": "架空例",
+   "conditions": [
+    "C社"
+   ],
+   "display": [
+    "360万円",
+    "360万"
+   ]
+  },
+  {
+   "label": "前期の粗利率",
+   "expr": "7500/30000*100",
+   "value": 25,
+   "tolerance": 0.06,
+   "kind": "架空例",
+   "conditions": [
+    "C社"
+   ],
+   "display": [
+    "25%"
+   ]
+  },
+  {
+   "label": "当期の粗利率",
+   "expr": "7260/33000*100",
+   "value": 22,
+   "tolerance": 0.06,
+   "kind": "架空例",
+   "conditions": [
+    "C社"
+   ],
+   "display": [
+    "22%"
+   ]
+  },
+  {
+   "label": "販管費の増加",
+   "expr": "6900-6600",
+   "value": 300,
+   "tolerance": 0.06,
+   "kind": "架空例",
+   "conditions": [
+    "C社"
+   ],
+   "display": [
+    "300万円",
+    "＋300万円"
+   ]
+  },
+  {
+   "label": "売上の増加",
+   "expr": "33000-30000",
+   "value": 3000,
+   "tolerance": 0.06,
+   "kind": "架空例",
+   "conditions": [
+    "C社"
+   ],
+   "display": [
+    "3,000万円",
+    "＋3,000万円"
+   ]
+  },
+  {
+   "label": "前期の粗利",
+   "expr": "7500",
+   "value": 7500,
+   "tolerance": 0.06,
+   "kind": "架空例",
+   "conditions": [
+    "C社"
+   ],
+   "display": [
+    "7,500万円"
+   ]
+  },
+  {
+   "label": "当期の粗利",
+   "expr": "7260",
+   "value": 7260,
+   "tolerance": 0.06,
+   "kind": "架空例",
+   "conditions": [
+    "C社"
+   ],
+   "display": [
+    "7,260万円"
+   ]
+  },
+  {
+   "label": "粗利の減少",
+   "expr": "7500-7260",
+   "value": 240,
+   "tolerance": 0.06,
+   "kind": "架空例",
+   "conditions": [
+    "C社"
+   ],
+   "display": [
+    "240万円",
+    "▲240万円"
+   ]
+  },
+  {
+   "label": "前期の粗利率で計算した当期の粗利",
+   "expr": "33000*0.25",
+   "value": 8250.0,
+   "tolerance": 0.06,
+   "kind": "架空例",
+   "conditions": [
+    "C社"
+   ],
+   "display": [
+    "8,250万円"
+   ]
+  },
+  {
+   "label": "前期の粗利率との差",
+   "expr": "33000*0.25-7260",
+   "value": 990.0,
+   "tolerance": 0.06,
+   "kind": "架空例",
+   "conditions": [
+    "C社"
+   ],
+   "display": [
+    "990万円"
+   ]
+  },
+  {
+   "label": "前期の販管費",
+   "expr": "6600",
+   "value": 6600,
+   "tolerance": 0.06,
+   "kind": "架空例",
+   "conditions": [
+    "C社"
+   ],
+   "display": [
+    "6,600万円"
+   ]
+  },
+  {
+   "label": "当期の販管費",
+   "expr": "6900",
+   "value": 6900,
+   "tolerance": 0.06,
+   "kind": "架空例",
+   "conditions": [
+    "C社"
+   ],
+   "display": [
+    "6,900万円"
+   ]
+  }
+ ],
+ "verified_values": [
+  "15人"
+ ],
+ "verified_dates": []
+}
