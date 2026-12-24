@@ -1,0 +1,33 @@
+{
+ "id": "IG-ACC-20261228",
+ "series": "accounting",
+ "frames": [
+  {
+   "type": "ask",
+   "label": "12月28日の投稿【架空例】",
+   "pose": "n08",
+   "title": "残高3,000万円<br>全部<span class=\"em\">使える</span>？",
+   "sub": "先にもらったお金が<span class=\"em\">混ざって</span>いませんか"
+  },
+  {
+   "type": "points",
+   "pose": "p47",
+   "heading": "大きな支払いの前に<br><span class=\"em\">3つ</span>",
+   "items": [
+    "残高から前受金を引く",
+    "残りを固定費の月数で見る",
+    "足りないなら先に銀行へ"
+   ]
+  },
+  {
+   "type": "cta",
+   "pose": "n41",
+   "heading": "チェックリストは<br><span class=\"em\">12月28日の投稿</span>で",
+   "lines": [
+    "保存して月末に見返す",
+    "無料メルマガ「経営ノート通信」"
+   ],
+   "button": "プロフィールの<br>リンクから"
+  }
+ ]
+}

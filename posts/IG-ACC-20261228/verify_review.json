@@ -1,0 +1,23 @@
+{
+ "reviewer": "independent-verifier",
+ "result": "pass",
+ "issues": [],
+ "sources_opened": [],
+ "content_hash": "6f648eadfba717768648d729230eb45400b558c9850b8b9e96475fa9a27c2248",
+ "media_viewed": {
+  "01.jpg": "c062c41185a9062d10e3f115d94dfbe3c4cf96188c978f7d662e5f7728ae407e",
+  "02.jpg": "e91bde750f7787d259e1116a18cd1fb7066c5f38d8e3e8443dcf6b4af3025950",
+  "03.jpg": "10be49a6acacf69819484e63c435688f085df3177d1c2a2d93a1fd03ee08d23c",
+  "04.jpg": "59c21fcd372d30441bbc56ec564305054e6d4da5e68b92aad853846f48f50d13",
+  "05.jpg": "a068c7d3ffd150b50f41a18bd0ba463d610c0826554caecbcb5062e0263bc1ef",
+  "06.jpg": "88d470cc5bebd8f32a73c05f857e7076a3ff12422206b4d7d52894cb849cc80a",
+  "07.jpg": "ba29dd75ed4e8836eb1414df62cc6ff9619118442fb8ad35e7a45ccc2c63d142",
+  "08.jpg": "a21314d19acd8c080a37ba17744359683648272ae9796ef835a6672f79d132a8",
+  "09.jpg": "32b67d4c9b599f28fdbd397c949039f0c78f7a8ef1f58c9a5fda3e846d5c4f0e",
+  "10.jpg": "015915f7602720ae2bba20fb6c24945649cf45b930bf2edda39bf762699e13db",
+  "story_1.jpg": "6777c8002d2a617747f72a13443254fe56e0f7617cc50824fb49e65731f8c7cf",
+  "story_2.jpg": "d466aa1c4596c8d9f0d4bb837eb3f1f762a3c0672b37f03749794151a7c95729",
+  "story_3.jpg": "f34b2513e89c5deb688b7faf45eae4dda7569c8e2571336b186bc3a0bde825cf"
+ },
+ "notes": "外部の事実を使わない架空例（no_external_facts）。01〜10.jpg・story_1〜3.jpgを全て目視（文字の欠け・はみ出し・誤字なし、render/storyのwarnings 0）。meta.json・post.json・story.json・factcheck.json を確認。numbersのexpr 6件をPythonで再計算し全一致（1,200/5/2/1,500/300/2,500）。公開面の金額はすべてdisplayかverified_valuesに含まれる。表紙に「架空例：スクール運営J社／前受金1,800万円を差し引いた場合」あり、各数字スライドに架空例表示あり。▲表記、「強い」「〜なんです」「*」「藤山」「△」不使用、相対日付・不安をあおる表現・2-Dの税の細部なし。前受金は役務提供まで負債・提供時に売上という説明は一般的な会計の考え方として妥当。キャプション最後の2行は固定の形どおり。軽微な所感（保留理由ではない）：story_1は【架空例】表示はあるがJ社名・前受金の条件は同じ面に無い（3,000万円は前提の残高で結論の金額ではないため許容）。"
+}
