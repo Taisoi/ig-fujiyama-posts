@@ -1,0 +1,38 @@
+{
+ "reviewer": "independent-verifier",
+ "reviewed_at": "2026-12-27",
+ "result": "pass",
+ "issues": [],
+ "suggestions": [
+  "03.jpg・07.jpgの「−」「÷」は計算記号で、▲ルールの対象外と判断した"
+ ],
+ "sources_opened": [
+  "取得方法：WebSearch（allowed_domains boj.or.jp）で出たURL、またはそのページ内のリンクをWebFetchで開いた。返答はWebFetchの保存コピー（2026-12-25〜26取得）の抜粋・要約",
+  "https://www.boj.or.jp/mopo/mpmdeci/mpr_2026/k261218b.pdf ：1.5%程度に引き上げ（従来は1.25%程度）、情勢に応じて引き続き利上げの方針。03・04.jpg、件名、キャプションと一致",
+  "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf ：決定日2026年12月18日、around 1.5 percent、適用は12月21日から（英語版）。日本語版 k261218a.pdf は許可待ちで開けず、英語版と公表文一覧で決定日を確認した",
+  "https://www.boj.or.jp/mopo/mpmdeci/mpr_2026/k260918b.pdf ：1.25%程度に引き上げ（従来は1.0%程度）",
+  "https://www.boj.or.jp/mopo/mpmdeci/mpr_2026/k260918a.pdf ：決定日2026年9月18日、1.25%程度",
+  "https://www.boj.or.jp/mopo/mpmdeci/mpr_2026/k260616c.pdf ：1.0%程度に引き上げ（従来は0.75%程度）",
+  "https://www.boj.or.jp/mopo/mpmdeci/mpr_2026/k260616a.pdf ：決定日2026年6月16日、1.0%程度",
+  "https://www.boj.or.jp/mopo/mpmdeci/state_2026/index.htm ：2026年の「金融市場調節方針の変更について」は6月16日・9月18日・12月18日の3件。3回と一致",
+  "https://www.boj.or.jp/about/press/kaiken_2026/kk261221a.pdf ：会見2026年12月18日、掲載12月21日。p.5「特に中小企業の一部では、金利が上がって利払い費、金利負担の高まりを指摘する声が」「徐々に増えている」。p.2・p.3 引き続き政策金利を引き上げ。04.jpgとキャプションの要約と一致",
+  "計算（Python）：1.5−0.75＝0.75、1.5÷0.75＝2、8,000万円×0.75%＝60万円、60万円÷3%＝2,000万円。06・07.jpgは同じ面に架空例と条件の表示あり"
+ ],
+ "content_hash": "7d96533366ec6ec289d5662931eb36b920e40829250910b7ebaee77a3b66c142",
+ "media_viewed": {
+  "01.jpg": "7efad19d60c2a798f62f91191e52f77e8e193ce3f572332a96b2f76eb2acdc28",
+  "02.jpg": "4db4a31fc88b5f52d6b344b947142f857eb1b9fff75364e03a9280a15786ad50",
+  "03.jpg": "a7d78ff920616a27d508a31531af41b37aabe15cab4b3f8c563b5964feaf9358",
+  "04.jpg": "62497eed1cc4d31dc40723fdb43d9a2b6cc77cf452eada6a43dbf32a1d9726f8",
+  "05.jpg": "32857b43787c0bfab725f94c705dd345729ecf8ba16d3df8dbda1077d327adcf",
+  "06.jpg": "a76f04c21062b7b203c712427f0c6a5e7d859c3b4a323ccea41e635f1015de2c",
+  "07.jpg": "fcd49811cc6ddb56003ed4a8b64956ca52ca59c2a5121917c99154bd9ec0deb8",
+  "08.jpg": "726e1411ae115427b407907b132eda040689eb07c337040f6bb19804b9f6146c",
+  "09.jpg": "df10d97b7035e081095ea014b9140ce9c4efecec766c1458232b8191428495d6",
+  "10.jpg": "3312b122db9c76c8f96094f11a7fe6d2535cf48f73c6dbf635331252e7660091",
+  "story_1.jpg": "abdb7933711e44ba2481eec8ea7c10bc9b4868c6f9535b8dd5e3edac74143179",
+  "story_2.jpg": "cc6ffcc104678a2784a8b1704603166e245fbeb4c6c9d1d4092b31db8cb6f684",
+  "story_3.jpg": "1b1d87c7c09f7dc712a63fdb80d48dc792518a6f63af75e6b2dd0d5bcda8a8b9"
+ },
+ "recheck": "2026-12-27 再検証：前回の提案1〜4の反映を確認。story_1.jpg を開き直して確認（副題「0.75%→1.5%程度 響く時期は2通り」、欠け・重なりなし）。キャプション全文を読み直し、数字・日付・発言は前回開いた一次資料の内容と一致。01〜10.jpg・story_2・3.jpg は前回見た版とハッシュが同一のため開き直していない。一次資料も再取得していない"
+}
