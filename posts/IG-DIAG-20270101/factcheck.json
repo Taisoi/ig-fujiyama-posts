@@ -1,0 +1,90 @@
+{
+ "sources": [
+  {
+   "id": "S1",
+   "title": "金融庁「金融検査マニュアル別冊〔中小企業融資編〕」（平成27年1月）",
+   "url": "https://www.fsa.go.jp/manual/manualj/manual_yokin/bessatu/y1-01.pdf",
+   "checked_at": "2026-12-29",
+   "locator": "検証ポイント1 代表者等との一体性（1）企業の実態的な財務内容：「代表者等への貸付金や未収金等がある場合には、その回収可能性を検討し回収不能額がある場合には当該企業の自己資本相当額から減額する」",
+   "fetched": true
+  },
+  {
+   "id": "S2",
+   "title": "金融庁 検査マニュアル関係の掲載ページ（廃止の記載）",
+   "url": "https://www.fsa.go.jp/common/law/kensamanual.html",
+   "checked_at": "2026-12-29",
+   "locator": "「これらの文書は令和元年12月18日に廃止しました」",
+   "fetched": true
+  }
+ ],
+ "claims": [
+  {
+   "text": "銀行は多くの場合、戻る見込みの薄い社長への貸付金を純資産から差し引いて見る",
+   "source": "S1"
+  },
+  {
+   "text": "金融検査マニュアルは現在は廃止",
+   "source": "S2"
+  }
+ ],
+ "numbers": [
+  {
+   "label": "月の個人の支払い（万円）",
+   "expr": "12+6+7",
+   "value": 25,
+   "kind": "架空例",
+   "conditions": [
+    "K社"
+   ],
+   "display": [
+    "25万円"
+   ]
+  },
+  {
+   "label": "4年分の役員貸付金（万円）",
+   "expr": "(12+6+7)*12*4",
+   "value": 1200,
+   "kind": "架空例",
+   "conditions": [
+    "K社"
+   ],
+   "display": [
+    "1,200万円"
+   ]
+  },
+  {
+   "label": "銀行が見る実質の純資産（万円）",
+   "expr": "2200-1200",
+   "value": 1000,
+   "kind": "架空例",
+   "conditions": [
+    "K社"
+   ],
+   "display": [
+    "1,000万円"
+   ]
+  },
+  {
+   "label": "返す計画（万円）",
+   "expr": "20*12*5",
+   "value": 1200,
+   "kind": "架空例",
+   "conditions": [
+    "K社"
+   ],
+   "display": [
+    "20万円"
+   ]
+  }
+ ],
+ "verified_values": [
+  "2,200万円",
+  "3億円",
+  "900万円",
+  "2,500万円",
+  "12万円",
+  "6万円",
+  "7万円"
+ ],
+ "verified_dates": []
+}

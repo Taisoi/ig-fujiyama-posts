@@ -1,0 +1,28 @@
+{
+ "reviewer": "independent-verifier",
+ "reviewed_at": "2026-12-29",
+ "result": "pass",
+ "issues": [],
+ "sources_opened": [
+  "https://www.fsa.go.jp/manual/manualj/y1_02.pdf",
+  "https://www.fsa.go.jp/manual/manualj/manual_yokin/bessatu/y1-01.pdf",
+  "https://www.fsa.go.jp/common/law/yushidp_final.pdf",
+  "https://www.fsa.go.jp/common/law/kensamanual.html"
+ ],
+ "content_hash": "90a5bee8128ba57caa85b9e783bcfb114fe7c61ca6794eab9460c971a552ac97",
+ "media_viewed": {
+  "01.jpg": "bfce43db571817b15eb63ba9e2d24c0e3f22b91a14f9f5e590517a9fd5228273",
+  "02.jpg": "7cf525f6d6a04ec88a40e66b40d5da6532b2b743961d7e1e92383b3eb0b798da",
+  "03.jpg": "db8f970b6d9686930007c6883f06f7188c230ab3a38621b0da10f9355639a67c",
+  "04.jpg": "51199d40335831d117049aff2ad1d808ca16714ab1e94d16dc16e6257aebea3b",
+  "05.jpg": "65b780f3497980d7d8570c1a8eb6ddf3980486185753f3ae4faabf3887b24284",
+  "06.jpg": "83eca1c9cd70f3c1eaf0d80959d54c7a64cfd0f732a6145f3020ed5dab6cd92e",
+  "07.jpg": "9750e4b1a0e20b92b5962cfff2d173271b5824d9410c5ad57898237721283972",
+  "08.jpg": "5cad780aa2cd5451dee810c20ebaebe01b5b0a85fc659e4bc3fdba6c7a29d957",
+  "09.jpg": "8323a3390f31959ebb156da8d1103ae1628491a5cfc3eeeaf5ce0665f7e6c42e",
+  "10.jpg": "0186df6ddf63f86cd40c41dbf7e5a813dc9b3a2aa5ab7955d92aff2c7bd0fb65",
+  "story_1.jpg": "08d4c2f2a5535432c3c2f0a7907ecf8a539d2e77fc5c03667e0fceeab3c2acde",
+  "story_2.jpg": "3d9806b9981caba1dbcc4f9434afc38f3288993ce5596b9cb6493888137d3017",
+  "story_3.jpg": "e48e07260c83398d1a3457e40d7ce77ee03ae7a168e35397127e2a922e243915"
+ }
+}

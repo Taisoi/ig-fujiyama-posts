@@ -1,0 +1,33 @@
+{
+ "id": "IG-DIAG-20270101",
+ "series": "diagnosis",
+ "frames": [
+  {
+   "type": "ask",
+   "label": "1月1日の投稿【架空事例】",
+   "pose": "n10",
+   "title": "会社の通帳から<br><span class=\"em\">社長個人</span>の支払い？",
+   "sub": "運送会社K社の<span class=\"em\">決算書診断</span>"
+  },
+  {
+   "type": "points",
+   "pose": "p47",
+   "heading": "要点は<br><span class=\"em\">3つ</span>",
+   "items": [
+    "個人の支払いを通帳で分ける",
+    "貸付金の残高を3年分並べる",
+    "毎月返す額と年数を決める"
+   ]
+  },
+  {
+   "type": "cta",
+   "pose": "n09",
+   "heading": "チェックリストは<br><span class=\"em\">1月1日の投稿</span>で",
+   "lines": [
+    "保存して月末に見返す",
+    "無料メルマガ「経営ノート通信」"
+   ],
+   "button": "プロフィールの<br>リンクから"
+  }
+ ]
+}
