@@ -1,0 +1,21 @@
+{
+ "reviewer": "independent-verifier",
+ "reviewed_at": "2026-12-29",
+ "result": "pass",
+ "issues": [],
+ "sources_opened": [
+  "https://www.boj.or.jp/mopo/mpmdeci/mpr_2026/k261218b.pdf",
+  "https://www.boj.or.jp/mopo/mpmdeci/mpr_2026/k261218a.pdf",
+  "https://www.boj.or.jp/mopo/mpmdeci/mpr_2026/k260918a.pdf",
+  "https://www.boj.or.jp/mopo/mpmdeci/mpr_2026/k260616a.pdf",
+  "https://www.boj.or.jp/mopo/mpmdeci/mpr_2026/k260616c.pdf",
+  "https://www.boj.or.jp/mopo/mpmdeci/state_2026/index.htm"
+ ],
+ "content_hash": "49d6643df6741bef8b00e5a13e5ee02b92f73424b4c03f4b77290da16451b83d",
+ "media_viewed": {
+  "story_1.jpg": "c65a8f8c9efa14bd677bf5b5259f7ba45ecaba890974bcbf4d5fa4d230960af6",
+  "story_2.jpg": "597e88fb3e8981a3dff203fe3f5abfb04a03bb2be0d263cbcd47fc264ab06ccc",
+  "reel.mp4": "dfcf637fc14ea290ee7f0b476bc66e92170004be4d1958e85930f64206fcb958",
+  "reel_cover.jpg": "7a71e6e941120fde5ce88c61a20d4f9a44b67bbac079c2d3507a846ce5a31e56"
+ }
+}
