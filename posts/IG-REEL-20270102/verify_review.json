@@ -1,0 +1,17 @@
+{
+ "reviewer": "independent-verifier",
+ "reviewed_at": "2026-12-30",
+ "result": "pass",
+ "issues": [],
+ "sources_opened": [
+  "https://www.fsa.go.jp/manual/manualj/manual_yokin/bessatu/y1-01.pdf",
+  "https://www.fsa.go.jp/common/law/kensamanual.html"
+ ],
+ "content_hash": "7b55b9b31b5d8e89ee8da0844824ae71aa38be26fa54517212651f1124705d33",
+ "media_viewed": {
+  "story_1.jpg": "8ba7f005d98ac0b881f15a6b25841843564481c4772155c20d0ccf0e346a0d13",
+  "story_2.jpg": "103b749bf4e23fcd4576a65ea53e4b2d90ff456f34165a9996ab68354a339360",
+  "reel.mp4": "afb54c7d357eceea78a06fac3227159d4e5a6b757c4b8950a40c18e9df588d71",
+  "reel_cover.jpg": "d246dd872cc93b1bacbe694f806a340f410c59137dba2e5ab9c1520f6305a45c"
+ }
+}
