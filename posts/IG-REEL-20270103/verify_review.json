@@ -1,0 +1,14 @@
+{
+ "reviewer": "independent-verifier",
+ "reviewed_at": "2026-12-31",
+ "result": "pass",
+ "issues": [],
+ "sources_opened": [],
+ "content_hash": "8dd8d7defda69559020d20cf89cfb85dda824ad013aa9844ac4435e88941a8df",
+ "media_viewed": {
+  "story_1.jpg": "e8ae784327fb66f78e541800bedfd03094956aabb305e71fa4896843da0ffd4f",
+  "story_2.jpg": "48ba70b28dc4a5e8c26ba40135af32b0aa088396bf12eca85536e7f7060dec1a",
+  "reel.mp4": "b157e50163b0e9b3c4255f182594e373740754e74190308a600f194d5b49a5e0",
+  "reel_cover.jpg": "735457882490c6246fb13407eeaaf046779f38be29b67732816dbde784977af2"
+ }
+}
