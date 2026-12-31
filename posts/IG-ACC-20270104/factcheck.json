@@ -1,0 +1,172 @@
+{
+ "no_external_facts": true,
+ "sources": [],
+ "claims": [],
+ "numbers": [
+  {
+   "label": "まとめ買い（万円）",
+   "expr": "600*4",
+   "value": 2400,
+   "kind": "架空例",
+   "conditions": [
+    "L社"
+   ],
+   "display": [
+    "2,400万円"
+   ]
+  },
+  {
+   "label": "まとめ買い後の残高",
+   "expr": "3600-2400",
+   "value": 1200,
+   "kind": "架空例",
+   "conditions": [
+    "L社"
+   ],
+   "display": [
+    "1,200万円"
+   ]
+  },
+  {
+   "label": "3月25日の残高（底）",
+   "expr": "3600-2400-1000",
+   "value": 200,
+   "kind": "架空例",
+   "conditions": [
+    "L社"
+   ],
+   "display": [
+    "200万円"
+   ]
+  },
+  {
+   "label": "3月30日の残高",
+   "expr": "200+4000",
+   "value": 4200,
+   "kind": "架空例",
+   "conditions": [
+    "L社"
+   ],
+   "display": [
+    "4,200万円"
+   ]
+  },
+  {
+   "label": "3月31日の残高",
+   "expr": "200+4000-2900",
+   "value": 1300,
+   "kind": "架空例",
+   "conditions": [
+    "L社"
+   ],
+   "display": [
+    "1,300万円"
+   ]
+  },
+  {
+   "label": "回収がずれた場合の不足",
+   "expr": "2900-200",
+   "value": 2700,
+   "kind": "架空例",
+   "conditions": [
+    "L社"
+   ],
+   "display": [
+    "2,700万円"
+   ]
+  },
+  {
+   "label": "月商",
+   "expr": "48000/12",
+   "value": 4000,
+   "kind": "架空例",
+   "conditions": [
+    "L社"
+   ],
+   "display": [
+    "4,000万円"
+   ]
+  },
+  {
+   "label": "浮く額 1か月分",
+   "expr": "600*0.08",
+   "value": 48,
+   "kind": "架空例",
+   "conditions": [
+    "L社"
+   ],
+   "display": [
+    "48万円"
+   ]
+  },
+  {
+   "label": "浮く額 2か月分",
+   "expr": "1200*0.08",
+   "value": 96,
+   "kind": "架空例",
+   "conditions": [
+    "L社"
+   ],
+   "display": [
+    "96万円"
+   ]
+  },
+  {
+   "label": "浮く額 4か月分",
+   "expr": "2400*0.08",
+   "value": 192,
+   "kind": "架空例",
+   "conditions": [
+    "L社"
+   ],
+   "display": [
+    "192万円"
+   ]
+  },
+  {
+   "label": "底 1か月分",
+   "expr": "3600-600-1000",
+   "value": 2000,
+   "kind": "架空例",
+   "conditions": [
+    "L社"
+   ],
+   "display": [
+    "2,000万円"
+   ]
+  },
+  {
+   "label": "底 2か月分",
+   "expr": "3600-600*2-1000",
+   "value": 1400,
+   "kind": "架空例",
+   "conditions": [
+    "L社"
+   ],
+   "display": [
+    "1,400万円"
+   ]
+  },
+  {
+   "label": "まとめ買いなしで回収がずれた場合の不足",
+   "expr": "2900-(3600-1000)",
+   "value": 300,
+   "kind": "架空例",
+   "conditions": [
+    "L社"
+   ],
+   "display": [
+    "300万円"
+   ]
+  }
+ ],
+ "verified_values": [
+  "3,600万円",
+  "1,000万円",
+  "2,900万円",
+  "600万円",
+  "4.8億円",
+  "8%"
+ ],
+ "verified_dates": []
+}

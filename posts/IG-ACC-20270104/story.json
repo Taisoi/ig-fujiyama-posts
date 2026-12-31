@@ -1,0 +1,33 @@
+{
+ "id": "IG-ACC-20270104",
+ "series": "accounting",
+ "frames": [
+  {
+   "type": "ask",
+   "label": "1月4日の投稿【架空例】",
+   "pose": "p31",
+   "title": "値上げ前のまとめ買い<br><span class=\"em\">一番少ない日</span>はいつ？",
+   "sub": "月末の残高だけでは<span class=\"em\">見えない</span>"
+  },
+  {
+   "type": "points",
+   "pose": "n36",
+   "heading": "買う前に<br><span class=\"em\">3つ</span>確かめる",
+   "items": [
+    "入金と支払いを日付順に並べる",
+    "一番少ない日の残高を出す",
+    "買う量を変えて比べる"
+   ]
+  },
+  {
+   "type": "cta",
+   "pose": "n29",
+   "heading": "チェックリストは<br><span class=\"em\">1月4日の投稿</span>で",
+   "lines": [
+    "保存して月末に見返す",
+    "無料メルマガ「経営ノート通信」"
+   ],
+   "button": "プロフィールの<br>リンクから"
+  }
+ ]
+}
