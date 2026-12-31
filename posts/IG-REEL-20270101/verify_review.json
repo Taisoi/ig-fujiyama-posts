@@ -1,21 +1,57 @@
 {
  "reviewer": "independent-verifier",
- "reviewed_at": "2026-12-29",
+ "reviewed_at": "2027-01-01",
  "result": "pass",
  "issues": [],
  "sources_opened": [
-  "https://www.boj.or.jp/mopo/mpmdeci/mpr_2026/k261218b.pdf",
-  "https://www.boj.or.jp/mopo/mpmdeci/mpr_2026/k261218a.pdf",
+  "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf",
   "https://www.boj.or.jp/mopo/mpmdeci/mpr_2026/k260918a.pdf",
-  "https://www.boj.or.jp/mopo/mpmdeci/mpr_2026/k260616a.pdf",
-  "https://www.boj.or.jp/mopo/mpmdeci/mpr_2026/k260616c.pdf",
-  "https://www.boj.or.jp/mopo/mpmdeci/state_2026/index.htm"
+  "https://www.boj.or.jp/mopo/mpmdeci/mpr_2026/k260918b.pdf",
+  "https://www.boj.or.jp/mopo/mpmdeci/mpr_2026/k261030a.pdf",
+  "https://www.boj.or.jp/mopo/diet/d_report_2026/semi2612a.pdf",
+  "https://www.boj.or.jp/mopo/mpmdeci/state_2026/index.htm",
+  "https://www.boj.or.jp/mopo/mpmdeci/mpr_2026/index.htm",
+  "https://www.boj.or.jp/whatsnew/"
  ],
- "content_hash": "49d6643df6741bef8b00e5a13e5ee02b92f73424b4c03f4b77290da16451b83d",
+ "content_hash": "ba2ddb26567d9c00ac774161cc841dfa40e98f1a5f1d5c297552c9839f691f88",
  "media_viewed": {
-  "story_1.jpg": "c65a8f8c9efa14bd677bf5b5259f7ba45ecaba890974bcbf4d5fa4d230960af6",
-  "story_2.jpg": "597e88fb3e8981a3dff203fe3f5abfb04a03bb2be0d263cbcd47fc264ab06ccc",
-  "reel.mp4": "dfcf637fc14ea290ee7f0b476bc66e92170004be4d1958e85930f64206fcb958",
-  "reel_cover.jpg": "7a71e6e941120fde5ce88c61a20d4f9a44b67bbac079c2d3507a846ce5a31e56"
+  "story_1.jpg": "7eb4000c9c7927144c21a02da692f270074a0f5e0c08c976202fd6c3ad129704",
+  "story_2.jpg": "8a6dab14e7433055f0e99d103896abe5f614f65695e1d630ba42ca7ffa7fcf9d",
+  "reel.mp4": "d5c38e852dc1db9bbc0a7a64f1bfeab97963cbcbf87652c32407db91d55cf4db",
+  "reel_cover.jpg": "c6d2d0707900bc2aebe84fe1d5c8d54341b8830214985c48d0ac0bb1c77bf797"
+ },
+ "logic_review": {
+  "terms": {
+   "result": "ok",
+   "note": "政策金利と借入金利、売上・営業利益・利息・増収額の使い分けを確認。60万円は支払利息の増加、2,000万円は営業利益60万円に対応する売上規模と書かれ、必要な増収額とは区別されている"
+  },
+  "pl_bs_cf": {
+   "result": "ok",
+   "note": "利息の増加は支払利息（営業外費用）と利払いの増加で、営業利益自体は減らない。素材は営業利益が減るとは書かず、額の比較にとどめている。元本返済や借入残高の増減と混同していない"
+  },
+  "cash_timeline": {
+   "result": "na",
+   "note": "資金残高や最低残高を示す事例ではない。響く時期は変動が見直し日から、固定が借り換えからと分けている。60万円は見直し後1年分の額で、期中の見直しなら初年度は少ない（半年なら30万円）が、キャプションに時期は契約で違うと注記がある"
+  },
+  "assumptions": {
+   "result": "ok",
+   "note": "架空例・変動の借入8,000万円・同じ幅の上昇・残高一定・営業利益率3%を3、4シーン目の画面とキャプションで確認。音声の3シーン目は残高一定を言わないが、同時に出る字幕に表示がある"
+  },
+  "counterexample": {
+   "result": "ok",
+   "note": "Pythonで検算。固定費一定なら必要な増収は粗利率20%で300万円、30%で200万円、50%で120万円となり、2,000万円ではない。リール本体は同じ額と書き、必要な増収額は粗利率や固定費で変わると4シーン目の字幕とキャプションに明記しており、反例で崩れない"
+  },
+  "source_current": {
+   "result": "ok",
+   "note": "6月0.75→1.0%、9月18日1.0→1.25%、10月30日1.25%維持、12月18日1.5%を日銀資料で照合。公表文一覧・決定事項一覧・新着で12月18日より後の変更なし（12月31日時点の保存版）。factcheckのS1・S6・S7のPDFは許可待ちで今回開けず、同じ事実を英語版公表文・国会報告書・9月と10月の公表文・一覧で確認した"
+  },
+  "surfaces": {
+   "result": "ok",
+   "note": "変更後のキャプション全文を読み直し、見出し・字幕・読み上げ原稿・キャプション・ストーリーズで金額の意味と前提がそろっていることを確認。前回指摘した、必要な売上2,000万円と書いたIG-NEWS-20261230を詳しい図解として案内する文は外れた。7シーン目の『続きはプロフィールから』は特定の投稿を指さず、キャプションとストーリーズ2枚目のプロフィール案内はどちらも経営ノート通信のリンクで一致する"
+  },
+  "actual_display": {
+   "result": "ok",
+   "note": "動画と画像のハッシュは、目視した前回の版と同一（再検証では画像を見直さず、ハッシュの一致で確認）。表紙・ストーリーズ2枚・動画7シーンのコマを1枚ずつ目視。文字の欠け・はみ出し・重なりなし。reel.jsonと表示が一致。1080×1920、45.87秒、音声トラックaacあり。音は聞き取れず、読み上げはvoice.jsonの原稿で照合した"
+  }
  }
 }
