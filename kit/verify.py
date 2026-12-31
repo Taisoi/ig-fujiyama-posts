@@ -20,6 +20,9 @@
   4 表紙：架空例・概算の金額が、表紙・各画像・キャプションで「架空」の表示と条件なしに出ている。不安をあおる表現
   5 照合：画像・キャプション・件名に出てくる「〇万円」「〇億円」「〇%」「YYYY年M月D日」が、確認済みの一覧に無い
     「今月」「先月」「来年」などの相対的な日付表現がある（年月日で書く）
+  5-2 論理（2026-12-31 藤山さん指示）：kit/gate/logic_rules.json の誤りの型（廃止資料の引用・銀行評価の断定・粗利と現金の混同・
+    未請求出荷の損失扱い・資金残高の前提なし・月末残高と将来残高の混同）が公開面か出典にある
+    検証担当の logic_review（用語／PL・BS・CF／資金の時系列／前提／反例／現行の一次資料／全公開面／実際の表示）が無い・不足・不合格
   6 検証担当：verify_review.json が無い／不合格／素材のハッシュが今と違う／画像を1枚でも見ていない
 """
 import ast, hashlib, json, operator, re, sys
@@ -39,6 +42,8 @@ ALARM = ("を逃す", "を逃し", "逃してる", "知らないと損", "大損
 NUM_RE = re.compile(r"[▲\-]?\d[\d,]*(?:\.\d+)?(?:万円|億円|円|%|％)")
 DATE_RE = re.compile(r"\d{4}年\d{1,2}月\d{1,2}日")
 MEDIA_GLOBS = ("[0-9][0-9].jpg", "story_[0-9].jpg", "reel.mp4", "reel_cover.jpg")
+LOGIC_RULES = json.loads((Path(__file__).resolve().parent / "gate" / "logic_rules.json").read_text())
+LOGIC_CHECKS = ("terms", "pl_bs_cf", "cash_timeline", "assumptions", "counterexample", "source_current", "surfaces", "actual_display")
 TEXT_FILES = ("post.json", "story.json", "reel.json")
 META_KEYS = ("date", "time", "title", "caption", "hashtags", "series", "kind")
 
@@ -122,6 +127,12 @@ def surfaces(d, meta):
         for i, sc in enumerate(reel.get("scenes", []), 1):
             s[f"リール{i}" if i > 1 else "表紙"] = " ".join(texts(sc))
     return s
+
+
+def logic_lint(text):
+    """n8n「SNS_公開ゲート」と同じ規則で、論理誤りの型を探す"""
+    return [f"{u['id']}：{u['msg']}" for u in LOGIC_RULES
+            if all(re.search(x, text) for x in u["all"]) and not any(re.search(x, text) for x in u["none"])]
 
 
 def verify(d):
@@ -241,6 +252,10 @@ def verify(d):
             if w in t:
                 errs.append(f"{face}に相対的な日付「{w}」があります（投稿日で意味が変わるため年月日で書く）")
 
+    # 5-2 論理誤りの型（公開面すべてと出典）
+    for e in logic_lint("\n".join(surf.values()) + "\n" + str(meta.get("sources", "")) + "\n".join(str(x.get("url", "")) + str(x.get("title", "")) for x in srcs)):
+        errs.append("重大な論理誤りの疑い：" + e)
+
     # 描画の警告
     for rep in ("render_report.json", "story_report.json", "reel_report.json"):
         p = d / rep
@@ -270,6 +285,11 @@ def verify(d):
                 continue
             if seen.get(p.name) != file_hash(p):
                 errs.append(f"検証担当が {p.name} の完成画像を確認していません（未確認または確認後に変更）")
+        lr = rv.get("logic_review") or {}
+        for k in LOGIC_CHECKS:
+            c = lr.get(k) or {}
+            if not isinstance(c, dict) or c.get("result") not in ("ok", "na") or len(str(c.get("note", "")).strip()) < 8:
+                errs.append(f"検証担当の論理検査「{k}」が無い・不合格・根拠不足です（計算と数字の一致だけでは合格にしない）")
         if rv.get("reviewer") in (None, "", "producer", "制作担当"):
             errs.append("検証担当が制作担当と同じです（別の担当に確認させる）")
 

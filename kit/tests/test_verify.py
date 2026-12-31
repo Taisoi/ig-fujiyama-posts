@@ -11,7 +11,7 @@ from PIL import Image
 
 KIT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(KIT))
-from verify import verify, content_hash, file_hash  # noqa: E402
+from verify import verify, content_hash, file_hash, LOGIC_CHECKS  # noqa: E402
 
 PID = "IG-NEWS-20991104"
 
@@ -55,6 +55,7 @@ def make(root):
 def review(d, skip=()):
     """制作とは別の検証担当が、いまの素材を見て合格にした記録"""
     rv = {"reviewer": "independent-verifier", "result": "pass", "issues": [], "content_hash": content_hash(d),
+          "logic_review": {k: {"result": "ok", "note": "前提と仕訳を独立に確認した"} for k in LOGIC_CHECKS},
           "media_viewed": {p.name: file_hash(p) for p in sorted(d.glob("[0-9][0-9].jpg")) if p.name not in skip}}
     (d / "verify_review.json").write_text(json.dumps(rv))
 
@@ -169,6 +170,28 @@ def _(d):
     Image.new("RGB", (40, 50), (0, 0, 0)).save(d / "02.jpg")
 
 
+FX = json.loads((KIT / "gate" / "fixtures.json").read_text())
+
+
+@case("論理：廃止資料の引用と銀行評価の断定（1/1役員貸付金の修正前の文）", "hold")
+def _(d):
+    edit(d, "meta.json", lambda m: m.update(caption=m["caption"] + "\n" + next(x for x in FX if "DIAG" in x["name"])["before"]["キャプション"].split("▼")[0]))
+
+
+@case("論理：検証担当が反例を確かめていない（計算は一致）", "hold")
+def _(d):
+    rv = json.loads((d / "verify_review.json").read_text())
+    rv["logic_review"].pop("counterexample")
+    (d / "verify_review.json").write_text(json.dumps(rv))
+
+
+@case("論理：仕訳の影響（PL・BS・CF）が不合格", "hold")
+def _(d):
+    rv = json.loads((d / "verify_review.json").read_text())
+    rv["logic_review"]["pl_bs_cf"] = {"result": "ng", "note": "粗利の減少を現金の減少としている"}
+    (d / "verify_review.json").write_text(json.dumps(rv))
+
+
 def run_enqueue_case(tmp):
     """承認される版（コミットSHA）と検証した版がずれていたら、キューに登録しない"""
     root = tmp / "repo"
@@ -195,7 +218,7 @@ def main():
             d = make(Path(t))
             f(d)
             rep = verify(d)
-            ok = rep["status"] == expect
+            ok = rep["status"] == expect and (not name.startswith("論理") or any("論理" in e for e in rep["errors"]))
             results.append((name, ok))
             print(("OK " if ok else "NG ") + f"[{expect}] {name}" + ("" if expect == "pass" else f" … {rep['errors'][:1]}"))
             if expect == "pass" and not ok:

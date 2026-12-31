@@ -1,22 +1,22 @@
 {
  "reviewer": "independent-verifier",
- "reviewed_at": "2026-12-29",
+ "reviewed_at": "2026-12-31",
  "result": "pass",
  "issues": [],
  "sources_opened": [
-  "https://www.fsa.go.jp/manual/manualj/y1_02.pdf",
-  "https://www.fsa.go.jp/manual/manualj/manual_yokin/bessatu/y1-01.pdf",
   "https://www.fsa.go.jp/common/law/yushidp_final.pdf",
+  "https://www.fsa.go.jp/common/law/houshin.html",
+  "https://www.fsa.go.jp/news/r8/ginkou/20260715/02.pdf",
   "https://www.fsa.go.jp/common/law/kensamanual.html"
  ],
- "content_hash": "90a5bee8128ba57caa85b9e783bcfb114fe7c61ca6794eab9460c971a552ac97",
+ "content_hash": "40c0fb9b49319905ae5ca948d2f64c31c516cae211d186ed8ceb9142283390eb",
  "media_viewed": {
   "01.jpg": "bfce43db571817b15eb63ba9e2d24c0e3f22b91a14f9f5e590517a9fd5228273",
   "02.jpg": "7cf525f6d6a04ec88a40e66b40d5da6532b2b743961d7e1e92383b3eb0b798da",
   "03.jpg": "db8f970b6d9686930007c6883f06f7188c230ab3a38621b0da10f9355639a67c",
   "04.jpg": "51199d40335831d117049aff2ad1d808ca16714ab1e94d16dc16e6257aebea3b",
   "05.jpg": "65b780f3497980d7d8570c1a8eb6ddf3980486185753f3ae4faabf3887b24284",
-  "06.jpg": "83eca1c9cd70f3c1eaf0d80959d54c7a64cfd0f732a6145f3020ed5dab6cd92e",
+  "06.jpg": "7652f2d3feeac3cb10eb7e46444c8474dc473e3c34adffbdab7487312b4d8ba8",
   "07.jpg": "9750e4b1a0e20b92b5962cfff2d173271b5824d9410c5ad57898237721283972",
   "08.jpg": "5cad780aa2cd5451dee810c20ebaebe01b5b0a85fc659e4bc3fdba6c7a29d957",
   "09.jpg": "8323a3390f31959ebb156da8d1103ae1628491a5cfc3eeeaf5ce0665f7e6c42e",
@@ -24,5 +24,40 @@
   "story_1.jpg": "08d4c2f2a5535432c3c2f0a7907ecf8a539d2e77fc5c03667e0fceeab3c2acde",
   "story_2.jpg": "3d9806b9981caba1dbcc4f9434afc38f3288993ce5596b9cb6493888137d3017",
   "story_3.jpg": "e48e07260c83398d1a3457e40d7ce77ee03ae7a168e35397127e2a922e243915"
- }
+ },
+ "logic_review": {
+  "terms": {
+   "result": "ok",
+   "note": "6枚目とキャプションで「帳簿の純資産2,200」「回収困難な貸付金▲1,200」「銀行評価上の参考額1,000」を書き分け、利益・預金・純資産・参考額の混同なし。役員貸付金は5枚目の注とキャプションで説明あり。"
+  },
+  "pl_bs_cf": {
+   "result": "ok",
+   "note": "貸付の実行は費用に出ず利益は減らない、役員貸付金（資産）が増え会社の預金が減る、という説明で正しい。純資産が減るとは書いておらず、1,000万円は帳簿の純資産ではなく評価上の参考額として区別されている。"
+  },
+  "cash_timeline": {
+   "result": "na",
+   "note": "預金の期首・期末・最低残高や将来の資金繰り予測を示していないため該当しない。出てくるのは4年間の支出累計（25万円×12か月×4年＝1,200万円）と返済計画（20万円×12か月×5年＝1,200万円）だけで、残高がいくらになるとは書いていない。"
+  },
+  "assumptions": {
+   "result": "ok",
+   "note": "6枚目の小見出し・見出し・注の3か所とキャプションに、銀行が全額を回収困難と判断した仮定と明記。架空事例の表示は表紙・2・4〜8・10枚目とストーリーズ1枚目にあり。Python再計算は25、1,200、1,000、1,200で一致。"
+  },
+  "counterexample": {
+   "result": "ok",
+   "note": "一部回収可能なら参考額は1,000万円より大きく、社長に返済能力や資産がある場合・銀行の方針が違う場合も結論が変わる。素材は全額回収困難を仮定と明示し、返済予定がないだけで全額控除と決まるわけではないとキャプションに書いており、断定になっていない。6枚目の変更後の補足文「見方は返済能力・資産・返済実績・銀行ごとに違う」でも、画像上で伝わる。"
+  },
+  "source_current": {
+   "result": "ok",
+   "note": "融資DP（令和元年12月）をWebFetchで開き、III.3（p.6）で金融機関の個性・特性を基礎に信用リスクを評価、V.1（p.15）で融資方針や債務者の実態等を踏まえる旨を確認。金融庁の方針一覧に廃止・改訂の注記なく掲載、2026年7月のプログレスレポートp.4も融資DPに基づく検査・監督と記載。検査マニュアルは令和元年12月18日廃止で、素材に引用なし。融資DPに役員貸付金の扱いを直接定めた記述は見当たらず、素材も定めがあるとは書いていない。"
+  },
+  "surfaces": {
+   "result": "ok",
+   "note": "変更後の6枚目（補足文に返済実績を追加）とキャプション③（月20万円×12か月×5年＝1,200万円）を含め、件名・画像10枚・ストーリーズ3枚・キャプションの数字と位置づけが一致。音声・字幕はなし。キャプション＋改行2つ＋ハッシュタグは867字、禁止表記なし。"
+  },
+  "actual_display": {
+   "result": "ok",
+   "note": "06.jpgを今回開いて見た。補足文3行は枠内で、人物・表と重ならず読める。ほかの9枚とストーリーズ3枚は前回1枚ずつ見たものとハッシュが同じため見直していない。"
+  }
+ },
+ "notes": "前回の気づき①（×12か月の抜け）と②（返済実績の省略）は修正済み。残る軽い気づき（合否に影響なし）：3枚目の「同じだよ」は社長の思い込みだと示す語がなく、フジヤマの発言に見える余地がある（9枚目で否定）。factcheckのclaimは融資DPの趣旨からの要約。一次資料は前回WebFetchで開いた結果を使い、今回は開き直していない。PDFの紙面そのものは見ていない。"
 }
