@@ -499,9 +499,93 @@
   },
   "TAR": {
    "value": -1380000,
-   "quote": "うち、関税影響 △13,800",
-   "page": "p.7",
-   "note": "億円表示を100倍。p.7は「関税影響」とだけ表記。p.3は「米国関税影響（△1.4兆円）」、決算要旨本文は米国の関税政策による影響1兆3,800億円",
+   "quote": "うち、関税影響 △13,800（億円）",
+   "page": "7",
+   "note": "諸経費の増減・低減努力の棒からの吹き出し（日英とも）。*3内訳表には関税の行がなく、4費目のどれに含まれるかは記載なし。英語版7ページと一致",
+   "url": "https://global.toyota/pages/global_toyota/ir/financial-results/2026_4q_presentation_jp.pdf"
+  },
+  "FXP": {
+   "value": -195000,
+   "quote": "為替変動の影響 △1,950（億円）",
+   "page": "7",
+   "note": "棒の金額。英語版7ページと一致",
+   "url": "https://global.toyota/pages/global_toyota/ir/financial-results/2026_4q_presentation_jp.pdf"
+  },
+  "CRE": {
+   "value": -120000,
+   "quote": "原価改善の努力 △1,200（億円）",
+   "page": "7",
+   "note": "棒の金額。英語版7ページと一致",
+   "url": "https://global.toyota/pages/global_toyota/ir/financial-results/2026_4q_presentation_jp.pdf"
+  },
+  "CRM": {
+   "value": -395000,
+   "quote": "仕入先基盤強化/資材価格 △3,950（億円）",
+   "page": "7",
+   "note": "原価改善の努力からの吹き出し「うち、」内。英語版7ページと一致",
+   "url": "https://global.toyota/pages/global_toyota/ir/financial-results/2026_4q_presentation_jp.pdf"
+  },
+  "CRC": {
+   "value": 275000,
+   "quote": "原価改善 +2,750（億円）",
+   "page": "7",
+   "note": "原価改善の努力からの吹き出し「うち、」内。英語版7ページと一致",
+   "url": "https://global.toyota/pages/global_toyota/ir/financial-results/2026_4q_presentation_jp.pdf"
+  },
+  "MKT": {
+   "value": 710000,
+   "quote": "営業面の努力 +7,100（億円）",
+   "page": "7",
+   "note": "棒の金額。英語版7ページと一致",
+   "url": "https://global.toyota/pages/global_toyota/ir/financial-results/2026_4q_presentation_jp.pdf"
+  },
+  "EXP": {
+   "value": -2030000,
+   "quote": "諸経費の増減・低減努力 △20,300（億円）",
+   "page": "7",
+   "note": "棒の金額。英語版7ページと一致",
+   "url": "https://global.toyota/pages/global_toyota/ir/financial-results/2026_4q_presentation_jp.pdf"
+  },
+  "EXL": {
+   "value": -170000,
+   "quote": "労務費 △1,700（億円）",
+   "page": "7",
+   "note": "*3内訳。英語版7ページと一致",
+   "url": "https://global.toyota/pages/global_toyota/ir/financial-results/2026_4q_presentation_jp.pdf"
+  },
+  "EXD": {
+   "value": -75000,
+   "quote": "減価償却費 △750（億円）",
+   "page": "7",
+   "note": "*3内訳。英語版7ページと一致",
+   "url": "https://global.toyota/pages/global_toyota/ir/financial-results/2026_4q_presentation_jp.pdf"
+  },
+  "EXR": {
+   "value": -180000,
+   "quote": "研究開発費 △1,800（億円）",
+   "page": "7",
+   "note": "*3内訳。英語版7ページと一致",
+   "url": "https://global.toyota/pages/global_toyota/ir/financial-results/2026_4q_presentation_jp.pdf"
+  },
+  "EXO": {
+   "value": -1605000,
+   "quote": "経費ほか △16,050（億円）",
+   "page": "7",
+   "note": "*3内訳。英語版7ページと一致",
+   "url": "https://global.toyota/pages/global_toyota/ir/financial-results/2026_4q_presentation_jp.pdf"
+  },
+  "OTH": {
+   "value": 605700,
+   "quote": "その他 +6,057（億円）",
+   "page": "7",
+   "note": "棒の金額（*4）。*2内訳の「その他」+3,350、*4内訳の「その他」+1,418とは別。英語版7ページと一致",
+   "url": "https://global.toyota/pages/global_toyota/ir/financial-results/2026_4q_presentation_jp.pdf"
+  },
+  "ADJ": {
+   "value": -1440000,
+   "quote": "為替・スワップ等の影響除き △14,400（億円）",
+   "page": "7",
+   "note": "網掛け範囲（原価改善・営業面・諸経費の3本）の見出しの金額。英語版7ページと一致",
    "url": "https://global.toyota/pages/global_toyota/ir/financial-results/2026_4q_presentation_jp.pdf"
   }
  }

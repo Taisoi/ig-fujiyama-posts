@@ -575,8 +575,104 @@
    "url": "https://global.toyota/pages/global_toyota/ir/financial-results/2026_4q_summary_jp.pdf"
   },
   "TAR": {
-   "label": "営業利益増減要因：米国関税の影響",
+   "label": "7ページ 連結営業利益増減要因：「うち、関税影響」の注記",
    "value": -1380000,
+   "unit": "百万円",
+   "period": "2026年3月期",
+   "source": "トヨタ自動車 2026年3月期 決算説明会資料",
+   "url": "https://global.toyota/pages/global_toyota/ir/financial-results/2026_4q_presentation_jp.pdf"
+  },
+  "FXP": {
+   "label": "7ページ 連結営業利益増減要因：為替変動の影響（合計）",
+   "value": -195000,
+   "unit": "百万円",
+   "period": "2026年3月期",
+   "source": "トヨタ自動車 2026年3月期 決算説明会資料",
+   "url": "https://global.toyota/pages/global_toyota/ir/financial-results/2026_4q_presentation_jp.pdf"
+  },
+  "CRE": {
+   "label": "7ページ 連結営業利益増減要因：原価改善の努力（合計。資材価格の影響を含む）",
+   "value": -120000,
+   "unit": "百万円",
+   "period": "2026年3月期",
+   "source": "トヨタ自動車 2026年3月期 決算説明会資料",
+   "url": "https://global.toyota/pages/global_toyota/ir/financial-results/2026_4q_presentation_jp.pdf"
+  },
+  "CRM": {
+   "label": "7ページ 連結営業利益増減要因：原価改善の努力の内訳「仕入先基盤強化/資材価格」",
+   "value": -395000,
+   "unit": "百万円",
+   "period": "2026年3月期",
+   "source": "トヨタ自動車 2026年3月期 決算説明会資料",
+   "url": "https://global.toyota/pages/global_toyota/ir/financial-results/2026_4q_presentation_jp.pdf"
+  },
+  "CRC": {
+   "label": "7ページ 連結営業利益増減要因：原価改善の努力の内訳「原価改善」",
+   "value": 275000,
+   "unit": "百万円",
+   "period": "2026年3月期",
+   "source": "トヨタ自動車 2026年3月期 決算説明会資料",
+   "url": "https://global.toyota/pages/global_toyota/ir/financial-results/2026_4q_presentation_jp.pdf"
+  },
+  "MKT": {
+   "label": "7ページ 連結営業利益増減要因：営業面の努力（合計）",
+   "value": 710000,
+   "unit": "百万円",
+   "period": "2026年3月期",
+   "source": "トヨタ自動車 2026年3月期 決算説明会資料",
+   "url": "https://global.toyota/pages/global_toyota/ir/financial-results/2026_4q_presentation_jp.pdf"
+  },
+  "EXP": {
+   "label": "7ページ 連結営業利益増減要因：諸経費の増減・低減努力（合計）",
+   "value": -2030000,
+   "unit": "百万円",
+   "period": "2026年3月期",
+   "source": "トヨタ自動車 2026年3月期 決算説明会資料",
+   "url": "https://global.toyota/pages/global_toyota/ir/financial-results/2026_4q_presentation_jp.pdf"
+  },
+  "EXL": {
+   "label": "7ページ 連結営業利益増減要因：諸経費の内訳「労務費」",
+   "value": -170000,
+   "unit": "百万円",
+   "period": "2026年3月期",
+   "source": "トヨタ自動車 2026年3月期 決算説明会資料",
+   "url": "https://global.toyota/pages/global_toyota/ir/financial-results/2026_4q_presentation_jp.pdf"
+  },
+  "EXD": {
+   "label": "7ページ 連結営業利益増減要因：諸経費の内訳「減価償却費」",
+   "value": -75000,
+   "unit": "百万円",
+   "period": "2026年3月期",
+   "source": "トヨタ自動車 2026年3月期 決算説明会資料",
+   "url": "https://global.toyota/pages/global_toyota/ir/financial-results/2026_4q_presentation_jp.pdf"
+  },
+  "EXR": {
+   "label": "7ページ 連結営業利益増減要因：諸経費の内訳「研究開発費」",
+   "value": -180000,
+   "unit": "百万円",
+   "period": "2026年3月期",
+   "source": "トヨタ自動車 2026年3月期 決算説明会資料",
+   "url": "https://global.toyota/pages/global_toyota/ir/financial-results/2026_4q_presentation_jp.pdf"
+  },
+  "EXO": {
+   "label": "7ページ 連結営業利益増減要因：諸経費の内訳「経費ほか」",
+   "value": -1605000,
+   "unit": "百万円",
+   "period": "2026年3月期",
+   "source": "トヨタ自動車 2026年3月期 決算説明会資料",
+   "url": "https://global.toyota/pages/global_toyota/ir/financial-results/2026_4q_presentation_jp.pdf"
+  },
+  "OTH": {
+   "label": "7ページ 連結営業利益増減要因：その他（合計）",
+   "value": 605700,
+   "unit": "百万円",
+   "period": "2026年3月期",
+   "source": "トヨタ自動車 2026年3月期 決算説明会資料",
+   "url": "https://global.toyota/pages/global_toyota/ir/financial-results/2026_4q_presentation_jp.pdf"
+  },
+  "ADJ": {
+   "label": "7ページ 連結営業利益増減要因：「為替・スワップ等の影響除き」の増減額",
+   "value": -1440000,
    "unit": "百万円",
    "period": "2026年3月期",
    "source": "トヨタ自動車 2026年3月期 決算説明会資料",

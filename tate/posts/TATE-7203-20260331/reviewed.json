@@ -123,7 +123,7 @@
   "verdict": "ok",
   "issue": "",
   "numbers_checked": 5,
-  "note": ""
+  "note": "任意：「トヨタの場合」を「トヨタの会社全体」にすると区別がより明確。"
  },
  "30e978c1a3cf9c6f83100e5b8f6cd4b56981803e5f9130b64bb6e9e8fd467fb7": {
   "page": "full/19.jpg",
@@ -281,10 +281,10 @@
  },
  "426169388a4d36dfe680590e897b5361555b3616f4599069c66b4136d4f0333a": {
   "page": "full/19.jpg",
-  "verdict": "ok",
-  "issue": "",
+  "verdict": "ng",
+  "issue": "B：営業利益の増減+1,854億円・為替以外▲4,996億円が、会社全体の数字か自動車事業の数字か、このページのどこにも書かれていない。修正案：小見出しを「2026年4〜9月の会社全体の営業利益が、前年同期から動いた理由」にする。",
   "numbers_checked": 4,
-  "note": ""
+  "note": "数字・棒は一致。任意：「円安がなければ」はfacts_b.jsonでは為替影響+6,850億円までしか裏付けられないため「為替の押し上げがなければ」が安全。"
  },
  "cd3fb587cfec4aa02ac2cef2e99e38a5bf05607b4743f46c2712c8b4847e1948": {
   "page": "full/20.jpg",
@@ -316,10 +316,10 @@
  },
  "48d436d499716145d364251b89c7935efb067586cecf2518bd437ade89a23b82": {
   "page": "ig/09.jpg",
-  "verdict": "ok",
-  "issue": "",
+  "verdict": "ng",
+  "issue": "B：営業利益の増減+1,854億円・為替以外▲4,996億円が、会社全体の数字か自動車事業の数字か、このページのどこにも書かれていない。修正案：小見出しを「2026年4〜9月の会社全体の営業利益が、前年同期から動いた理由」にする。",
   "numbers_checked": 4,
-  "note": ""
+  "note": "数字・棒は一致。任意：「円安がなければ」はfacts_b.jsonでは為替影響+6,850億円までしか裏付けられないため「為替の押し上げがなければ」が安全。"
  },
  "55870e26e5133816fd11b8bad29ba5fe0438adfd3d2edb9f39cee813cc2c312c": {
   "page": "ig/10.jpg",
@@ -339,7 +339,7 @@
   "page": "full/13.jpg",
   "verdict": "ok",
   "issue": "",
-  "numbers_checked": 5,
+  "numbers_checked": 4,
   "note": ""
  },
  "ac016510ed79fd8148076c7d07d200bf1f5f422fc9636a93ec6a583a718e5fed": {
@@ -348,5 +348,290 @@
   "issue": "",
   "numbers_checked": 10,
   "note": ""
+ },
+ "b2d8412b0da9df37c702ca4c1cf587d23bea5254652b38cabe124c900654df64": {
+  "page": "full/01.jpg",
+  "verdict": "ok",
+  "issue": "",
+  "numbers_checked": 5,
+  "note": "任意：表紙だけ見る人向けに「車両1台の利益ではありません」を添える。減益要因の資料は会社全体のもので、自動車事業の割り算値の要因ではない点に注意。"
+ },
+ "59516d20ef244312bdb30c5dff7b68aea0f67fc15babeb414e2d6bbfb68ca13a": {
+  "page": "full/02.jpg",
+  "verdict": "ok",
+  "issue": "",
+  "numbers_checked": 1,
+  "note": ""
+ },
+ "21a43b52424fcb938f518fa6fe52cb7387162b66dfab4ea318cb4ac303d43021": {
+  "page": "full/03.jpg",
+  "verdict": "ok",
+  "issue": "",
+  "numbers_checked": 17,
+  "note": "棒の高さは金額に比例。"
+ },
+ "90c83a4fd0532c7f936513ab66d24139e892e14a427fb813fa4c6f21f718070f": {
+  "page": "full/04.jpg",
+  "verdict": "ok",
+  "issue": "",
+  "numbers_checked": 9,
+  "note": ""
+ },
+ "b29b715b528bff8b947562f44e3f03272857d6d2908b1ea0bf2ce87b6beb7021": {
+  "page": "full/05.jpg",
+  "verdict": "ok",
+  "issue": "",
+  "numbers_checked": 8,
+  "note": "任意：「金融ほか10.8%」が枠の幅いっぱいで窮屈（文字切れはなし）。見出しの約1割は金融単独でも9.6%で成立。"
+ },
+ "bf52fb50e64647501c574ee1e8f0a8d7d4b4dd0ac682631d032637983e088923": {
+  "page": "full/06.jpg",
+  "verdict": "ok",
+  "issue": "",
+  "numbers_checked": 5,
+  "note": ""
+ },
+ "f1e0b8ec59721e981638b99a7dee188f7942957f86b115de63992974f913a241": {
+  "page": "full/07.jpg",
+  "verdict": "ok",
+  "issue": "",
+  "numbers_checked": 1,
+  "note": ""
+ },
+ "2ec30913046c10b596675ed6a6368685000f57d8674168f354dd14627ec68bdb": {
+  "page": "full/08.jpg",
+  "verdict": "ok",
+  "issue": "",
+  "numbers_checked": 11,
+  "note": "要因合計▲10,293億円、実額▲10,293.7億円で1億円差の注記は正しい。棒の向き・長さも一致。任意：関税影響は上の5項目の内数と書くと二重計上の誤読を防げる。"
+ },
+ "33f483ccea798ecc9f42dc1220c9e6d437e8a4a1de74e9ffe15e3a55f2855c98": {
+  "page": "full/09.jpg",
+  "verdict": "ok",
+  "issue": "",
+  "numbers_checked": 12,
+  "note": "原価の話は会社間の比較で、減益理由の説明ではない。"
+ },
+ "c3b9a266c465199268d320f083092bc48024be0298f89e17ed3e2f4a6966aafa": {
+  "page": "full/10.jpg",
+  "verdict": "ok",
+  "issue": "",
+  "numbers_checked": 10,
+  "note": ""
+ },
+ "81c2e290b4f186179dcccd34575a3224af78b5da420c9367d28ab684c1f99d91": {
+  "page": "full/11.jpg",
+  "verdict": "ok",
+  "issue": "",
+  "numbers_checked": 9,
+  "note": ""
+ },
+ "8c4d30d173e4522e40f3d3c73be934a1173126b66f0e6aaa07123674f6d651ff": {
+  "page": "full/12.jpg",
+  "verdict": "ok",
+  "issue": "",
+  "numbers_checked": 8,
+  "note": ""
+ },
+ "6014e2874462e7919e683f6a42048ffbbd25bafb85dcb91b070deff604112d6d": {
+  "page": "full/15.jpg",
+  "verdict": "ok",
+  "issue": "",
+  "numbers_checked": 9,
+  "note": "任意：要因の記述は決算説明会資料7ページが根拠なので出典欄に追加。2.1か月分への低下は月商の増加も影響。"
+ },
+ "ddb1ae3fdd582ff2d64495e7ed1a02e28b9a5ebe55f582872c91d77cc557fc77": {
+  "page": "full/16.jpg",
+  "verdict": "ok",
+  "issue": "",
+  "numbers_checked": 9,
+  "note": "任意：小見出しの「営業利益の会社予想」に「会社全体の」を付ける（枠内には会社全体と明記あり）。"
+ },
+ "fe1112274c5b27ac4a3e512b20e048592044cfba75f985b47e9776b65bf6c004": {
+  "page": "full/17.jpg",
+  "verdict": "ok",
+  "issue": "",
+  "numbers_checked": 5,
+  "note": "任意（優先度高め）：29万円の図が「採算は1件あたりに」「1件の利益」と並ぶため、図の下か出典欄に「車両1台の利益ではありません」を足すと誤読を防げる。"
+ },
+ "0694b04715e8cf293ff1202937f0040097867ed05f8990fcb2974d78f3882e5d": {
+  "page": "full/20.jpg",
+  "verdict": "ng",
+  "issue": "A・D：表の「1件あたりの利益」の行にトヨタ29万円を置いている。トヨタの1件は1台なので「1台あたりの利益29万円」の言い換えになり、full/06・ig/04と投稿文の「車両1台の利益ではありません」と食い違う。修正案：行名を「台数で割った営業利益」、小見出しを「台数で割った値は自動車事業の計算値で、車両1台の利益ではない。ほかは会社全体」にする。",
+  "numbers_checked": 6,
+  "note": "数字自体は一致。"
+ },
+ "e0e37ceb372ef44a265f430de23ee71b93871df270e8196ea72c9b7cf12351e3": {
+  "page": "ig/01.jpg",
+  "verdict": "ok",
+  "issue": "",
+  "numbers_checked": 5,
+  "note": "任意：表紙だけ見る人向けに「車両1台の利益ではありません」を添える。減益要因の資料は会社全体のもので、自動車事業の割り算値の要因ではない点に注意。"
+ },
+ "73d322b58f2c68a71e9075c25e9d55168a48fc9d6a108695461943c06165bfcd": {
+  "page": "ig/02.jpg",
+  "verdict": "ok",
+  "issue": "",
+  "numbers_checked": 1,
+  "note": ""
+ },
+ "3d0225bc6848de7329240dfb3ca516fb4607ffdc607fec2f0fe78bb24f7c8a58": {
+  "page": "ig/03.jpg",
+  "verdict": "ok",
+  "issue": "",
+  "numbers_checked": 17,
+  "note": ""
+ },
+ "7cc6c00e013785d17aa07ad9e686717bf9c0b93886c94a427484f35e263b428c": {
+  "page": "ig/04.jpg",
+  "verdict": "ok",
+  "issue": "",
+  "numbers_checked": 5,
+  "note": ""
+ },
+ "d2dd70118dac3dd4ad114c67b325af742af8120d375a623357ea229efed9b089": {
+  "page": "ig/05.jpg",
+  "verdict": "ok",
+  "issue": "",
+  "numbers_checked": 11,
+  "note": "要因合計▲10,293億円、実額▲10,293.7億円で1億円差の注記は正しい。棒の向き・長さも一致。任意：関税影響は上の5項目の内数と書くと二重計上の誤読を防げる。"
+ },
+ "ae6adc7f8892e5598163ce93794873bfe06d112d115eab75df1e1e0ca08ba372": {
+  "page": "ig/06.jpg",
+  "verdict": "ok",
+  "issue": "",
+  "numbers_checked": 12,
+  "note": "原価の話は会社間の比較で、減益理由の説明ではない。"
+ },
+ "63af3d778f223bd5e91245a88117bd864e41371c3a344866b57c5bcecf2dfbfe": {
+  "page": "ig/07.jpg",
+  "verdict": "ok",
+  "issue": "",
+  "numbers_checked": 9,
+  "note": "任意：要因の記述は決算説明会資料7ページが根拠なので出典欄に追加。2.1か月分への低下は月商の増加も影響。"
+ },
+ "c3eb3561b38a37d253c77e4d809003e32041d4c9034fd7d48bc7cbbdd79a186f": {
+  "page": "ig/08.jpg",
+  "verdict": "ok",
+  "issue": "",
+  "numbers_checked": 5,
+  "note": "任意（優先度高め）：29万円の図が「採算は1件あたりに」「1件の利益」と並ぶため、図の下か出典欄に「車両1台の利益ではありません」を足すと誤読を防げる。"
+ },
+ "859236d6ba75a399ee44f8715b80794e31d2512656f4294580174cc19c3aabdb": {
+  "page": "ig/10.jpg",
+  "verdict": "ng",
+  "issue": "A・D：表の「1件あたりの利益」の行にトヨタ29万円を置いている。トヨタの1件は1台なので「1台あたりの利益29万円」の言い換えになり、full/06・ig/04と投稿文の「車両1台の利益ではありません」と食い違う。修正案：行名を「台数で割った営業利益」、小見出しを「台数で割った値は自動車事業の計算値で、車両1台の利益ではない。ほかは会社全体」にする。",
+  "numbers_checked": 6,
+  "note": "数字自体は一致。"
+ },
+ "19f6f98d7f9e820c30f448a129927322ca4e3c293f67ff759841190ea8cf5a53": {
+  "page": "captions.txt",
+  "verdict": "ok",
+  "issue": "",
+  "note": "全数字が一致。Threads 384字、Instagram 642字。会社全体と自動車事業の区別、複数要因の説明あり。任意：Threadsにも増減要因の出典（決算説明会資料7ページ）を入れる。"
+ },
+ "5c2a05428625b3e5d4436348ef932a5cce027ecd1566c2fc870b5cb5f26f119a": {
+  "page": "full/01.jpg",
+  "verdict": "ok",
+  "issue": "",
+  "numbers_checked": 5,
+  "note": "表紙に「車両1台の利益ではありません」が入り、定義が投稿文・本編と一致。"
+ },
+ "8e0aef963d3d932c8367a553c3eacc5da039bdcc737a54221bf4a74f73708621": {
+  "page": "full/08.jpg",
+  "verdict": "ok",
+  "issue": "",
+  "numbers_checked": 11,
+  "note": "関税影響を諸経費の内数とする書き方は、facts_b.jsonの記載だけでは確定できず、原典7ページを画面確認した別担当の結果による。金額は▲1兆3,800億円で一致し、諸経費▲2兆300億円・うち経費ほか▲1兆6,050億円の範囲内で矛盾なし。"
+ },
+ "ad679a6bcbcdbabe33794b066ed8f92328899891f50323529562ec400ff56180": {
+  "page": "full/15.jpg",
+  "verdict": "ok",
+  "issue": "",
+  "numbers_checked": 9,
+  "note": "要因の根拠資料（決算説明会資料）が出典欄に入った。"
+ },
+ "2517c6ffe7ba0ea5a0cac9501ba2315de133b77271461f2588f5bf8752aad6fc": {
+  "page": "full/16.jpg",
+  "verdict": "ok",
+  "issue": "",
+  "numbers_checked": 9,
+  "note": "小見出しに「会社全体の」が入った。任意：「11月時点」は「2026年11月時点」と年を入れるとより親切。"
+ },
+ "a011a7c3b72a3e2215c20e81495ed4397a352e9d3b029afe225774552a203918": {
+  "page": "full/17.jpg",
+  "verdict": "ok",
+  "issue": "",
+  "numbers_checked": 5,
+  "note": "出典欄に「車両1台の利益ではありません」が入った。"
+ },
+ "6933ce8d1cf25800c531a2aab5061a0adcb836a9840b5e42d8f90dde6cfe7010": {
+  "page": "full/18.jpg",
+  "verdict": "ok",
+  "issue": "",
+  "numbers_checked": 5,
+  "note": "「トヨタの会社全体」と明記された。"
+ },
+ "e93de319159b2b1273fc83f56acdd712214a0e89893efa1be2fcb62c6eecb65d": {
+  "page": "full/19.jpg",
+  "verdict": "ok",
+  "issue": "",
+  "numbers_checked": 4,
+  "note": "前回のng（会社全体の表示なし）は解消。「円安」の表現も為替の押し上げに修正済み。"
+ },
+ "599bf58178dc55e7c2435be430688c3ae76e6a4925631f60d67b1ba2c56b89cb": {
+  "page": "full/20.jpg",
+  "verdict": "ok",
+  "issue": "",
+  "numbers_checked": 6,
+  "note": "前回のng（29万円を1件あたりの利益と表示）は解消。「1件あたりの利益」は読者の会社への問いだけに使われている。"
+ },
+ "284ccc0f2ddb0aca471fe01ab580eb1f1b252a825148793cc254551ca9ec02b5": {
+  "page": "ig/01.jpg",
+  "verdict": "ok",
+  "issue": "",
+  "numbers_checked": 5,
+  "note": "表紙に「車両1台の利益ではありません」が入り、定義が投稿文・本編と一致。"
+ },
+ "0114e65f13ace5cf952cf82031d8dbe83f83f12b72f1dcbf4be6531f81e0875d": {
+  "page": "ig/05.jpg",
+  "verdict": "ok",
+  "issue": "",
+  "numbers_checked": 11,
+  "note": "関税影響を諸経費の内数とする書き方は、facts_b.jsonの記載だけでは確定できず、原典7ページを画面確認した別担当の結果による。金額は▲1兆3,800億円で一致し、諸経費▲2兆300億円・うち経費ほか▲1兆6,050億円の範囲内で矛盾なし。"
+ },
+ "e9eb0f816fb00ecd521e2cf078eafbe6de9071ff2960ad9fd9e4f661d1844ef9": {
+  "page": "ig/07.jpg",
+  "verdict": "ok",
+  "issue": "",
+  "numbers_checked": 9,
+  "note": "要因の根拠資料（決算説明会資料）が出典欄に入った。"
+ },
+ "48aec1aab8ab31abfaca2b2ebd9cd709dbaaa1309250604ddf936cd39790be4d": {
+  "page": "ig/08.jpg",
+  "verdict": "ok",
+  "issue": "",
+  "numbers_checked": 5,
+  "note": "出典欄に「車両1台の利益ではありません」が入った。"
+ },
+ "cc48be83ff37481968813bd44f022340d17e138c352d54882950f25281d934c1": {
+  "page": "ig/09.jpg",
+  "verdict": "ok",
+  "issue": "",
+  "numbers_checked": 4,
+  "note": "前回のng（会社全体の表示なし）は解消。「円安」の表現も為替の押し上げに修正済み。"
+ },
+ "d235c5c6e4a7347ede329c41fe50d9d8160279ee07ec251f887ab7c0f4e16c4c": {
+  "page": "ig/10.jpg",
+  "verdict": "ok",
+  "issue": "",
+  "numbers_checked": 6,
+  "note": "前回のng（29万円を1件あたりの利益と表示）は解消。「1件あたりの利益」は読者の会社への問いだけに使われている。"
+ },
+ "949b2fc8108cb2139c21f7e3acc3bd96a23e3017a3928e65076cf2c8814d0dd1": {
+  "page": "captions.txt",
+  "verdict": "ok",
+  "issue": "",
+  "note": "全文を検査し全数字が一致。Threads 441字、Instagram 627字。両方に7ページの出典と「車両1台の利益ではない」旨の注記あり。関税影響を諸経費の内数とする書き方は、facts_b.jsonの記載だけでは確定できず、原典7ページを画面確認した別担当の結果による。金額は▲1兆3,800億円で一致し、諸経費▲2兆300億円・うち経費ほか▲1兆6,050億円の範囲内で矛盾なし。"
  }
 }
