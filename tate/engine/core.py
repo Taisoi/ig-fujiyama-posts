@@ -43,3 +43,6 @@ def lint(text, literals):
 def sha(p): return hashlib.sha256(pathlib.Path(p).read_bytes()).hexdigest()
 def jload(p): return json.loads(pathlib.Path(p).read_text())
 def jdump(o, p): pathlib.Path(p).write_text(json.dumps(o, ensure_ascii=False, indent=1))
+
+# 事業の利益を台数・店舗数などで割った値を「1つ売ったときの利益」と言わない。減益の理由を1つに決めつけない（2027-01-02 藤山さん指示）
+BANNED = re.compile(r'1(台|個|杯|件|本)を?売(った|って|れ)[^。]{0,8}(利益|残る)|売って残る|(減益|利益が減った)の?(理由|原因)は[「]?(原価|為替|関税|資材)[^がと、]{0,3}[。」]|理由は[「]?原価|原価の伸びが原因')

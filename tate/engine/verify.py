@@ -43,6 +43,10 @@ for f in M['files']:
     elif r.get('verdict') != 'ok': ng.append(f'{f}: {r.get("issue")}')
     else: good += 1
 log['完成画像の検査'] = f'{good}/{len(M["files"])}枚合格'
+if M.get('captions_sha256') != sha(P / 'captions.txt'): ng.append('投稿文が画像と別の版になっている')
+rc = R.get('captions') or {}
+if rc.get('verdict') != 'ok': ng.append('投稿文の独立検査に合格していない：' + str(rc.get('issue') or '未検査'))
+log['投稿文の検査'] = '2/2本合格' if rc.get('verdict') == 'ok' else '0/2本合格'
 cap = spec['caption']
 for m in ('threads', 'instagram'):
     for b in lint(cap[m], spec.get('literals', [])): ng.append(f'投稿文に手入力の数字（{m}）: {b}')

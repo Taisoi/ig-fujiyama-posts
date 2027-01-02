@@ -6,6 +6,8 @@ P, D = pathlib.Path(sys.argv[1]), pathlib.Path(sys.argv[3]); M = jload(P / 'mani
 H = jload(P / 'reviewed.json') if (P / 'reviewed.json').exists() else {}
 for f, r in R['pages'].items():
     if (D / f).exists(): H[sha(D / f)] = {'page': f, **r}
+cp = D / 'captions.txt'
+if cp.exists() and R.get('captions'): H[sha(cp)] = {'page': 'captions.txt', **R['captions']}
 jdump(H, P / 'reviewed.json')
-jdump({'manifest_sha256': sha(P / 'manifest.json'), 'pages': {f: H[h] for f, h in M['files'].items() if h in H}}, P / 'review.json')
-print('検査済み', sum(h in H for h in M['files'].values()), '/', len(M['files'])); print('未検査:', [f for f, h in M['files'].items() if h not in H])
+jdump({'manifest_sha256': sha(P / 'manifest.json'), 'pages': {f: H[h] for f, h in M['files'].items() if h in H}, 'captions': H.get(M['captions_sha256'])}, P / 'review.json')
+print('検査済み', sum(h in H for h in M['files'].values()), '/', len(M['files'])); print('投稿文:', '検査済み' if M['captions_sha256'] in H else '未検査'); print('未検査:', [f for f, h in M['files'].items() if h not in H])

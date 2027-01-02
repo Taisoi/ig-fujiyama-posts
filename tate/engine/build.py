@@ -70,10 +70,13 @@ async def main():
         b = strip_html(re.sub(r'<style>.*?</style>', '', h, flags=re.S)); b = b.replace('強み', '強み')
         for w in ['強い', 'なんです', 'たぶん', '△', '*', '税理士', '公認会計士', '{{']:
             if w in b: errs.append('使わない表現: ' + w)
+    (P / 'captions.txt').write_text('\n\n=====\n\n'.join(m + '\n' + T(t) for m, t in spec['caption'].items()))
+    for t in [strip_html(h) for h in H.values()] + [(P / 'captions.txt').read_text()]:
+        for m in BANNED.finditer(re.sub(r'\s', '', t)): errs.append('使わない言い方: ' + m.group(0))
     if errs: print('\n'.join(dict.fromkeys(errs))); sys.exit(1)
     from playwright.async_api import async_playwright
     async with async_playwright() as p:
-        b = await p.chromium.launch(); man = {'id': P.name, 'facts_sha256': sha(P / 'facts.json'), 'spec_sha256': sha(P / 'spec.json'), 'files': {}}; over = []
+        b = await p.chromium.launch(); man = {'id': P.name, 'captions_sha256': sha(P / 'captions.txt'), 'facts_sha256': sha(P / 'facts.json'), 'spec_sha256': sha(P / 'spec.json'), 'files': {}}; over = []
         for k, h in H.items():
             out = P / k; shutil.rmtree(out, ignore_errors=True); out.mkdir(); tmp = ROOT / f'.{k}.html'; tmp.write_text(h)
             g = await b.new_page(viewport={'width': 1080, 'height': 1350}); await g.goto(f'file://{tmp}'); await g.evaluate('document.fonts.ready'); await g.wait_for_timeout(1500)
