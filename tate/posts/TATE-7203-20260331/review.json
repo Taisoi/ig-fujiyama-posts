@@ -1,0 +1,215 @@
+{
+ "manifest_sha256": "c96ab96c764c30b8fe61c037e4443e4ce3114c9294bd0c263ec349d5d51386aa",
+ "pages": {
+  "full/01.jpg": {
+   "page": "full/01.jpg",
+   "verdict": "ok",
+   "issue": "",
+   "numbers_checked": 7,
+   "note": ""
+  },
+  "full/02.jpg": {
+   "page": "full/02.jpg",
+   "verdict": "ok",
+   "issue": "",
+   "numbers_checked": 1,
+   "note": ""
+  },
+  "full/03.jpg": {
+   "page": "full/03.jpg",
+   "verdict": "ok",
+   "issue": "",
+   "numbers_checked": 18,
+   "note": "在庫の帯は文字の上下の余白がほぼない（切れてはいない）。現金・在庫だけ金額の記載がない。"
+  },
+  "full/04.jpg": {
+   "page": "full/04.jpg",
+   "verdict": "ok",
+   "issue": "",
+   "numbers_checked": 9,
+   "note": ""
+  },
+  "full/05.jpg": {
+   "page": "full/05.jpg",
+   "verdict": "ok",
+   "issue": "",
+   "numbers_checked": 10,
+   "note": "「金融ほか 10.8%」は枠の左右いっぱい（切れ・はみ出しはない）。"
+  },
+  "full/06.jpg": {
+   "page": "full/06.jpg",
+   "verdict": "ok",
+   "issue": "",
+   "numbers_checked": 7,
+   "note": ""
+  },
+  "full/07.jpg": {
+   "page": "full/07.jpg",
+   "verdict": "ok",
+   "issue": "",
+   "numbers_checked": 1,
+   "note": ""
+  },
+  "full/08.jpg": {
+   "page": "full/08.jpg",
+   "verdict": "ok",
+   "issue": "",
+   "numbers_checked": 17,
+   "note": "表示値の引き算は3兆7,663億円で、営業利益3兆7,662億円と1億円違うが、四捨五入の差で誤りではない。"
+  },
+  "full/09.jpg": {
+   "page": "full/09.jpg",
+   "verdict": "ok",
+   "issue": "",
+   "numbers_checked": 12,
+   "note": ""
+  },
+  "full/10.jpg": {
+   "page": "full/10.jpg",
+   "verdict": "ok",
+   "issue": "",
+   "numbers_checked": 10,
+   "note": ""
+  },
+  "full/11.jpg": {
+   "page": "full/11.jpg",
+   "verdict": "ok",
+   "issue": "",
+   "numbers_checked": 10,
+   "note": ""
+  },
+  "full/12.jpg": {
+   "page": "full/12.jpg",
+   "verdict": "ok",
+   "issue": "",
+   "numbers_checked": 9,
+   "note": ""
+  },
+  "full/13.jpg": {
+   "page": "full/13.jpg",
+   "verdict": "ok",
+   "issue": "",
+   "numbers_checked": 5,
+   "note": ""
+  },
+  "full/14.jpg": {
+   "page": "full/14.jpg",
+   "verdict": "ok",
+   "issue": "",
+   "numbers_checked": 6,
+   "note": ""
+  },
+  "full/15.jpg": {
+   "page": "full/15.jpg",
+   "verdict": "ok",
+   "issue": "",
+   "numbers_checked": 9,
+   "note": ""
+  },
+  "full/16.jpg": {
+   "page": "full/16.jpg",
+   "verdict": "ok",
+   "issue": "",
+   "numbers_checked": 10,
+   "note": ""
+  },
+  "full/17.jpg": {
+   "page": "full/17.jpg",
+   "verdict": "ok",
+   "issue": "",
+   "numbers_checked": 7,
+   "note": ""
+  },
+  "full/18.jpg": {
+   "page": "full/18.jpg",
+   "verdict": "ok",
+   "issue": "",
+   "numbers_checked": 5,
+   "note": ""
+  },
+  "full/19.jpg": {
+   "page": "full/19.jpg",
+   "verdict": "ok",
+   "issue": "",
+   "numbers_checked": 4,
+   "note": ""
+  },
+  "full/20.jpg": {
+   "page": "full/20.jpg",
+   "verdict": "ok",
+   "issue": "",
+   "numbers_checked": 6,
+   "note": ""
+  },
+  "ig/01.jpg": {
+   "page": "ig/01.jpg",
+   "verdict": "ok",
+   "issue": "",
+   "numbers_checked": 7,
+   "note": ""
+  },
+  "ig/02.jpg": {
+   "page": "ig/02.jpg",
+   "verdict": "ok",
+   "issue": "",
+   "numbers_checked": 1,
+   "note": ""
+  },
+  "ig/03.jpg": {
+   "page": "ig/03.jpg",
+   "verdict": "ok",
+   "issue": "",
+   "numbers_checked": 18,
+   "note": "在庫の帯は文字の上下の余白がほぼない（切れてはいない）。現金・在庫だけ金額の記載がない。"
+  },
+  "ig/04.jpg": {
+   "page": "ig/04.jpg",
+   "verdict": "ok",
+   "issue": "",
+   "numbers_checked": 7,
+   "note": ""
+  },
+  "ig/05.jpg": {
+   "page": "ig/05.jpg",
+   "verdict": "ok",
+   "issue": "",
+   "numbers_checked": 17,
+   "note": "表示値の引き算は3兆7,663億円で、営業利益3兆7,662億円と1億円違うが、四捨五入の差で誤りではない。"
+  },
+  "ig/06.jpg": {
+   "page": "ig/06.jpg",
+   "verdict": "ok",
+   "issue": "",
+   "numbers_checked": 12,
+   "note": ""
+  },
+  "ig/07.jpg": {
+   "page": "ig/07.jpg",
+   "verdict": "ok",
+   "issue": "",
+   "numbers_checked": 9,
+   "note": ""
+  },
+  "ig/08.jpg": {
+   "page": "ig/08.jpg",
+   "verdict": "ok",
+   "issue": "",
+   "numbers_checked": 7,
+   "note": ""
+  },
+  "ig/09.jpg": {
+   "page": "ig/09.jpg",
+   "verdict": "ok",
+   "issue": "",
+   "numbers_checked": 4,
+   "note": ""
+  },
+  "ig/10.jpg": {
+   "page": "ig/10.jpg",
+   "verdict": "ok",
+   "issue": "",
+   "numbers_checked": 6,
+   "note": ""
+  }
+ }
+}

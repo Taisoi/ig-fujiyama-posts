@@ -1,0 +1,586 @@
+{
+ "company": "トヨタ自動車",
+ "code": "7203",
+ "facts": {
+  "R": {
+   "label": "営業収益合計",
+   "value": 50684952,
+   "unit": "百万円",
+   "period": "2026年3月期",
+   "source": "トヨタ自動車 2026年3月期 決算要旨",
+   "url": "https://global.toyota/pages/global_toyota/ir/financial-results/2026_4q_summary_jp.pdf"
+  },
+  "R0": {
+   "label": "営業収益合計",
+   "value": 48036704,
+   "unit": "百万円",
+   "period": "2025年3月期",
+   "source": "トヨタ自動車 2026年3月期 決算要旨",
+   "url": "https://global.toyota/pages/global_toyota/ir/financial-results/2026_4q_summary_jp.pdf"
+  },
+  "CG": {
+   "label": "売上原価（金融費用は別の行）",
+   "value": 39141418,
+   "unit": "百万円",
+   "period": "2026年3月期",
+   "source": "トヨタ自動車 2026年3月期 決算要旨",
+   "url": "https://global.toyota/pages/global_toyota/ir/financial-results/2026_4q_summary_jp.pdf"
+  },
+  "CG0": {
+   "label": "売上原価（金融費用は別の行）",
+   "value": 35510157,
+   "unit": "百万円",
+   "period": "2025年3月期",
+   "source": "トヨタ自動車 2026年3月期 決算要旨",
+   "url": "https://global.toyota/pages/global_toyota/ir/financial-results/2026_4q_summary_jp.pdf"
+  },
+  "FC": {
+   "label": "金融事業に係る金融費用",
+   "value": 3079794,
+   "unit": "百万円",
+   "period": "2026年3月期",
+   "source": "トヨタ自動車 2026年3月期 決算要旨",
+   "url": "https://global.toyota/pages/global_toyota/ir/financial-results/2026_4q_summary_jp.pdf"
+  },
+  "FC0": {
+   "label": "金融事業に係る金融費用",
+   "value": 2948509,
+   "unit": "百万円",
+   "period": "2025年3月期",
+   "source": "トヨタ自動車 2026年3月期 決算要旨",
+   "url": "https://global.toyota/pages/global_toyota/ir/financial-results/2026_4q_summary_jp.pdf"
+  },
+  "SG": {
+   "label": "販売費及び一般管理費",
+   "value": 4697524,
+   "unit": "百万円",
+   "period": "2026年3月期",
+   "source": "トヨタ自動車 2026年3月期 決算要旨",
+   "url": "https://global.toyota/pages/global_toyota/ir/financial-results/2026_4q_summary_jp.pdf"
+  },
+  "SG0": {
+   "label": "販売費及び一般管理費",
+   "value": 4782452,
+   "unit": "百万円",
+   "period": "2025年3月期",
+   "source": "トヨタ自動車 2026年3月期 決算要旨",
+   "url": "https://global.toyota/pages/global_toyota/ir/financial-results/2026_4q_summary_jp.pdf"
+  },
+  "OP": {
+   "label": "営業利益",
+   "value": 3766216,
+   "unit": "百万円",
+   "period": "2026年3月期",
+   "source": "トヨタ自動車 2026年3月期 決算要旨",
+   "url": "https://global.toyota/pages/global_toyota/ir/financial-results/2026_4q_summary_jp.pdf"
+  },
+  "OP0": {
+   "label": "営業利益",
+   "value": 4795586,
+   "unit": "百万円",
+   "period": "2025年3月期",
+   "source": "トヨタ自動車 2026年3月期 決算要旨",
+   "url": "https://global.toyota/pages/global_toyota/ir/financial-results/2026_4q_summary_jp.pdf"
+  },
+  "NP": {
+   "label": "親会社の所有者に帰属する当期利益",
+   "value": 3848098,
+   "unit": "百万円",
+   "period": "2026年3月期",
+   "source": "トヨタ自動車 2026年3月期 決算要旨",
+   "url": "https://global.toyota/pages/global_toyota/ir/financial-results/2026_4q_summary_jp.pdf"
+  },
+  "AR": {
+   "label": "自動車事業の営業収益（セグメント計）",
+   "value": 45417703,
+   "unit": "百万円",
+   "period": "2026年3月期",
+   "source": "トヨタ自動車 2026年3月期 決算要旨",
+   "url": "https://global.toyota/pages/global_toyota/ir/financial-results/2026_4q_summary_jp.pdf"
+  },
+  "AX": {
+   "label": "自動車事業の外部顧客への営業収益",
+   "value": 45201924,
+   "unit": "百万円",
+   "period": "2026年3月期",
+   "source": "トヨタ自動車 2026年3月期 決算要旨",
+   "url": "https://global.toyota/pages/global_toyota/ir/financial-results/2026_4q_summary_jp.pdf"
+  },
+  "AO": {
+   "label": "自動車事業の営業利益",
+   "value": 2777049,
+   "unit": "百万円",
+   "period": "2026年3月期",
+   "source": "トヨタ自動車 2026年3月期 決算要旨",
+   "url": "https://global.toyota/pages/global_toyota/ir/financial-results/2026_4q_summary_jp.pdf"
+  },
+  "AO0": {
+   "label": "自動車事業の営業利益",
+   "value": 3940278,
+   "unit": "百万円",
+   "period": "2025年3月期",
+   "source": "トヨタ自動車 2026年3月期 決算要旨",
+   "url": "https://global.toyota/pages/global_toyota/ir/financial-results/2026_4q_summary_jp.pdf"
+  },
+  "FR": {
+   "label": "金融事業の営業収益（セグメント計）",
+   "value": 4857115,
+   "unit": "百万円",
+   "period": "2026年3月期",
+   "source": "トヨタ自動車 2026年3月期 決算要旨",
+   "url": "https://global.toyota/pages/global_toyota/ir/financial-results/2026_4q_summary_jp.pdf"
+  },
+  "FO": {
+   "label": "金融事業の営業利益",
+   "value": 851722,
+   "unit": "百万円",
+   "period": "2026年3月期",
+   "source": "トヨタ自動車 2026年3月期 決算要旨",
+   "url": "https://global.toyota/pages/global_toyota/ir/financial-results/2026_4q_summary_jp.pdf"
+  },
+  "TA": {
+   "label": "資産合計",
+   "value": 105522331,
+   "unit": "百万円",
+   "period": "2026年3月末",
+   "source": "トヨタ自動車 2026年3月期 決算要旨",
+   "url": "https://global.toyota/pages/global_toyota/ir/financial-results/2026_4q_summary_jp.pdf"
+  },
+  "TA0": {
+   "label": "資産合計",
+   "value": 93601350,
+   "unit": "百万円",
+   "period": "2025年3月末",
+   "source": "トヨタ自動車 2026年3月期 決算要旨",
+   "url": "https://global.toyota/pages/global_toyota/ir/financial-results/2026_4q_summary_jp.pdf"
+  },
+  "FLC": {
+   "label": "金融事業に係る債権（流動資産）",
+   "value": 13478474,
+   "unit": "百万円",
+   "period": "2026年3月末",
+   "source": "トヨタ自動車 2026年3月期 決算要旨",
+   "url": "https://global.toyota/pages/global_toyota/ir/financial-results/2026_4q_summary_jp.pdf"
+  },
+  "FLN": {
+   "label": "金融事業に係る債権（非流動資産）",
+   "value": 25488182,
+   "unit": "百万円",
+   "period": "2026年3月末",
+   "source": "トヨタ自動車 2026年3月期 決算要旨",
+   "url": "https://global.toyota/pages/global_toyota/ir/financial-results/2026_4q_summary_jp.pdf"
+  },
+  "CA": {
+   "label": "現金及び現金同等物",
+   "value": 12659622,
+   "unit": "百万円",
+   "period": "2026年3月末",
+   "source": "トヨタ自動車 2026年3月期 決算要旨",
+   "url": "https://global.toyota/pages/global_toyota/ir/financial-results/2026_4q_summary_jp.pdf"
+  },
+  "CA0": {
+   "label": "現金及び現金同等物",
+   "value": 8982404,
+   "unit": "百万円",
+   "period": "2025年3月末",
+   "source": "トヨタ自動車 2026年3月期 決算要旨",
+   "url": "https://global.toyota/pages/global_toyota/ir/financial-results/2026_4q_summary_jp.pdf"
+  },
+  "INV": {
+   "label": "棚卸資産",
+   "value": 5134996,
+   "unit": "百万円",
+   "period": "2026年3月末",
+   "source": "トヨタ自動車 2026年3月期 決算要旨",
+   "url": "https://global.toyota/pages/global_toyota/ir/financial-results/2026_4q_summary_jp.pdf"
+  },
+  "PPE": {
+   "label": "有形固定資産合計（純額）",
+   "value": 17067365,
+   "unit": "百万円",
+   "period": "2026年3月末",
+   "source": "トヨタ自動車 2026年3月期 決算要旨",
+   "url": "https://global.toyota/pages/global_toyota/ir/financial-results/2026_4q_summary_jp.pdf"
+  },
+  "OFC": {
+   "label": "その他の金融資産（流動資産）",
+   "value": 3982445,
+   "unit": "百万円",
+   "period": "2026年3月末",
+   "source": "トヨタ自動車 2026年3月期 決算要旨",
+   "url": "https://global.toyota/pages/global_toyota/ir/financial-results/2026_4q_summary_jp.pdf"
+  },
+  "OFN": {
+   "label": "その他の金融資産（非流動資産）",
+   "value": 11135799,
+   "unit": "百万円",
+   "period": "2026年3月末",
+   "source": "トヨタ自動車 2026年3月期 決算要旨",
+   "url": "https://global.toyota/pages/global_toyota/ir/financial-results/2026_4q_summary_jp.pdf"
+  },
+  "LI": {
+   "label": "負債合計",
+   "value": 64502263,
+   "unit": "百万円",
+   "period": "2026年3月末",
+   "source": "トヨタ自動車 2026年3月期 決算要旨",
+   "url": "https://global.toyota/pages/global_toyota/ir/financial-results/2026_4q_summary_jp.pdf"
+  },
+  "DC": {
+   "label": "有利子負債（流動負債）",
+   "value": 17581104,
+   "unit": "百万円",
+   "period": "2026年3月末",
+   "source": "トヨタ自動車 2026年3月期 決算要旨",
+   "url": "https://global.toyota/pages/global_toyota/ir/financial-results/2026_4q_summary_jp.pdf"
+  },
+  "DN": {
+   "label": "有利子負債（非流動負債）",
+   "value": 25624365,
+   "unit": "百万円",
+   "period": "2026年3月末",
+   "source": "トヨタ自動車 2026年3月期 決算要旨",
+   "url": "https://global.toyota/pages/global_toyota/ir/financial-results/2026_4q_summary_jp.pdf"
+  },
+  "DAC": {
+   "label": "自動車等の有利子負債（流動・事業別の貸借対照表）",
+   "value": 976235,
+   "unit": "百万円",
+   "period": "2026年3月末",
+   "source": "トヨタ自動車 2026年3月期 決算要旨",
+   "url": "https://global.toyota/pages/global_toyota/ir/financial-results/2026_4q_summary_jp.pdf"
+  },
+  "DAN": {
+   "label": "自動車等の有利子負債（非流動・事業別の貸借対照表）",
+   "value": 1823843,
+   "unit": "百万円",
+   "period": "2026年3月末",
+   "source": "トヨタ自動車 2026年3月期 決算要旨",
+   "url": "https://global.toyota/pages/global_toyota/ir/financial-results/2026_4q_summary_jp.pdf"
+  },
+  "DFC": {
+   "label": "金融事業の有利子負債（流動・事業別の貸借対照表）",
+   "value": 17042885,
+   "unit": "百万円",
+   "period": "2026年3月末",
+   "source": "トヨタ自動車 2026年3月期 決算要旨",
+   "url": "https://global.toyota/pages/global_toyota/ir/financial-results/2026_4q_summary_jp.pdf"
+  },
+  "DFN": {
+   "label": "金融事業の有利子負債（非流動・事業別の貸借対照表）",
+   "value": 23904821,
+   "unit": "百万円",
+   "period": "2026年3月末",
+   "source": "トヨタ自動車 2026年3月期 決算要旨",
+   "url": "https://global.toyota/pages/global_toyota/ir/financial-results/2026_4q_summary_jp.pdf"
+  },
+  "EQ": {
+   "label": "資本合計",
+   "value": 41020068,
+   "unit": "百万円",
+   "period": "2026年3月末",
+   "source": "トヨタ自動車 2026年3月期 決算要旨",
+   "url": "https://global.toyota/pages/global_toyota/ir/financial-results/2026_4q_summary_jp.pdf"
+  },
+  "EP": {
+   "label": "親会社の所有者に帰属する持分合計",
+   "value": 39918854,
+   "unit": "百万円",
+   "period": "2026年3月末",
+   "source": "トヨタ自動車 2026年3月期 決算要旨",
+   "url": "https://global.toyota/pages/global_toyota/ir/financial-results/2026_4q_summary_jp.pdf"
+  },
+  "EP0": {
+   "label": "親会社の所有者に帰属する持分合計",
+   "value": 35924826,
+   "unit": "百万円",
+   "period": "2025年3月末",
+   "source": "トヨタ自動車 2026年3月期 決算要旨",
+   "url": "https://global.toyota/pages/global_toyota/ir/financial-results/2026_4q_summary_jp.pdf"
+  },
+  "CFO": {
+   "label": "営業活動によるキャッシュ・フロー",
+   "value": 5472920,
+   "unit": "百万円",
+   "period": "2026年3月期",
+   "source": "トヨタ自動車 2026年3月期 決算要旨",
+   "url": "https://global.toyota/pages/global_toyota/ir/financial-results/2026_4q_summary_jp.pdf"
+  },
+  "CFI": {
+   "label": "投資活動によるキャッシュ・フロー",
+   "value": -1520307,
+   "unit": "百万円",
+   "period": "2026年3月期",
+   "source": "トヨタ自動車 2026年3月期 決算要旨",
+   "url": "https://global.toyota/pages/global_toyota/ir/financial-results/2026_4q_summary_jp.pdf"
+  },
+  "CFF": {
+   "label": "財務活動によるキャッシュ・フロー",
+   "value": -536659,
+   "unit": "百万円",
+   "period": "2026年3月期",
+   "source": "トヨタ自動車 2026年3月期 決算要旨",
+   "url": "https://global.toyota/pages/global_toyota/ir/financial-results/2026_4q_summary_jp.pdf"
+  },
+  "HR": {
+   "label": "営業収益合計",
+   "value": 26962462,
+   "unit": "百万円",
+   "period": "2026年4〜9月",
+   "source": "トヨタ自動車 2027年3月期第2四半期 決算要旨",
+   "url": "https://global.toyota/pages/global_toyota/ir/financial-results/2027_2q_summary_jp.pdf"
+  },
+  "HO": {
+   "label": "営業利益",
+   "value": 2191124,
+   "unit": "百万円",
+   "period": "2026年4〜9月",
+   "source": "トヨタ自動車 2027年3月期第2四半期 決算要旨",
+   "url": "https://global.toyota/pages/global_toyota/ir/financial-results/2027_2q_summary_jp.pdf"
+  },
+  "HO0": {
+   "label": "営業利益",
+   "value": 2005692,
+   "unit": "百万円",
+   "period": "2025年4〜9月",
+   "source": "トヨタ自動車 2027年3月期第2四半期 決算要旨",
+   "url": "https://global.toyota/pages/global_toyota/ir/financial-results/2027_2q_summary_jp.pdf"
+  },
+  "HAO": {
+   "label": "自動車事業の営業利益",
+   "value": 1598203,
+   "unit": "百万円",
+   "period": "2026年4〜9月",
+   "source": "トヨタ自動車 2027年3月期第2四半期 決算要旨",
+   "url": "https://global.toyota/pages/global_toyota/ir/financial-results/2027_2q_summary_jp.pdf"
+  },
+  "HC": {
+   "label": "現金及び現金同等物",
+   "value": 9484484,
+   "unit": "百万円",
+   "period": "2026年9月末",
+   "source": "トヨタ自動車 2027年3月期第2四半期 決算要旨",
+   "url": "https://global.toyota/pages/global_toyota/ir/financial-results/2027_2q_summary_jp.pdf"
+  },
+  "HB": {
+   "label": "自己株式の取得（キャッシュ・フロー計算書）",
+   "value": 3851890,
+   "unit": "百万円",
+   "period": "2026年4〜9月",
+   "source": "トヨタ自動車 2027年3月期第2四半期 決算要旨",
+   "url": "https://global.toyota/pages/global_toyota/ir/financial-results/2027_2q_summary_jp.pdf",
+   "sign": "支出・費用の額なので正の数で記録（原典は△表示）"
+  },
+  "HD": {
+   "label": "親会社の所有者への配当金の支払額",
+   "value": 651697,
+   "unit": "百万円",
+   "period": "2026年4〜9月",
+   "source": "トヨタ自動車 2027年3月期第2四半期 決算要旨",
+   "url": "https://global.toyota/pages/global_toyota/ir/financial-results/2027_2q_summary_jp.pdf",
+   "sign": "支出・費用の額なので正の数で記録（原典は△表示）"
+  },
+  "SR": {
+   "label": "売上収益",
+   "value": 6292967,
+   "unit": "百万円",
+   "period": "2026年3月期",
+   "source": "スズキ 2026年3月期 決算短信",
+   "url": "https://www.suzuki.co.jp/ir/library/financialaffairs/pdf/2026_fin/financialaffairs.pdf"
+  },
+  "SC": {
+   "label": "売上原価",
+   "value": 4688619,
+   "unit": "百万円",
+   "period": "2026年3月期",
+   "source": "スズキ 2026年3月期 決算短信",
+   "url": "https://www.suzuki.co.jp/ir/library/financialaffairs/pdf/2026_fin/financialaffairs.pdf",
+   "sign": "支出・費用の額なので正の数で記録（原典は△表示）"
+  },
+  "SS": {
+   "label": "販売費及び一般管理費",
+   "value": 1012493,
+   "unit": "百万円",
+   "period": "2026年3月期",
+   "source": "スズキ 2026年3月期 決算短信",
+   "url": "https://www.suzuki.co.jp/ir/library/financialaffairs/pdf/2026_fin/financialaffairs.pdf",
+   "sign": "支出・費用の額なので正の数で記録（原典は△表示）"
+  },
+  "SO": {
+   "label": "営業利益",
+   "value": 622909,
+   "unit": "百万円",
+   "period": "2026年3月期",
+   "source": "スズキ 2026年3月期 決算短信",
+   "url": "https://www.suzuki.co.jp/ir/library/financialaffairs/pdf/2026_fin/financialaffairs.pdf"
+  },
+  "SN": {
+   "label": "親会社の所有者に帰属する当期利益",
+   "value": 439267,
+   "unit": "百万円",
+   "period": "2026年3月期",
+   "source": "スズキ 2026年3月期 決算短信",
+   "url": "https://www.suzuki.co.jp/ir/library/financialaffairs/pdf/2026_fin/financialaffairs.pdf"
+  },
+  "STA": {
+   "label": "資産合計",
+   "value": 6636815,
+   "unit": "百万円",
+   "period": "2026年3月末",
+   "source": "スズキ 2026年3月期 決算短信",
+   "url": "https://www.suzuki.co.jp/ir/library/financialaffairs/pdf/2026_fin/financialaffairs.pdf"
+  },
+  "U": {
+   "label": "連結販売台数",
+   "value": 9595,
+   "unit": "千台",
+   "period": "2026年3月期",
+   "source": "トヨタ自動車 2026年3月期 決算要旨",
+   "url": "https://global.toyota/pages/global_toyota/ir/financial-results/2026_4q_summary_jp.pdf"
+  },
+  "U0": {
+   "label": "連結販売台数",
+   "value": 9362,
+   "unit": "千台",
+   "period": "2025年3月期",
+   "source": "トヨタ自動車 2026年3月期 決算要旨",
+   "url": "https://global.toyota/pages/global_toyota/ir/financial-results/2026_4q_summary_jp.pdf"
+  },
+  "U22": {
+   "label": "連結販売台数",
+   "value": 8230,
+   "unit": "千台",
+   "period": "2022年3月期",
+   "source": "トヨタ自動車 2022年3月期 決算要旨",
+   "url": "https://global.toyota/pages/global_toyota/ir/financial-results/2022_4q_summary_jp.pdf"
+  },
+  "U23": {
+   "label": "連結販売台数",
+   "value": 8822,
+   "unit": "千台",
+   "period": "2023年3月期",
+   "source": "トヨタ自動車 2024年3月期 決算要旨",
+   "url": "https://global.toyota/pages/global_toyota/ir/financial-results/2024_4q_summary_jp.pdf"
+  },
+  "U24": {
+   "label": "連結販売台数",
+   "value": 9443,
+   "unit": "千台",
+   "period": "2024年3月期",
+   "source": "トヨタ自動車 2024年3月期 決算要旨",
+   "url": "https://global.toyota/pages/global_toyota/ir/financial-results/2024_4q_summary_jp.pdf"
+  },
+  "HU": {
+   "label": "連結販売台数",
+   "value": 4758,
+   "unit": "千台",
+   "period": "2026年4〜9月",
+   "source": "トヨタ自動車 2027年3月期第2四半期 決算要旨",
+   "url": "https://global.toyota/pages/global_toyota/ir/financial-results/2027_2q_summary_jp.pdf"
+  },
+  "ROEP": {
+   "label": "親会社所有者帰属持分当期利益率（ROE）",
+   "value": 10.1,
+   "unit": "%",
+   "period": "2026年3月期",
+   "source": "トヨタ自動車 2026年3月期 決算要旨",
+   "url": "https://global.toyota/pages/global_toyota/ir/financial-results/2026_4q_summary_jp.pdf"
+  },
+  "EQR": {
+   "label": "親会社所有者帰属持分比率",
+   "value": 37.8,
+   "unit": "%",
+   "period": "2026年3月末",
+   "source": "トヨタ自動車 2026年3月期 決算要旨",
+   "url": "https://global.toyota/pages/global_toyota/ir/financial-results/2026_4q_summary_jp.pdf"
+  },
+  "SROE": {
+   "label": "親会社所有者帰属持分当期利益率（ROE）",
+   "value": 13.8,
+   "unit": "%",
+   "period": "2026年3月期",
+   "source": "スズキ 2026年3月期 決算短信",
+   "url": "https://www.suzuki.co.jp/ir/library/financialaffairs/pdf/2026_fin/financialaffairs.pdf"
+  },
+  "VC0": {
+   "label": "バリューチェーン収益",
+   "value": 1.0,
+   "unit": "兆円",
+   "period": "2021年3月期",
+   "source": "トヨタ自動車 2027年3月期第2四半期 決算説明会資料",
+   "url": "https://global.toyota/pages/global_toyota/ir/financial-results/2027_2q_presentation_jp.pdf"
+  },
+  "VC": {
+   "label": "バリューチェーン収益",
+   "value": 2.1,
+   "unit": "兆円",
+   "period": "2026年3月期",
+   "source": "トヨタ自動車 2027年3月期第2四半期 決算説明会資料",
+   "url": "https://global.toyota/pages/global_toyota/ir/financial-results/2027_2q_presentation_jp.pdf"
+  },
+  "PK": {
+   "label": "保有台数",
+   "value": 1.5,
+   "unit": "億台",
+   "period": "2026年3月期",
+   "source": "トヨタ自動車 2027年3月期第2四半期 決算説明会資料",
+   "url": "https://global.toyota/pages/global_toyota/ir/financial-results/2027_2q_presentation_jp.pdf"
+  },
+  "FX": {
+   "label": "営業利益増減要因：為替変動の影響",
+   "value": 685000,
+   "unit": "百万円",
+   "period": "2026年4〜9月",
+   "source": "トヨタ自動車 2027年3月期第2四半期 決算説明会資料",
+   "url": "https://global.toyota/pages/global_toyota/ir/financial-results/2027_2q_presentation_jp.pdf"
+  },
+  "MAT": {
+   "label": "営業利益増減要因：資材価格の影響",
+   "value": -465000,
+   "unit": "百万円",
+   "period": "2026年4〜9月",
+   "source": "トヨタ自動車 2027年3月期第2四半期 決算説明会資料",
+   "url": "https://global.toyota/pages/global_toyota/ir/financial-results/2027_2q_presentation_jp.pdf"
+  },
+  "MATN": {
+   "label": "営業利益増減要因：原価改善の努力（資材価格の影響を含む）",
+   "value": -340000,
+   "unit": "百万円",
+   "period": "2026年4〜9月",
+   "source": "トヨタ自動車 2027年3月期第2四半期 決算説明会資料",
+   "url": "https://global.toyota/pages/global_toyota/ir/financial-results/2027_2q_presentation_jp.pdf"
+  },
+  "G3": {
+   "label": "2027年3月期 営業利益の会社予想（今回・2026年11月公表）",
+   "value": 3900000,
+   "unit": "百万円",
+   "period": "2027年3月期",
+   "source": "トヨタ自動車 2027年3月期第2四半期 決算説明会資料",
+   "url": "https://global.toyota/pages/global_toyota/ir/financial-results/2027_2q_presentation_jp.pdf"
+  },
+  "G2": {
+   "label": "2027年3月期 営業利益の会社予想（前回・2026年8月公表）",
+   "value": 3400000,
+   "unit": "百万円",
+   "period": "2027年3月期",
+   "source": "トヨタ自動車 2027年3月期第2四半期 決算説明会資料",
+   "url": "https://global.toyota/pages/global_toyota/ir/financial-results/2027_2q_presentation_jp.pdf"
+  },
+  "G1": {
+   "label": "2027年3月期 営業利益の会社予想（期初・2026年5月公表）",
+   "value": 3000000,
+   "unit": "百万円",
+   "period": "2027年3月期",
+   "source": "トヨタ自動車 2026年3月期 決算要旨",
+   "url": "https://global.toyota/pages/global_toyota/ir/financial-results/2026_4q_summary_jp.pdf"
+  },
+  "TAR": {
+   "label": "営業利益増減要因：米国関税の影響",
+   "value": -1380000,
+   "unit": "百万円",
+   "period": "2026年3月期",
+   "source": "トヨタ自動車 2026年3月期 決算説明会資料",
+   "url": "https://global.toyota/pages/global_toyota/ir/financial-results/2026_4q_presentation_jp.pdf"
+  }
+ }
+}

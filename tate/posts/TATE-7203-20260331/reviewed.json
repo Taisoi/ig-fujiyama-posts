@@ -1,0 +1,352 @@
+{
+ "62d04979ffc1987f92052f9fd48900addcdbe80d9943bfea9b0154b97310fd37": {
+  "page": "full/01.jpg",
+  "verdict": "ok",
+  "issue": "",
+  "numbers_checked": 7,
+  "note": ""
+ },
+ "3ad26c560408cee744156952589d1140e1d6c3e2c383f134d386beb85e24ccd0": {
+  "page": "full/02.jpg",
+  "verdict": "ok",
+  "issue": "",
+  "numbers_checked": 1,
+  "note": ""
+ },
+ "a33449f8e802f499746844d74a718b86bc4f9a510865052b9a15e5f9a05e9dee": {
+  "page": "full/03.jpg",
+  "verdict": "ok",
+  "issue": "",
+  "numbers_checked": 18,
+  "note": "在庫の帯は文字の上下の余白がほぼない（切れてはいない）。現金・在庫だけ金額の記載がない。"
+ },
+ "e73299b3a1fb1f6f665241b18f0b65f623c3b64c2f5834cf6eed3d53da554e6d": {
+  "page": "full/04.jpg",
+  "verdict": "ok",
+  "issue": "",
+  "numbers_checked": 9,
+  "note": ""
+ },
+ "11199daa93146e583f9761856b80849471411a0f80bc8fe29a4a287e9e57a461": {
+  "page": "full/05.jpg",
+  "verdict": "ok",
+  "issue": "",
+  "numbers_checked": 11,
+  "note": "「金融ほか」「10.8%」の文字が枠の左右いっぱい（はみ出しはない）。出典の「3.6%」だけが2行目に落ちている。"
+ },
+ "e66860e1118635d3fe0ae00136004ca07b3f7a72caef1f8123d4f4827591f500": {
+  "page": "full/06.jpg",
+  "verdict": "ok",
+  "issue": "",
+  "numbers_checked": 7,
+  "note": ""
+ },
+ "ea56602272ddc11f56a278ecb122dbfeb58034436ceba1e6770ea97bcd354f42": {
+  "page": "full/07.jpg",
+  "verdict": "ok",
+  "issue": "",
+  "numbers_checked": 1,
+  "note": ""
+ },
+ "eff7e014ad12f61a18265e619b38366e965ae66aa39293e294ad5512f310b9b5": {
+  "page": "full/08.jpg",
+  "verdict": "ok",
+  "issue": "",
+  "numbers_checked": 15,
+  "note": "表に金融事業に係る金融費用3兆798億円の行がなく、表の数字を引き算しても営業利益3兆7,662億円にならない。注記を足すとよい。「差が、そのまま利益を削る」は言い過ぎ気味（伸び率の差がそのまま減益率になるわけではない）。「利益を削る」で足りる。"
+ },
+ "27095b5f4719327470de153e331f9dec5e3ff43dbd30bacba63982030a489bde": {
+  "page": "full/09.jpg",
+  "verdict": "ok",
+  "issue": "",
+  "numbers_checked": 12,
+  "note": ""
+ },
+ "827317d7c2213fa6d175d3597c61304f8bbbc81d838300724e2a70c6cb0a23ea": {
+  "page": "full/10.jpg",
+  "verdict": "ng",
+  "issue": "結びの「数が増えても、1台の利益が減れば全体の利益は減る」は一般論として誤り。同じページの式（利益＝台数×1台あたりの利益）では、台数の伸びが上回れば全体の利益は増える。「1台の利益がそれ以上に減れば」「減ることがある」などに直す。数字はすべて正しい。",
+  "numbers_checked": 10,
+  "note": ""
+ },
+ "734691b6979d39e808bf0a67db024ea23abe8617d45701fa2bd866bc2272fcde": {
+  "page": "full/11.jpg",
+  "verdict": "ok",
+  "issue": "",
+  "numbers_checked": 10,
+  "note": "営業・投資・財務の合計と現金の増加が約2,613億円合わない（為替換算などの影響とみられるが、facts_bに項目なし）。注記があると親切。"
+ },
+ "1731a228d262951af3b4d524f3c0aa12fa53a0ccc627487f581eaa99ccdc9d47": {
+  "page": "full/12.jpg",
+  "verdict": "ok",
+  "issue": "",
+  "numbers_checked": 9,
+  "note": "表示値の掛け算は7.6%×0.51×2.63＝10.2%で、見出しの10.1%とずれる（丸め前の計算では10.1%で正しい）。「端数処理のため一致しない」と注記。出典の「資産・資本は期首期末平均」はスズキ比較の0.95回・0.48回（期末）には当てはまらない。"
+ },
+ "26c9c885ad23dafd3bca15df7abc2ef46beb7ecdbd200a95908e447a8e46929c": {
+  "page": "full/13.jpg",
+  "verdict": "ok",
+  "issue": "",
+  "numbers_checked": 5,
+  "note": "バリューチェーン収益が売上か利益かの説明がない。金融事業の営業収益だけで4兆8,571億円あり、金融を含む2.1兆円は売上ではなく利益の可能性が高い。原典で定義を確認し、明記する。"
+ },
+ "d161979a8d558a6a4dea3466b2087702059b29e7906a25bc51a6ba74e8dbf6cf": {
+  "page": "full/14.jpg",
+  "verdict": "ok",
+  "issue": "",
+  "numbers_checked": 6,
+  "note": "「同じ商売を始めるのに必要なお金の量」を総資産で示すのは言い過ぎ（現金や金融資産も含む）。「作る設備＝有形固定資産17兆674億円」は賃貸用車両を含む可能性があり、原典の内訳を確認。"
+ },
+ "ec63bf1bacc87eb84120566548edb3e7e7d937483fd87e9074889784e999f5b3": {
+  "page": "full/15.jpg",
+  "verdict": "ok",
+  "issue": "",
+  "numbers_checked": 8,
+  "note": "「次の決算で1台あたりの営業利益が上向くかを見る」は、1枚目・16枚目で既に33.6万円へ上向いたと示しているため時点がずれる。「42.1万円まで戻るか」などに変える。9月末2.1か月分の出典（2027年3月期第2四半期）が出典欄にない。"
+ },
+ "311000db4db1c039c0a7301b83443f17b10d8553f4e91b044f066dc5c8ed8d5f": {
+  "page": "full/16.jpg",
+  "verdict": "ok",
+  "issue": "",
+  "numbers_checked": 10,
+  "note": "見出し「為替の助けが大きい」を裏づける数字がこのページにない。+6,850億円は19枚目にあるが、4〜9月の実績の要因で、予想修正の要因としてはfacts_bで確認できない。ページ内に4〜9月実績として為替+6,850億円を足すか、見出しを変える。営業利益2兆1,911億円は全社、33.6万円は自動車事業で対象が違う点も注記したい。5月予想と2025年3月期・2026年3月期関連の出典が出典欄にない。"
+ },
+ "edea37a66f131d90e2e14f450c52341652b8cbef43817ae7e0ab0cef7e3c47ac": {
+  "page": "full/17.jpg",
+  "verdict": "ok",
+  "issue": "",
+  "numbers_checked": 7,
+  "note": "「約35%」が行末で「約」と「35%」に分かれている。"
+ },
+ "b10604121f4fb70c3183ff53b69ff780c72d49c48c5fcfe4b4d0ef280e112c8a": {
+  "page": "full/18.jpg",
+  "verdict": "ok",
+  "issue": "",
+  "numbers_checked": 5,
+  "note": ""
+ },
+ "30e978c1a3cf9c6f83100e5b8f6cd4b56981803e5f9130b64bb6e9e8fd467fb7": {
+  "page": "full/19.jpg",
+  "verdict": "ng",
+  "issue": "▲4,996億円の棒が、+1,854億円・+6,850億円と同じ右向きに伸びている。数字は正しいが、棒の向きとマイナスが合っていない。ゼロ線を置いて左向きにする（または増減の階段図にする）。",
+  "numbers_checked": 4,
+  "note": "「うち為替」が全体の増加額より大きいので、「為替の影響」のほうが読みやすい。"
+ },
+ "3757a14fb2668a2666577f56692842b9e47cae17d2928d63e47b997268fb8bf3": {
+  "page": "full/20.jpg",
+  "verdict": "ok",
+  "issue": "",
+  "numbers_checked": 6,
+  "note": "「売った後の収益 2.1兆円」と、自社への問い「続く売上は全体の何%か」は、2.1兆円が利益であれば物差しが合わない。13枚目とあわせて定義を確認。"
+ },
+ "27e44cb973f187950ce27636ddabadbc58da264db47b2e5998efaf8c4561144c": {
+  "page": "ig/01.jpg",
+  "verdict": "ok",
+  "issue": "",
+  "numbers_checked": 7,
+  "note": ""
+ },
+ "d5275e7559cc524abb30ade0038a510ce8e8650ffb3807e51533afef8e0667f9": {
+  "page": "ig/02.jpg",
+  "verdict": "ok",
+  "issue": "",
+  "numbers_checked": 1,
+  "note": ""
+ },
+ "6a71f8cd82246f5aaa4c042fe7b4b91b515c25f685a7526a4a2977ec7ed4f9e9": {
+  "page": "ig/03.jpg",
+  "verdict": "ok",
+  "issue": "",
+  "numbers_checked": 18,
+  "note": "在庫の帯は文字の上下の余白がほぼない（切れてはいない）。現金・在庫だけ金額の記載がない。"
+ },
+ "89066dcbccaade71f8c4789dbafdc5b3b8a35665240c26dba9638405af73da07": {
+  "page": "ig/04.jpg",
+  "verdict": "ok",
+  "issue": "",
+  "numbers_checked": 7,
+  "note": ""
+ },
+ "92c9d71139d3bd358c0b8f272bd8e6a95fc1c57b7f644efcdf9289c59b6ec28a": {
+  "page": "ig/05.jpg",
+  "verdict": "ok",
+  "issue": "",
+  "numbers_checked": 15,
+  "note": "表に金融事業に係る金融費用3兆798億円の行がなく、表の数字を引き算しても営業利益3兆7,662億円にならない。注記を足すとよい。「差が、そのまま利益を削る」は言い過ぎ気味（伸び率の差がそのまま減益率になるわけではない）。「利益を削る」で足りる。"
+ },
+ "0cd60517a2059496734e2ef132c0c5450a275ebfbe369d50a1aa44bf6b1f0792": {
+  "page": "ig/06.jpg",
+  "verdict": "ok",
+  "issue": "",
+  "numbers_checked": 12,
+  "note": ""
+ },
+ "be9a9cb98948b9c140871ca847288a4e5c86cce65289d75d3a975163129cd5e8": {
+  "page": "ig/07.jpg",
+  "verdict": "ok",
+  "issue": "",
+  "numbers_checked": 8,
+  "note": "「次の決算で1台あたりの営業利益が上向くかを見る」は、1枚目で既に33.6万円へ上向いたと示しているため時点がずれる。「42.1万円まで戻るか」などに変える。9月末2.1か月分の出典（2027年3月期第2四半期）が出典欄にない。"
+ },
+ "deea7e1344461c97b9907c93078fa8829cc278460fd1f015a387b3ab807aa174": {
+  "page": "ig/08.jpg",
+  "verdict": "ok",
+  "issue": "",
+  "numbers_checked": 7,
+  "note": "「約35%」が行末で「約」と「35%」に分かれている。"
+ },
+ "26100b44ead88db2ec3c0abc5403ffbe2e21da96f7ac38edac0f0d88e55a86d4": {
+  "page": "ig/09.jpg",
+  "verdict": "ng",
+  "issue": "▲4,996億円の棒が、+1,854億円・+6,850億円と同じ右向きに伸びている。数字は正しいが、棒の向きとマイナスが合っていない。ゼロ線を置いて左向きにする（または増減の階段図にする）。",
+  "numbers_checked": 4,
+  "note": "「うち為替」が全体の増加額より大きいので、「為替の影響」のほうが読みやすい。"
+ },
+ "c0c29985f2fd1ba2fefd021d03d76d63fd5b6a192b835ab6c72aebb9d77dff25": {
+  "page": "ig/10.jpg",
+  "verdict": "ok",
+  "issue": "",
+  "numbers_checked": 6,
+  "note": "「売った後の収益 2.1兆円」と、自社への問い「続く売上は全体の何%か」は、2.1兆円が利益であれば物差しが合わない。原典で定義を確認。"
+ },
+ "cf7b54cd8401ca1d0b7a3ed662bc66fc207c3b071d36e6b9d9e96dc78bffabd0": {
+  "page": "full/05.jpg",
+  "verdict": "ok",
+  "issue": "",
+  "numbers_checked": 10,
+  "note": "「金融ほか」「10.8%」の文字が枠の左右いっぱい（切れ・はみ出しはない）。灰色の「その他の事業」は3.6%で、全社の営業利益からの差し引きのため事業間の消去も含む。「その他・消去」が正確。"
+ },
+ "967ac57e494a9492758d184512b70268bc6f552172848387b27e2ebc93133744": {
+  "page": "full/08.jpg",
+  "verdict": "ok",
+  "issue": "",
+  "numbers_checked": 17,
+  "note": "表示値の引き算は3兆7,663億円で、営業利益3兆7,662億円と1億円違うが、四捨五入の差で誤りではない。"
+ },
+ "9899f0811db65575b99d3a29abb766eef8a971d7eea630a33ad9ea4f560b1fc8": {
+  "page": "full/10.jpg",
+  "verdict": "ok",
+  "issue": "",
+  "numbers_checked": 10,
+  "note": ""
+ },
+ "35d222112888ad02cd4f95d7e4a28a1e35be4cd04ef2a93c59ea870babe51087": {
+  "page": "full/11.jpg",
+  "verdict": "ok",
+  "issue": "",
+  "numbers_checked": 10,
+  "note": ""
+ },
+ "f2bccfc22584f3fcabf7706f2c4e30b5877b9ea16412920a65aba5c5a9f375ac": {
+  "page": "full/12.jpg",
+  "verdict": "ok",
+  "issue": "",
+  "numbers_checked": 9,
+  "note": ""
+ },
+ "0728aab60da38bc98468eb272f51e9b823c5baf8f18ae3b85bad1c74960c2b34": {
+  "page": "full/13.jpg",
+  "verdict": "ok",
+  "issue": "",
+  "numbers_checked": 5,
+  "note": "2.1兆円が売上か利益かは資料に明記がないとのこと（検査側では原典未確認）。「売上か利益かの区分は資料に記載なし」と小さく添えると、問われたときに説明しやすい。"
+ },
+ "ffaa45e74f30883b8cf9b230380e9fc570fe6e0fe7857e9cfed46b00f5b2ee5e": {
+  "page": "full/14.jpg",
+  "verdict": "ok",
+  "issue": "",
+  "numbers_checked": 6,
+  "note": ""
+ },
+ "3eabdae7b4c9c0c139fe3e7cca36a993a03f0bf4e5851ba98faf393b93723935": {
+  "page": "full/15.jpg",
+  "verdict": "ok",
+  "issue": "",
+  "numbers_checked": 9,
+  "note": ""
+ },
+ "8baecff65632d18ffbf6aab7cb6f0c6790ff93b30dc6f94180d32fad96f640d0": {
+  "page": "full/16.jpg",
+  "verdict": "ok",
+  "issue": "",
+  "numbers_checked": 10,
+  "note": "出典の最後の1文字「算」だけが2行目に落ちている。"
+ },
+ "3a2e4876bc83e5d9bd4bcd3e3c7b6c6047d11580c5bc4cbcbae9bfe15fec4182": {
+  "page": "full/17.jpg",
+  "verdict": "ok",
+  "issue": "",
+  "numbers_checked": 7,
+  "note": ""
+ },
+ "426169388a4d36dfe680590e897b5361555b3616f4599069c66b4136d4f0333a": {
+  "page": "full/19.jpg",
+  "verdict": "ok",
+  "issue": "",
+  "numbers_checked": 4,
+  "note": ""
+ },
+ "cd3fb587cfec4aa02ac2cef2e99e38a5bf05607b4743f46c2712c8b4847e1948": {
+  "page": "full/20.jpg",
+  "verdict": "ok",
+  "issue": "",
+  "numbers_checked": 6,
+  "note": ""
+ },
+ "42eb6f8a8c7ce4f7a536fdc8d39098572f820d82c6d5708cfc7fbf78e6f1600d": {
+  "page": "ig/05.jpg",
+  "verdict": "ok",
+  "issue": "",
+  "numbers_checked": 17,
+  "note": "表示値の引き算は3兆7,663億円で、営業利益3兆7,662億円と1億円違うが、四捨五入の差で誤りではない。"
+ },
+ "25f6c0c500a2a3c74be6e12ffd2ee96e79b1ff4f5b320068fa1c388ec9be76b6": {
+  "page": "ig/07.jpg",
+  "verdict": "ok",
+  "issue": "",
+  "numbers_checked": 9,
+  "note": ""
+ },
+ "3287571c40299509c1a4eaf510e9bd2577150e1f59e0aca3200175270ac80e3a": {
+  "page": "ig/08.jpg",
+  "verdict": "ok",
+  "issue": "",
+  "numbers_checked": 7,
+  "note": ""
+ },
+ "48d436d499716145d364251b89c7935efb067586cecf2518bd437ade89a23b82": {
+  "page": "ig/09.jpg",
+  "verdict": "ok",
+  "issue": "",
+  "numbers_checked": 4,
+  "note": ""
+ },
+ "55870e26e5133816fd11b8bad29ba5fe0438adfd3d2edb9f39cee813cc2c312c": {
+  "page": "ig/10.jpg",
+  "verdict": "ok",
+  "issue": "",
+  "numbers_checked": 6,
+  "note": ""
+ },
+ "5c028c09ea29989462de13314e87da306136b89b1b6ea23a0098fbdb3038ef69": {
+  "page": "full/05.jpg",
+  "verdict": "ok",
+  "issue": "",
+  "numbers_checked": 10,
+  "note": "「金融ほか 10.8%」は枠の左右いっぱい（切れ・はみ出しはない）。"
+ },
+ "71f019f08764cac2fc421d40360975027d9abac5f2a5e33c7adfe58e01dfc7d1": {
+  "page": "full/13.jpg",
+  "verdict": "ok",
+  "issue": "",
+  "numbers_checked": 5,
+  "note": ""
+ },
+ "ac016510ed79fd8148076c7d07d200bf1f5f422fc9636a93ec6a583a718e5fed": {
+  "page": "full/16.jpg",
+  "verdict": "ok",
+  "issue": "",
+  "numbers_checked": 10,
+  "note": ""
+ }
+}

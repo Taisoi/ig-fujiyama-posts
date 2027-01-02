@@ -1,0 +1,508 @@
+{
+ "facts": {
+  "R": {
+   "value": 50684952,
+   "quote": "営業収益合計 50,684,952",
+   "page": "p.9",
+   "note": "",
+   "url": "https://global.toyota/pages/global_toyota/ir/financial-results/2026_4q_summary_jp.pdf"
+  },
+  "R0": {
+   "value": 48036704,
+   "quote": "営業収益合計 48,036,704",
+   "page": "p.9",
+   "note": "",
+   "url": "https://global.toyota/pages/global_toyota/ir/financial-results/2026_4q_summary_jp.pdf"
+  },
+  "CG": {
+   "value": 39141418,
+   "quote": "売上原価 39,141,418",
+   "page": "p.9",
+   "note": "原典の科目名は「売上原価」（「商品・製品売上原価」ではない）",
+   "url": "https://global.toyota/pages/global_toyota/ir/financial-results/2026_4q_summary_jp.pdf"
+  },
+  "CG0": {
+   "value": 35510157,
+   "quote": "売上原価 35,510,157",
+   "page": "p.9",
+   "note": "原典の科目名は「売上原価」（「商品・製品売上原価」ではない）",
+   "url": "https://global.toyota/pages/global_toyota/ir/financial-results/2026_4q_summary_jp.pdf"
+  },
+  "FC": {
+   "value": 3079794,
+   "quote": "金融事業に係る金融費用 3,079,794",
+   "page": "p.9",
+   "note": "",
+   "url": "https://global.toyota/pages/global_toyota/ir/financial-results/2026_4q_summary_jp.pdf"
+  },
+  "FC0": {
+   "value": 2948509,
+   "quote": "金融事業に係る金融費用 2,948,509",
+   "page": "p.9",
+   "note": "",
+   "url": "https://global.toyota/pages/global_toyota/ir/financial-results/2026_4q_summary_jp.pdf"
+  },
+  "SG": {
+   "value": 4697524,
+   "quote": "販売費及び一般管理費 4,697,524",
+   "page": "p.9",
+   "note": "",
+   "url": "https://global.toyota/pages/global_toyota/ir/financial-results/2026_4q_summary_jp.pdf"
+  },
+  "SG0": {
+   "value": 4782452,
+   "quote": "販売費及び一般管理費 4,782,452",
+   "page": "p.9",
+   "note": "",
+   "url": "https://global.toyota/pages/global_toyota/ir/financial-results/2026_4q_summary_jp.pdf"
+  },
+  "OP": {
+   "value": 3766216,
+   "quote": "営業利益 3,766,216",
+   "page": "p.9",
+   "note": "",
+   "url": "https://global.toyota/pages/global_toyota/ir/financial-results/2026_4q_summary_jp.pdf"
+  },
+  "OP0": {
+   "value": 4795586,
+   "quote": "営業利益 4,795,586",
+   "page": "p.9",
+   "note": "",
+   "url": "https://global.toyota/pages/global_toyota/ir/financial-results/2026_4q_summary_jp.pdf"
+  },
+  "NP": {
+   "value": 3848098,
+   "quote": "親会社の所有者に帰属する当期利益 3,848,098",
+   "page": "p.9",
+   "note": "",
+   "url": "https://global.toyota/pages/global_toyota/ir/financial-results/2026_4q_summary_jp.pdf"
+  },
+  "AR": {
+   "value": 45417703,
+   "quote": "自動車 計 45,417,703",
+   "page": "p.14",
+   "note": "",
+   "url": "https://global.toyota/pages/global_toyota/ir/financial-results/2026_4q_summary_jp.pdf"
+  },
+  "AX": {
+   "value": 45201924,
+   "quote": "自動車 外部顧客への営業収益 45,201,924",
+   "page": "p.14",
+   "note": "",
+   "url": "https://global.toyota/pages/global_toyota/ir/financial-results/2026_4q_summary_jp.pdf"
+  },
+  "AO": {
+   "value": 2777049,
+   "quote": "自動車 営業利益 2,777,049",
+   "page": "p.14",
+   "note": "",
+   "url": "https://global.toyota/pages/global_toyota/ir/financial-results/2026_4q_summary_jp.pdf"
+  },
+  "AO0": {
+   "value": 3940278,
+   "quote": "自動車 営業利益 3,940,278",
+   "page": "p.13",
+   "note": "",
+   "url": "https://global.toyota/pages/global_toyota/ir/financial-results/2026_4q_summary_jp.pdf"
+  },
+  "FR": {
+   "value": 4857115,
+   "quote": "金融 計 4,857,115",
+   "page": "p.14",
+   "note": "",
+   "url": "https://global.toyota/pages/global_toyota/ir/financial-results/2026_4q_summary_jp.pdf"
+  },
+  "FO": {
+   "value": 851722,
+   "quote": "金融 営業利益 851,722",
+   "page": "p.14",
+   "note": "",
+   "url": "https://global.toyota/pages/global_toyota/ir/financial-results/2026_4q_summary_jp.pdf"
+  },
+  "TA": {
+   "value": 105522331,
+   "quote": "資産合計 105,522,331",
+   "page": "p.7",
+   "note": "",
+   "url": "https://global.toyota/pages/global_toyota/ir/financial-results/2026_4q_summary_jp.pdf"
+  },
+  "TA0": {
+   "value": 93601350,
+   "quote": "資産合計 93,601,350",
+   "page": "p.7",
+   "note": "",
+   "url": "https://global.toyota/pages/global_toyota/ir/financial-results/2026_4q_summary_jp.pdf"
+  },
+  "FLC": {
+   "value": 13478474,
+   "quote": "流動資産 金融事業に係る債権 13,478,474",
+   "page": "p.7",
+   "note": "",
+   "url": "https://global.toyota/pages/global_toyota/ir/financial-results/2026_4q_summary_jp.pdf"
+  },
+  "FLN": {
+   "value": 25488182,
+   "quote": "非流動資産 金融事業に係る債権 25,488,182",
+   "page": "p.7",
+   "note": "",
+   "url": "https://global.toyota/pages/global_toyota/ir/financial-results/2026_4q_summary_jp.pdf"
+  },
+  "CA": {
+   "value": 12659622,
+   "quote": "現金及び現金同等物 12,659,622",
+   "page": "p.7",
+   "note": "",
+   "url": "https://global.toyota/pages/global_toyota/ir/financial-results/2026_4q_summary_jp.pdf"
+  },
+  "CA0": {
+   "value": 8982404,
+   "quote": "現金及び現金同等物 8,982,404",
+   "page": "p.7",
+   "note": "",
+   "url": "https://global.toyota/pages/global_toyota/ir/financial-results/2026_4q_summary_jp.pdf"
+  },
+  "INV": {
+   "value": 5134996,
+   "quote": "棚卸資産 5,134,996",
+   "page": "p.7",
+   "note": "",
+   "url": "https://global.toyota/pages/global_toyota/ir/financial-results/2026_4q_summary_jp.pdf"
+  },
+  "PPE": {
+   "value": 17067365,
+   "quote": "有形固定資産合計 17,067,365",
+   "page": "p.7",
+   "note": "",
+   "url": "https://global.toyota/pages/global_toyota/ir/financial-results/2026_4q_summary_jp.pdf"
+  },
+  "OFC": {
+   "value": 3982445,
+   "quote": "流動資産 その他の金融資産 3,982,445",
+   "page": "p.7",
+   "note": "",
+   "url": "https://global.toyota/pages/global_toyota/ir/financial-results/2026_4q_summary_jp.pdf"
+  },
+  "OFN": {
+   "value": 11135799,
+   "quote": "非流動資産 その他の金融資産 11,135,799",
+   "page": "p.7",
+   "note": "",
+   "url": "https://global.toyota/pages/global_toyota/ir/financial-results/2026_4q_summary_jp.pdf"
+  },
+  "LI": {
+   "value": 64502263,
+   "quote": "負債合計 64,502,263",
+   "page": "p.8",
+   "note": "",
+   "url": "https://global.toyota/pages/global_toyota/ir/financial-results/2026_4q_summary_jp.pdf"
+  },
+  "DC": {
+   "value": 17581104,
+   "quote": "流動負債 有利子負債 17,581,104",
+   "page": "p.8",
+   "note": "",
+   "url": "https://global.toyota/pages/global_toyota/ir/financial-results/2026_4q_summary_jp.pdf"
+  },
+  "DN": {
+   "value": 25624365,
+   "quote": "非流動負債 有利子負債 25,624,365",
+   "page": "p.8",
+   "note": "",
+   "url": "https://global.toyota/pages/global_toyota/ir/financial-results/2026_4q_summary_jp.pdf"
+  },
+  "DAC": {
+   "value": 976235,
+   "quote": "自動車等 流動 有利子負債 976,235",
+   "page": "p.16",
+   "note": "",
+   "url": "https://global.toyota/pages/global_toyota/ir/financial-results/2026_4q_summary_jp.pdf"
+  },
+  "DAN": {
+   "value": 1823843,
+   "quote": "自動車等 非流動 有利子負債 1,823,843",
+   "page": "p.16",
+   "note": "",
+   "url": "https://global.toyota/pages/global_toyota/ir/financial-results/2026_4q_summary_jp.pdf"
+  },
+  "DFC": {
+   "value": 17042885,
+   "quote": "金融 流動 有利子負債 17,042,885",
+   "page": "p.16",
+   "note": "",
+   "url": "https://global.toyota/pages/global_toyota/ir/financial-results/2026_4q_summary_jp.pdf"
+  },
+  "DFN": {
+   "value": 23904821,
+   "quote": "金融 非流動 有利子負債 23,904,821",
+   "page": "p.16",
+   "note": "",
+   "url": "https://global.toyota/pages/global_toyota/ir/financial-results/2026_4q_summary_jp.pdf"
+  },
+  "EQ": {
+   "value": 41020068,
+   "quote": "資本合計 41,020,068",
+   "page": "p.8",
+   "note": "",
+   "url": "https://global.toyota/pages/global_toyota/ir/financial-results/2026_4q_summary_jp.pdf"
+  },
+  "EP": {
+   "value": 39918854,
+   "quote": "親会社の所有者に帰属する持分合計 39,918,854",
+   "page": "p.8",
+   "note": "",
+   "url": "https://global.toyota/pages/global_toyota/ir/financial-results/2026_4q_summary_jp.pdf"
+  },
+  "EP0": {
+   "value": 35924826,
+   "quote": "親会社の所有者に帰属する持分合計 35,924,826",
+   "page": "p.8",
+   "note": "",
+   "url": "https://global.toyota/pages/global_toyota/ir/financial-results/2026_4q_summary_jp.pdf"
+  },
+  "CFO": {
+   "value": 5472920,
+   "quote": "営業活動によるキャッシュ・フロー 5,472,920",
+   "page": "p.12",
+   "note": "",
+   "url": "https://global.toyota/pages/global_toyota/ir/financial-results/2026_4q_summary_jp.pdf"
+  },
+  "CFI": {
+   "value": -1520307,
+   "quote": "投資活動によるキャッシュ・フロー △1,520,307",
+   "page": "p.12",
+   "note": "",
+   "url": "https://global.toyota/pages/global_toyota/ir/financial-results/2026_4q_summary_jp.pdf"
+  },
+  "CFF": {
+   "value": -536659,
+   "quote": "財務活動によるキャッシュ・フロー △536,659",
+   "page": "p.12",
+   "note": "",
+   "url": "https://global.toyota/pages/global_toyota/ir/financial-results/2026_4q_summary_jp.pdf"
+  },
+  "HR": {
+   "value": 26962462,
+   "quote": "営業収益合計 26,962,462",
+   "page": "p.7",
+   "note": "",
+   "url": "https://global.toyota/pages/global_toyota/ir/financial-results/2027_2q_summary_jp.pdf"
+  },
+  "HO": {
+   "value": 2191124,
+   "quote": "営業利益 2,191,124",
+   "page": "p.7",
+   "note": "",
+   "url": "https://global.toyota/pages/global_toyota/ir/financial-results/2027_2q_summary_jp.pdf"
+  },
+  "HO0": {
+   "value": 2005692,
+   "quote": "営業利益 2,005,692",
+   "page": "p.7",
+   "note": "",
+   "url": "https://global.toyota/pages/global_toyota/ir/financial-results/2027_2q_summary_jp.pdf"
+  },
+  "HAO": {
+   "value": 1598203,
+   "quote": "自動車 営業利益 1,598,203",
+   "page": "p.11",
+   "note": "",
+   "url": "https://global.toyota/pages/global_toyota/ir/financial-results/2027_2q_summary_jp.pdf"
+  },
+  "HC": {
+   "value": 9484484,
+   "quote": "現金及び現金同等物 9,484,484",
+   "page": "p.5",
+   "note": "",
+   "url": "https://global.toyota/pages/global_toyota/ir/financial-results/2027_2q_summary_jp.pdf"
+  },
+  "HB": {
+   "value": -3851890,
+   "quote": "自己株式の取得 △3,851,890",
+   "page": "p.10",
+   "note": "",
+   "url": "https://global.toyota/pages/global_toyota/ir/financial-results/2027_2q_summary_jp.pdf"
+  },
+  "HD": {
+   "value": -651697,
+   "quote": "親会社の所有者への配当金の支払額 △651,697",
+   "page": "p.10",
+   "note": "",
+   "url": "https://global.toyota/pages/global_toyota/ir/financial-results/2027_2q_summary_jp.pdf"
+  },
+  "SR": {
+   "value": 6292967,
+   "quote": "売上収益 6,292,967",
+   "page": "印字p.7",
+   "note": "",
+   "url": "https://www.suzuki.co.jp/ir/library/financialaffairs/pdf/2026_fin/financialaffairs.pdf"
+  },
+  "SC": {
+   "value": -4688619,
+   "quote": "売上原価 △4,688,619",
+   "page": "印字p.7",
+   "note": "原典が費用を△で表示しているため負の数で記載",
+   "url": "https://www.suzuki.co.jp/ir/library/financialaffairs/pdf/2026_fin/financialaffairs.pdf"
+  },
+  "SS": {
+   "value": -1012493,
+   "quote": "販売費及び一般管理費 △1,012,493",
+   "page": "印字p.7",
+   "note": "原典が費用を△で表示しているため負の数で記載",
+   "url": "https://www.suzuki.co.jp/ir/library/financialaffairs/pdf/2026_fin/financialaffairs.pdf"
+  },
+  "SO": {
+   "value": 622909,
+   "quote": "営業利益 622,909",
+   "page": "印字p.7",
+   "note": "",
+   "url": "https://www.suzuki.co.jp/ir/library/financialaffairs/pdf/2026_fin/financialaffairs.pdf"
+  },
+  "SN": {
+   "value": 439267,
+   "quote": "当期利益の帰属 親会社の所有者 439,267",
+   "page": "印字p.7",
+   "note": "",
+   "url": "https://www.suzuki.co.jp/ir/library/financialaffairs/pdf/2026_fin/financialaffairs.pdf"
+  },
+  "STA": {
+   "value": 6636815,
+   "quote": "資産合計 6,636,815",
+   "page": "印字p.5",
+   "note": "",
+   "url": "https://www.suzuki.co.jp/ir/library/financialaffairs/pdf/2026_fin/financialaffairs.pdf"
+  },
+  "U": {
+   "value": 9595,
+   "quote": "連結販売台数 合計 9,595",
+   "page": "補足1・p.2",
+   "note": "本文も959万5千台",
+   "url": "https://global.toyota/pages/global_toyota/ir/financial-results/2026_4q_summary_jp.pdf"
+  },
+  "U0": {
+   "value": 9362,
+   "quote": "連結販売台数 合計 9,362",
+   "page": "補足1",
+   "note": "本文は前期実数の記載なし。本文の増加幅23万2千台から逆算すると9,363となり表と1千台ずれる（四捨五入差）",
+   "url": "https://global.toyota/pages/global_toyota/ir/financial-results/2026_4q_summary_jp.pdf"
+  },
+  "U22": {
+   "value": 8230,
+   "quote": "連結販売台数 合計 8,230",
+   "page": "補足1",
+   "note": "本文p.2は「823万台」",
+   "url": "https://global.toyota/pages/global_toyota/ir/financial-results/2022_4q_summary_jp.pdf"
+  },
+  "U23": {
+   "value": 8822,
+   "quote": "連結販売台数 合計 8,822",
+   "page": "補足1",
+   "note": "2024年3月期資料の前期列",
+   "url": "https://global.toyota/pages/global_toyota/ir/financial-results/2024_4q_summary_jp.pdf"
+  },
+  "U24": {
+   "value": 9443,
+   "quote": "連結販売台数 合計 9,443",
+   "page": "補足1・p.2",
+   "note": "本文も944万3千台",
+   "url": "https://global.toyota/pages/global_toyota/ir/financial-results/2024_4q_summary_jp.pdf"
+  },
+  "HU": {
+   "value": 4758,
+   "quote": "連結販売台数 合計 4,758",
+   "page": "補足1",
+   "note": "本文も475万8千台",
+   "url": "https://global.toyota/pages/global_toyota/ir/financial-results/2027_2q_summary_jp.pdf"
+  },
+  "ROEP": {
+   "value": 10.1,
+   "quote": "親会社所有者帰属持分当期利益率 10.1",
+   "page": "サマリー1枚目",
+   "note": "",
+   "url": "https://global.toyota/pages/global_toyota/ir/financial-results/2026_4q_summary_jp.pdf"
+  },
+  "EQR": {
+   "value": 37.8,
+   "quote": "親会社所有者帰属持分比率 37.8",
+   "page": "サマリー1枚目",
+   "note": "",
+   "url": "https://global.toyota/pages/global_toyota/ir/financial-results/2026_4q_summary_jp.pdf"
+  },
+  "SROE": {
+   "value": 13.8,
+   "quote": "親会社所有者帰属持分当期利益率 13.8",
+   "page": "サマリー1枚目",
+   "note": "",
+   "url": "https://www.suzuki.co.jp/ir/library/financialaffairs/pdf/2026_fin/financialaffairs.pdf"
+  },
+  "VC0": {
+   "value": 1.0,
+   "quote": "バリューチェーン収益 21/3期 1.0兆円",
+   "page": "p.23",
+   "note": "",
+   "url": "https://global.toyota/pages/global_toyota/ir/financial-results/2027_2q_presentation_jp.pdf"
+  },
+  "VC": {
+   "value": 2.1,
+   "quote": "バリューチェーン収益 26/3期 2.1兆円",
+   "page": "p.23",
+   "note": "",
+   "url": "https://global.toyota/pages/global_toyota/ir/financial-results/2027_2q_presentation_jp.pdf"
+  },
+  "PK": {
+   "value": 1.5,
+   "quote": "保有台数 26/3期 1.5億台",
+   "page": "p.23",
+   "note": "",
+   "url": "https://global.toyota/pages/global_toyota/ir/financial-results/2027_2q_presentation_jp.pdf"
+  },
+  "FX": {
+   "value": 685000,
+   "quote": "為替変動の影響 +6,850",
+   "page": "p.7",
+   "note": "億円表示を100倍",
+   "url": "https://global.toyota/pages/global_toyota/ir/financial-results/2027_2q_presentation_jp.pdf"
+  },
+  "MAT": {
+   "value": -465000,
+   "quote": "資材価格 △4,650",
+   "page": "p.7",
+   "note": "億円表示を100倍。うち中東影響△1,250億円を含む",
+   "url": "https://global.toyota/pages/global_toyota/ir/financial-results/2027_2q_presentation_jp.pdf"
+  },
+  "MATN": {
+   "value": -340000,
+   "quote": "原価改善の努力 △3,400",
+   "page": "p.7",
+   "note": "億円表示を100倍。原典の見出しは「原価改善の努力」（内訳：資材価格△4,650、原価改善+1,250）。合計として印字された値で、計算値ではない",
+   "url": "https://global.toyota/pages/global_toyota/ir/financial-results/2027_2q_presentation_jp.pdf"
+  },
+  "G3": {
+   "value": 3900000,
+   "quote": "営業利益 今回見通し 39,000",
+   "page": "p.12",
+   "note": "億円表示を100倍",
+   "url": "https://global.toyota/pages/global_toyota/ir/financial-results/2027_2q_presentation_jp.pdf"
+  },
+  "G2": {
+   "value": 3400000,
+   "quote": "営業利益 前回見通し 34,000",
+   "page": "p.12",
+   "note": "億円表示を100倍。この資料に8月公表との記載はない。公表日2026-08-04は会社IRページと報道（MONOist）で確認",
+   "url": "https://global.toyota/pages/global_toyota/ir/financial-results/2027_2q_presentation_jp.pdf"
+  },
+  "G1": {
+   "value": 3000000,
+   "quote": "営業利益 予想 3,000,000",
+   "page": "サマリー1枚目・p.5",
+   "note": "",
+   "url": "https://global.toyota/pages/global_toyota/ir/financial-results/2026_4q_summary_jp.pdf"
+  },
+  "TAR": {
+   "value": -1380000,
+   "quote": "うち、関税影響 △13,800",
+   "page": "p.7",
+   "note": "億円表示を100倍。p.7は「関税影響」とだけ表記。p.3は「米国関税影響（△1.4兆円）」、決算要旨本文は米国の関税政策による影響1兆3,800億円",
+   "url": "https://global.toyota/pages/global_toyota/ir/financial-results/2026_4q_presentation_jp.pdf"
+  }
+ }
+}
